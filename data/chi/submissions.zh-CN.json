@@ -1,0 +1,200 @@
+[
+  {
+    "2025": {
+      "name": "Accessibility",
+      "fullPaperSubmissions": 331
+    },
+    "2026": {
+      "name": "Accessibility",
+      "fullPaperSubmissions": 458
+    },
+    "name": "无障碍"
+  },
+  {
+    "2025": {
+      "name": "Blending Interaction",
+      "fullPaperSubmissions": 333
+    },
+    "2026": {
+      "name": "Blending Interaction",
+      "fullPaperSubmissions": 415
+    },
+    "name": "融合交互"
+  },
+  {
+    "2025": {
+      "name": "Computational Interaction",
+      "fullPaperSubmissions": 297
+    },
+    "2026": {
+      "name": "Computational Interaction",
+      "fullPaperSubmissions": 336
+    },
+    "name": "计算交互"
+  },
+  {
+    "2025": {
+      "name": "Critical Computing",
+      "fullPaperSubmissions": 270
+    },
+    "2026": {
+      "name": "Critical Computing",
+      "fullPaperSubmissions": 408
+    },
+    "name": "批判计算"
+  },
+  {
+    "2025": {
+      "name": "Design",
+      "fullPaperSubmissions": 374
+    },
+    "2026": {
+      "name": "Design",
+      "fullPaperSubmissions": 485
+    },
+    "name": "设计"
+  },
+  {
+    "2025": {
+      "name": "Developing Novel Devices",
+      "fullPaperSubmissions": 122
+    },
+    "2026": {
+      "name": "Developing Novel Devices",
+      "fullPaperSubmissions": 135
+    },
+    "name": "新型设备开发"
+  },
+  {
+    "2025": {
+      "name": "Games and Play",
+      "fullPaperSubmissions": 163
+    },
+    "2026": {
+      "name": "Games and Play",
+      "fullPaperSubmissions": 211
+    },
+    "name": "游戏与玩乐"
+  },
+  {
+    "2025": {
+      "name": "Health",
+      "fullPaperSubmissions": 352
+    },
+    "2026": {
+      "name": "Health",
+      "fullPaperSubmissions": 507
+    },
+    "name": "健康"
+  },
+  {
+    "2025": {
+      "name": "Interacting with Devices",
+      "fullPaperSubmissions": 330
+    },
+    "2026": {
+      "name": "Interacting with Devices",
+      "fullPaperSubmissions": 408
+    },
+    "name": "设备交互"
+  },
+  {
+    "2025": {
+      "name": "Interaction Beyond the Individual",
+      "fullPaperSubmissions": 186
+    },
+    "2026": {
+      "name": "Interaction Beyond the Individual",
+      "fullPaperSubmissions": 313
+    },
+    "name": "超越个体的交互"
+  },
+  {
+    "2025": {
+      "name": "Learning",
+      "fullPaperSubmissions": 345
+    },
+    "2026": {
+      "name": "Learning",
+      "fullPaperSubmissions": 537
+    },
+    "name": "学习"
+  },
+  {
+    "2025": {
+      "name": "Privacy",
+      "fullPaperSubmissions": 234
+    },
+    "2026": {
+      "name": "Privacy and Security",
+      "fullPaperSubmissions": 297
+    },
+    "name": "隐私与安全"
+  },
+  {
+    "2025": {
+      "name": "Specific Applications",
+      "fullPaperSubmissions": 257
+    },
+    "2026": {
+      "name": "Specific Applications Areas",
+      "fullPaperSubmissions": 369
+    },
+    "name": "特定应用领域"
+  },
+  {
+    "2025": {
+      "name": "Understanding People (Mixed)",
+      "fullPaperSubmissions": 258
+    },
+    "2026": {
+      "name": "Understanding People (Mixed)",
+      "fullPaperSubmissions": 420
+    },
+    "name": "理解用户（混合方法）"
+  },
+  {
+    "2025": {
+      "name": "Understanding People (Qual)",
+      "fullPaperSubmissions": 326
+    },
+    "2026": {
+      "name": "Understanding People (Qual)",
+      "fullPaperSubmissions": 437
+    },
+    "name": "理解用户（定性）"
+  },
+  {
+    "2025": {
+      "name": "Understanding People (Quant)",
+      "fullPaperSubmissions": 319
+    },
+    "2026": {
+      "name": "Understanding People (Quant)",
+      "fullPaperSubmissions": 442
+    },
+    "name": "理解用户（定量）"
+  },
+  {
+    "2025": {
+      "name": "User Experience",
+      "fullPaperSubmissions": 329
+    },
+    "2026": {
+      "name": "User Experience and Usability",
+      "fullPaperSubmissions": 363
+    },
+    "name": "用户体验与可用性"
+  },
+  {
+    "2025": {
+      "name": "Visualization",
+      "fullPaperSubmissions": 188
+    },
+    "2026": {
+      "name": "Visualization",
+      "fullPaperSubmissions": 189
+    },
+    "name": "可视化"
+  }
+]

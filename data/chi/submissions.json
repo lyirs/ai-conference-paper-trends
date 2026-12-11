@@ -1,0 +1,200 @@
+[
+  {
+    "2025": {
+      "name": "Accessibility",
+      "fullPaperSubmissions": 331
+    },
+    "2026": {
+      "name": "Accessibility",
+      "fullPaperSubmissions": 458
+    },
+    "name": "Accessibility"
+  },
+  {
+    "2025": {
+      "name": "Blending Interaction",
+      "fullPaperSubmissions": 333
+    },
+    "2026": {
+      "name": "Blending Interaction",
+      "fullPaperSubmissions": 415
+    },
+    "name": "Blending Interaction"
+  },
+  {
+    "2025": {
+      "name": "Computational Interaction",
+      "fullPaperSubmissions": 297
+    },
+    "2026": {
+      "name": "Computational Interaction",
+      "fullPaperSubmissions": 336
+    },
+    "name": "Computational Interaction"
+  },
+  {
+    "2025": {
+      "name": "Critical Computing",
+      "fullPaperSubmissions": 270
+    },
+    "2026": {
+      "name": "Critical Computing",
+      "fullPaperSubmissions": 408
+    },
+    "name": "Critical Computing"
+  },
+  {
+    "2025": {
+      "name": "Design",
+      "fullPaperSubmissions": 374
+    },
+    "2026": {
+      "name": "Design",
+      "fullPaperSubmissions": 485
+    },
+    "name": "Design"
+  },
+  {
+    "2025": {
+      "name": "Developing Novel Devices",
+      "fullPaperSubmissions": 122
+    },
+    "2026": {
+      "name": "Developing Novel Devices",
+      "fullPaperSubmissions": 135
+    },
+    "name": "Developing Novel Devices"
+  },
+  {
+    "2025": {
+      "name": "Games and Play",
+      "fullPaperSubmissions": 163
+    },
+    "2026": {
+      "name": "Games and Play",
+      "fullPaperSubmissions": 211
+    },
+    "name": "Games and Play"
+  },
+  {
+    "2025": {
+      "name": "Health",
+      "fullPaperSubmissions": 352
+    },
+    "2026": {
+      "name": "Health",
+      "fullPaperSubmissions": 507
+    },
+    "name": "Health"
+  },
+  {
+    "2025": {
+      "name": "Interacting with Devices",
+      "fullPaperSubmissions": 330
+    },
+    "2026": {
+      "name": "Interacting with Devices",
+      "fullPaperSubmissions": 408
+    },
+    "name": "Interacting with Devices"
+  },
+  {
+    "2025": {
+      "name": "Interaction Beyond the Individual",
+      "fullPaperSubmissions": 186
+    },
+    "2026": {
+      "name": "Interaction Beyond the Individual",
+      "fullPaperSubmissions": 313
+    },
+    "name": "Interaction Beyond the Individual"
+  },
+  {
+    "2025": {
+      "name": "Learning",
+      "fullPaperSubmissions": 345
+    },
+    "2026": {
+      "name": "Learning",
+      "fullPaperSubmissions": 537
+    },
+    "name": "Learning"
+  },
+  {
+    "2025": {
+      "name": "Privacy",
+      "fullPaperSubmissions": 234
+    },
+    "2026": {
+      "name": "Privacy and Security",
+      "fullPaperSubmissions": 297
+    },
+    "name": "Privacy and Security"
+  },
+  {
+    "2025": {
+      "name": "Specific Applications",
+      "fullPaperSubmissions": 257
+    },
+    "2026": {
+      "name": "Specific Applications Areas",
+      "fullPaperSubmissions": 369
+    },
+    "name": "Specific Applications Areas"
+  },
+  {
+    "2025": {
+      "name": "Understanding People (Mixed)",
+      "fullPaperSubmissions": 258
+    },
+    "2026": {
+      "name": "Understanding People (Mixed)",
+      "fullPaperSubmissions": 420
+    },
+    "name": "Understanding People (Mixed)"
+  },
+  {
+    "2025": {
+      "name": "Understanding People (Qual)",
+      "fullPaperSubmissions": 326
+    },
+    "2026": {
+      "name": "Understanding People (Qual)",
+      "fullPaperSubmissions": 437
+    },
+    "name": "Understanding People (Qual)"
+  },
+  {
+    "2025": {
+      "name": "Understanding People (Quant)",
+      "fullPaperSubmissions": 319
+    },
+    "2026": {
+      "name": "Understanding People (Quant)",
+      "fullPaperSubmissions": 442
+    },
+    "name": "Understanding People (Quant)"
+  },
+  {
+    "2025": {
+      "name": "User Experience",
+      "fullPaperSubmissions": 329
+    },
+    "2026": {
+      "name": "User Experience and Usability",
+      "fullPaperSubmissions": 363
+    },
+    "name": "User Experience and Usability"
+  },
+  {
+    "2025": {
+      "name": "Visualization",
+      "fullPaperSubmissions": 188
+    },
+    "2026": {
+      "name": "Visualization",
+      "fullPaperSubmissions": 189
+    },
+    "name": "Visualization"
+  }
+]
