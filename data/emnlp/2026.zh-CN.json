@@ -19737,7 +19737,8 @@
       "anthologyId": "2026.emnlp-main.2065",
       "title": "⟨/think⟩ Doesn’t Stop Reasoning: Analysis of Spurious CoT Termination",
       "authors": "Seunghee Koh, Sungjae Choi, Minchan Kwon, Sunghyun Baek, Junmo Kim",
-      "url": "https://aclanthology.org/2026.emnlp-main.2065/"
+      "url": "https://aclanthology.org/2026.emnlp-main.2065/",
+      "affiliations": {"sourceUrl":"https://aclanthology.org/2026.emnlp-main.2065.pdf","institutions":[{"name":"Korea Advanced Institute of Science and Technology","nameZh":"韩国科学技术院","rorId":"05apxxy63","authorIndexes":[0,1,2,3,4]}]}
     },
     {
       "track": "主会",
@@ -37450,7 +37451,8 @@
       "anthologyId": "2026.findings-emnlp.1329",
       "title": "Small Cues, Big Consequences: Learning Pivotal Cues for Multimodal Meme Classification",
       "authors": "Akshit Sharma, Prashant W Patil",
-      "url": "https://aclanthology.org/2026.findings-emnlp.1329/"
+      "url": "https://aclanthology.org/2026.findings-emnlp.1329/",
+      "affiliations": {"sourceUrl":"https://aclanthology.org/2026.findings-emnlp.1329.pdf","institutions":[{"name":"Indian Institute of Technology Guwahati","nameZh":"印度理工学院古瓦哈提分校","rorId":"0022nd079","authorIndexes":[0,1]}]}
     },
     {
       "track": "Findings",

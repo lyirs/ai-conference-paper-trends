@@ -1,0 +1,485 @@
+{
+  "venue": "RecSys",
+  "year": 2026,
+  "compareYear": 2025,
+  "title": "RecSys 2026",
+  "fullPaperSubmissions": 361,
+  "subtopicCount": 25,
+  "tracks": [
+    "Main"
+  ],
+  "acceptanceRates": {
+    "Full-paper acceptance rate": 17.73
+  },
+  "methodologyNote": "The research track includes 64 full papers and 28 short papers after deduplication by DOI. Submission counts and acceptance rates cover full papers. Titles, abstracts and sessions are used to assign research areas from the call for papers.",
+  "sourceLinks": [
+    {
+      "label": "Main proceedings",
+      "url": "https://doi.org/10.1145/3773078",
+      "kind": "paper"
+    }
+  ],
+  "topics": [
+    {
+      "name": "Foundations of recommender systems",
+      "englishName": "Foundations of recommender systems",
+      "totalCount": 16,
+      "trackCounts": {
+        "Main": 16
+      },
+      "sharePct": 17.39,
+      "prevCount": null,
+      "deltaPp": null,
+      "subtopics": [
+        {
+          "name": "Sequential & Session-Based Recommendation",
+          "englishName": "Sequential & Session-Based Recommendation",
+          "totalCount": 10,
+          "trackCounts": {
+            "Main": 10
+          },
+          "prevCount": null,
+          "deltaPp": null
+        },
+        {
+          "name": "Collaborative Filtering & Graph Recommendation",
+          "englishName": "Collaborative Filtering & Graph Recommendation",
+          "totalCount": 4,
+          "trackCounts": {
+            "Main": 4
+          },
+          "prevCount": null,
+          "deltaPp": null
+        },
+        {
+          "name": "User Preference & Personalization Modeling",
+          "englishName": "User Preference & Personalization Modeling",
+          "totalCount": 2,
+          "trackCounts": {
+            "Main": 2
+          },
+          "prevCount": null,
+          "deltaPp": null
+        }
+      ]
+    },
+    {
+      "name": "Generative, agentic, and reasoning-based recommendation",
+      "englishName": "Generative, agentic, and reasoning-based recommendation",
+      "totalCount": 16,
+      "trackCounts": {
+        "Main": 16
+      },
+      "sharePct": 17.39,
+      "prevCount": null,
+      "deltaPp": null,
+      "subtopics": [
+        {
+          "name": "Generative & Language Model Recommendation",
+          "englishName": "Generative & Language Model Recommendation",
+          "totalCount": 13,
+          "trackCounts": {
+            "Main": 13
+          },
+          "prevCount": null,
+          "deltaPp": null
+        },
+        {
+          "name": "Agent-Based Recommendation",
+          "englishName": "Agent-Based Recommendation",
+          "totalCount": 3,
+          "trackCounts": {
+            "Main": 3
+          },
+          "prevCount": null,
+          "deltaPp": null
+        }
+      ]
+    },
+    {
+      "name": "Fairness, safety, diversity, bias-mitigation, and societal impact of recommender systems",
+      "englishName": "Fairness, safety, diversity, bias-mitigation, and societal impact of recommender systems",
+      "totalCount": 14,
+      "trackCounts": {
+        "Main": 14
+      },
+      "sharePct": 15.22,
+      "prevCount": null,
+      "deltaPp": null,
+      "subtopics": [
+        {
+          "name": "Fairness, Debiasing & Evaluation in Recommendation",
+          "englishName": "Fairness, Debiasing & Evaluation in Recommendation",
+          "totalCount": 13,
+          "trackCounts": {
+            "Main": 13
+          },
+          "prevCount": null,
+          "deltaPp": null
+        },
+        {
+          "name": "Sequential & Session-Based Recommendation",
+          "englishName": "Sequential & Session-Based Recommendation",
+          "totalCount": 1,
+          "trackCounts": {
+            "Main": 1
+          },
+          "prevCount": null,
+          "deltaPp": null
+        }
+      ]
+    },
+    {
+      "name": "Recommenders for multi-stakeholder, cross-domain, and multimodal contexts",
+      "englishName": "Recommenders for multi-stakeholder, cross-domain, and multimodal contexts",
+      "totalCount": 12,
+      "trackCounts": {
+        "Main": 12
+      },
+      "sharePct": 13.04,
+      "prevCount": null,
+      "deltaPp": null,
+      "subtopics": [
+        {
+          "name": "Cross-Domain & Cold-Start Recommendation",
+          "englishName": "Cross-Domain & Cold-Start Recommendation",
+          "totalCount": 5,
+          "trackCounts": {
+            "Main": 5
+          },
+          "prevCount": null,
+          "deltaPp": null
+        },
+        {
+          "name": "Multimodal Recommendation",
+          "englishName": "Multimodal Recommendation",
+          "totalCount": 2,
+          "trackCounts": {
+            "Main": 2
+          },
+          "prevCount": null,
+          "deltaPp": null
+        },
+        {
+          "name": "User Preference & Personalization Modeling",
+          "englishName": "User Preference & Personalization Modeling",
+          "totalCount": 2,
+          "trackCounts": {
+            "Main": 2
+          },
+          "prevCount": null,
+          "deltaPp": null
+        },
+        {
+          "name": "Candidate Retrieval & Ranking for Recommendation",
+          "englishName": "Candidate Retrieval & Ranking for Recommendation",
+          "totalCount": 1,
+          "trackCounts": {
+            "Main": 1
+          },
+          "prevCount": null,
+          "deltaPp": null
+        },
+        {
+          "name": "Generative & Language Model Recommendation",
+          "englishName": "Generative & Language Model Recommendation",
+          "totalCount": 1,
+          "trackCounts": {
+            "Main": 1
+          },
+          "prevCount": null,
+          "deltaPp": null
+        },
+        {
+          "name": "Sequential & Session-Based Recommendation",
+          "englishName": "Sequential & Session-Based Recommendation",
+          "totalCount": 1,
+          "trackCounts": {
+            "Main": 1
+          },
+          "prevCount": null,
+          "deltaPp": null
+        }
+      ]
+    },
+    {
+      "name": "Recommendation evaluation methodologies and metrics beyond accuracy",
+      "englishName": "Recommendation evaluation methodologies and metrics beyond accuracy",
+      "totalCount": 10,
+      "trackCounts": {
+        "Main": 10
+      },
+      "sharePct": 10.87,
+      "prevCount": null,
+      "deltaPp": null,
+      "subtopics": [
+        {
+          "name": "Fairness, Debiasing & Evaluation in Recommendation",
+          "englishName": "Fairness, Debiasing & Evaluation in Recommendation",
+          "totalCount": 9,
+          "trackCounts": {
+            "Main": 9
+          },
+          "prevCount": null,
+          "deltaPp": null
+        },
+        {
+          "name": "Agent-Based Recommendation",
+          "englishName": "Agent-Based Recommendation",
+          "totalCount": 1,
+          "trackCounts": {
+            "Main": 1
+          },
+          "prevCount": null,
+          "deltaPp": null
+        }
+      ]
+    },
+    {
+      "name": "Real-world applications, case studies, and deployment insights of recommenders",
+      "englishName": "Real-world applications, case studies, and deployment insights of recommenders",
+      "totalCount": 9,
+      "trackCounts": {
+        "Main": 9
+      },
+      "sharePct": 9.78,
+      "prevCount": null,
+      "deltaPp": null,
+      "subtopics": [
+        {
+          "name": "User Preference & Personalization Modeling",
+          "englishName": "User Preference & Personalization Modeling",
+          "totalCount": 4,
+          "trackCounts": {
+            "Main": 4
+          },
+          "prevCount": null,
+          "deltaPp": null
+        },
+        {
+          "name": "Generative & Language Model Recommendation",
+          "englishName": "Generative & Language Model Recommendation",
+          "totalCount": 3,
+          "trackCounts": {
+            "Main": 3
+          },
+          "prevCount": null,
+          "deltaPp": null
+        },
+        {
+          "name": "Candidate Retrieval & Ranking for Recommendation",
+          "englishName": "Candidate Retrieval & Ranking for Recommendation",
+          "totalCount": 2,
+          "trackCounts": {
+            "Main": 2
+          },
+          "prevCount": null,
+          "deltaPp": null
+        }
+      ]
+    },
+    {
+      "name": "Explainability, transparency, and user control in recommender systems",
+      "englishName": "Explainability, transparency, and user control in recommender systems",
+      "totalCount": 8,
+      "trackCounts": {
+        "Main": 8
+      },
+      "sharePct": 8.7,
+      "prevCount": null,
+      "deltaPp": null,
+      "subtopics": [
+        {
+          "name": "Fairness, Debiasing & Evaluation in Recommendation",
+          "englishName": "Fairness, Debiasing & Evaluation in Recommendation",
+          "totalCount": 4,
+          "trackCounts": {
+            "Main": 4
+          },
+          "prevCount": null,
+          "deltaPp": null
+        },
+        {
+          "name": "User Preference & Personalization Modeling",
+          "englishName": "User Preference & Personalization Modeling",
+          "totalCount": 4,
+          "trackCounts": {
+            "Main": 4
+          },
+          "prevCount": null,
+          "deltaPp": null
+        }
+      ]
+    },
+    {
+      "name": "Human-centered and interactive recommendation",
+      "englishName": "Human-centered and interactive recommendation",
+      "totalCount": 4,
+      "trackCounts": {
+        "Main": 4
+      },
+      "sharePct": 4.35,
+      "prevCount": null,
+      "deltaPp": null,
+      "subtopics": [
+        {
+          "name": "User Preference & Personalization Modeling",
+          "englishName": "User Preference & Personalization Modeling",
+          "totalCount": 2,
+          "trackCounts": {
+            "Main": 2
+          },
+          "prevCount": null,
+          "deltaPp": null
+        },
+        {
+          "name": "Conversational & Interactive Recommendation",
+          "englishName": "Conversational & Interactive Recommendation",
+          "totalCount": 1,
+          "trackCounts": {
+            "Main": 1
+          },
+          "prevCount": null,
+          "deltaPp": null
+        },
+        {
+          "name": "Sequential & Session-Based Recommendation",
+          "englishName": "Sequential & Session-Based Recommendation",
+          "totalCount": 1,
+          "trackCounts": {
+            "Main": 1
+          },
+          "prevCount": null,
+          "deltaPp": null
+        }
+      ]
+    },
+    {
+      "name": "Conversational, knowledge-based, and context-aware recommenders",
+      "englishName": "Conversational, knowledge-based, and context-aware recommenders",
+      "totalCount": 3,
+      "trackCounts": {
+        "Main": 3
+      },
+      "sharePct": 3.26,
+      "prevCount": null,
+      "deltaPp": null,
+      "subtopics": [
+        {
+          "name": "Conversational & Interactive Recommendation",
+          "englishName": "Conversational & Interactive Recommendation",
+          "totalCount": 2,
+          "trackCounts": {
+            "Main": 2
+          },
+          "prevCount": null,
+          "deltaPp": null
+        },
+        {
+          "name": "User Preference & Personalization Modeling",
+          "englishName": "User Preference & Personalization Modeling",
+          "totalCount": 1,
+          "trackCounts": {
+            "Main": 1
+          },
+          "prevCount": null,
+          "deltaPp": null
+        }
+      ]
+    }
+  ],
+  "papers": [
+    {"track":"Main","topicName":"Fairness, safety, diversity, bias-mitigation, and societal impact of recommender systems","subtopicName":"Fairness, Debiasing & Evaluation in Recommendation","anthologyId":"10.1145/3773078.3831824","title":"A Control Function Framework for Mitigating Position Bias in Learning to Rank Systems","authors":"Md Aminul Islam, Kathryn Vasilaky, Elena Zheleva","url":"https://doi.org/10.1145/3773078.3831824","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3773078.3831824","institutions":[{"name":"University of Illinois Chicago","nameZh":"伊利诺伊大学芝加哥分校","rorId":"02mpq6x41","authorIndexes":[0,2]},{"name":"California Polytechnic State University","rorId":"001gpfp45","authorIndexes":[1]}]}},
+    {"track":"Main","topicName":"Human-centered and interactive recommendation","subtopicName":"Sequential & Session-Based Recommendation","anthologyId":"10.1145/3773078.3831830","title":"A Redundancy Reduction Approach for Controllable Sequential Recommendations","authors":"Veronika Ivanova, Marina Munkhoeva, Ivan Razvorotnev, Evgeny Frolov","url":"https://doi.org/10.1145/3773078.3831830","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3773078.3831830","institutions":[{"name":"Yandex, Moscow, Russian Federation and CAIT, Applied AI Institute, Moscow, Russian Federation","authorIndexes":[0]},{"name":"AXXX, Moscow, Russian Federation and Lomonosov MSU, Moscow, Russian Federation","authorIndexes":[1]},{"name":"Applied AI Institute, Moscow, Russian Federation and HSE University, Moscow, Russian Federation","authorIndexes":[2]},{"name":"AXXX, Moscow, Russian Federation and HSE University, Moscow, Russian Federation","authorIndexes":[3]}]}},
+    {"track":"Main","topicName":"Real-world applications, case studies, and deployment insights of recommenders","subtopicName":"User Preference & Personalization Modeling","anthologyId":"10.1145/3773078.3831804","title":"Adaptive Retraining of Recommender Systems via Reinforcement Learning","authors":"Diego Russo, Valerio La Gatta, Claudio Spasiano, Vincenzo Moscato","url":"https://doi.org/10.1145/3773078.3831804","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3773078.3831804","institutions":[{"name":"University of Bergamo","rorId":"02mbd5571","authorIndexes":[0]},{"name":"Northwestern University","rorId":"000e0be47","nameZh":"西北大学（美国）","authorIndexes":[1]},{"name":"University of Naples Federico II","nameZh":"那不勒斯费德里科二世大学","rorId":"05290cv24","authorIndexes":[2,3]}]}},
+    {"track":"Main","topicName":"Generative, agentic, and reasoning-based recommendation","subtopicName":"Generative & Language Model Recommendation","anthologyId":"10.1145/3773078.3831736","title":"Addressing Cross-Stage Decoupling of Semantic and Collaborative Signals in Generative Recommendation","authors":"Jiayi Dan, Weijian Li, Yongqi Liu, Kaiqiao Zhan","url":"https://doi.org/10.1145/3773078.3831736","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3773078.3831736","institutions":[{"name":"Kuaishou Technology","nameZh":"快手科技","authorIndexes":[0,1,2,3]}]}},
+    {"track":"Main","topicName":"Foundations of recommender systems","subtopicName":"Sequential & Session-Based Recommendation","anthologyId":"10.1145/3773078.3831791","title":"Automated Selection-based Mixture-of-Experts with Dual-stage Input–Target Pattern Learning for Sequential Recommendation","authors":"Xiaolin Lin, Weike Pan, Zhong Ming","url":"https://doi.org/10.1145/3773078.3831791","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3773078.3831791","institutions":[{"name":"Shenzhen University","nameZh":"深圳大学","rorId":"01vy4gh70","authorIndexes":[0,1]},{"name":"Guangdong Laboratory of Artificial Intelligence and Digital Economy (SZ)","nameZh":"广东省人工智能与数字经济实验室（深圳）","authorIndexes":[2]}]}},
+    {"track":"Main","topicName":"Generative, agentic, and reasoning-based recommendation","subtopicName":"Generative & Language Model Recommendation","anthologyId":"10.1145/3773078.3831786","title":"Beyond Fixed Depths and Widths: Optimizing Textual Decoding Tries in LLM-based Generative Recommendation","authors":"Jingzhe Liu, Hanbing Wang, Jiliang Tang, Liam Collins, Tong Zhao, Neil Shah, Mingxuan Ju","url":"https://doi.org/10.1145/3773078.3831786","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3773078.3831786","institutions":[{"name":"Michigan State University","nameZh":"密歇根州立大学","rorId":"05hs6h993","authorIndexes":[0,1,2]},{"name":"Snap Inc., Bellevue, Washington, USA","authorIndexes":[3,4,5,6]}]}},
+    {"track":"Main","topicName":"Generative, agentic, and reasoning-based recommendation","subtopicName":"Agent-Based Recommendation","anthologyId":"10.1145/3773078.3831772","title":"BiLPR: Bidirectional Teacher-Student Agent Interaction for Context-Aware Learning Path Recommendation","authors":"Zejun Chen, Weiwei Chen, Suojuan Zhang, Zhi Zheng, Dawei Jin, Ziwei Zhao, Tong Xu, Jing Cui, Jiaqi Long, Enhong Chen","url":"https://doi.org/10.1145/3773078.3831772","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3773078.3831772","institutions":[{"name":"Army Engineering University of PLA, Nanjing, Jiangsu, China","authorIndexes":[0,1,2,4,7,8]},{"name":"University of Science and Technology of China","nameZh":"中国科学技术大学","rorId":"04c4dkn09","authorIndexes":[3,5,6,9]}]}},
+    {"track":"Main","topicName":"Foundations of recommender systems","subtopicName":"Sequential & Session-Based Recommendation","anthologyId":"10.1145/3773078.3831827","title":"Bilateral Intent-Enhanced Sequential Recommendation with Embedding Perturbation-Based Contrastive Learning","authors":"Shanfan Zhang, Yuan Rao, Yongyi Lin, Jia Lei, Linghan Zhang, Shuo Wang","url":"https://doi.org/10.1145/3773078.3831827","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3773078.3831827","institutions":[{"name":"Xi'an Jiaotong University","nameZh":"西安交通大学","rorId":"017zhmm22","authorIndexes":[0,1,2,3,4,5]}]}},
+    {"track":"Main","topicName":"Recommenders for multi-stakeholder, cross-domain, and multimodal contexts","subtopicName":"Cross-Domain & Cold-Start Recommendation","anthologyId":"10.1145/3773078.3831834","title":"Bridge the Unseen Gap: Enhancing Non-overlapping Cross-domain CTR Prediction via Profile Retrieval","authors":"Jingyang Bin, Xing Tang, Wei Zeng, Jianan Su, Kaixin Shen, Jingtong Wu, Chaohua Yang, Kailiang Hao, Dugang Liu, Xiuqiang He","url":"https://doi.org/10.1145/3773078.3831834","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3773078.3831834","institutions":[{"name":"Shenzhen Technology University","nameZh":"深圳技术大学","rorId":"04qzpec27","authorIndexes":[0,1,9]},{"name":"Ant Group","nameZh":"蚂蚁集团","rorId":"00g5w7n47","authorIndexes":[2,3,4,5]},{"name":"Shenzhen University","nameZh":"深圳大学","rorId":"01vy4gh70","authorIndexes":[6,7,8]}]}},
+    {"track":"Main","topicName":"Foundations of recommender systems","subtopicName":"Sequential & Session-Based Recommendation","anthologyId":"10.1145/3773078.3831761","title":"CONGA: Continual Neural Gated Architecture for Long-History Sequential Recommendation","authors":"Hoang Vu Le, Tuong Bach Hy Nguyen, Bac Le","url":"https://doi.org/10.1145/3773078.3831761","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3773078.3831761","institutions":[{"name":"Faculty of Information Technology, University of Science, Vietnam National University, Ho Chi Minh, Vietnam","authorIndexes":[0,1]},{"name":"Computer Science, Faculty of Information Technology, University of Science, Vietnam National University, Ho Chi Minh, Vietnam","authorIndexes":[2]}]}},
+    {"track":"Main","topicName":"Recommenders for multi-stakeholder, cross-domain, and multimodal contexts","subtopicName":"Cross-Domain & Cold-Start Recommendation","anthologyId":"10.1145/3773078.3831755","title":"Calibrating User Preferences for Cross-Domain Recommendation via Target-Guided Representation Mapping","authors":"Guohang Zeng, Jie Lu, Guangquan Zhang","url":"https://doi.org/10.1145/3773078.3831755","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3773078.3831755","institutions":[{"name":"University of Technology Sydney","nameZh":"悉尼科技大学","rorId":"03f0f6041","authorIndexes":[0,1,2]}]}},
+    {"track":"Main","topicName":"Generative, agentic, and reasoning-based recommendation","subtopicName":"Generative & Language Model Recommendation","anthologyId":"10.1145/3773078.3831769","title":"Coarse-to-Fine Long-term Interest Modeling for Generative Recommendation","authors":"Shiteng Cao, Junda She, Bin Zeng, Ji Liu, Chengcheng Guo, Kuo Cai, Qiang Luo, Ruiming Tang, Han Li, Kun Gai, Zhiheng Li, Cheng Yang","url":"https://doi.org/10.1145/3773078.3831769","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3773078.3831769","institutions":[{"name":"Tsinghua University","nameZh":"清华大学","rorId":"03cve4549","authorIndexes":[0,10]},{"name":"Beijing University of Posts and Telecommunications","nameZh":"北京邮电大学","rorId":"04w9fbh59","authorIndexes":[1,11]},{"name":"Kuaishou Inc., Beijing, China","authorIndexes":[2,3,4,5,6,7,8,9]}]}},
+    {"track":"Main","topicName":"Recommenders for multi-stakeholder, cross-domain, and multimodal contexts","subtopicName":"Generative & Language Model Recommendation","anthologyId":"10.1145/3773078.3831775","title":"Consensus vs. Dissent: Dynamic LLM Modeling of Subjective Preferences in Group Recommenders","authors":"Cedric Waterschoot, Nava Tintarev, Francesco Barile","url":"https://doi.org/10.1145/3773078.3831775","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3773078.3831775","institutions":[{"name":"Maastricht University","rorId":"02jz4aj89","authorIndexes":[0,1,2]}]}},
+    {"track":"Main","topicName":"Recommenders for multi-stakeholder, cross-domain, and multimodal contexts","subtopicName":"User Preference & Personalization Modeling","anthologyId":"10.1145/3773078.3831839","title":"Dart: Adaptive Tweedie Objective Mitigates the σ Escape Route in Cross-Platform Popularity Prediction","authors":"Tomohiro Mimura, Xiao Han","url":"https://doi.org/10.1145/3773078.3831839","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3773078.3831839","institutions":[{"name":"NTT DOCOMO. INC., Tokyo, Japan","authorIndexes":[0,1]}]}},
+    {"track":"Main","topicName":"Foundations of recommender systems","subtopicName":"Sequential & Session-Based Recommendation","anthologyId":"10.1145/3773078.3831823","title":"DP-Rec: Towards Dynamic Patching for Efficient Long-Sequence Recommendation","authors":"Dwipam Katariya, Thomas Caputo, Akshat Shreemali, Juan Manuel Origgi, Nikita Seleznev, Pranab Mohanty, Kalanand Mishra, Nam Nguyen, James Montgomery","url":"https://doi.org/10.1145/3773078.3831823","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3773078.3831823","institutions":[{"name":"Capital One, AI Foundations, McLean, VA, USA","authorIndexes":[0,1,8]},{"name":"Capital One, AI Foundations, New York, NY, USA","authorIndexes":[2,3,7]},{"name":"Capital One, AI Foundations, Boston, MA, USA","authorIndexes":[4]},{"name":"Capital One, AI Foundations, Seattle, WA, USA","authorIndexes":[5]},{"name":"Capital One, AI Foundations, San Jose, CA, USA","authorIndexes":[6]}]}},
+    {"track":"Main","topicName":"Recommenders for multi-stakeholder, cross-domain, and multimodal contexts","subtopicName":"Cross-Domain & Cold-Start Recommendation","anthologyId":"10.1145/3773078.3831749","title":"DPGFlow: Decoupled Preference Guided Flow Matching for Cross Domain Sequential Recommendation","authors":"Xiaoxin Ye, Chengkai Huang, Hongtao Huang, Shoujin Wang, Lina Yao","url":"https://doi.org/10.1145/3773078.3831749","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3773078.3831749","institutions":[{"name":"University of New South Wales","nameZh":"新南威尔士大学","authorIndexes":[0,1,2]},{"name":"Macquarie University","nameZh":"麦考瑞大学","rorId":"01sf06y89","authorIndexes":[1]},{"name":"University of Technology Sydney","nameZh":"悉尼科技大学","rorId":"03f0f6041","authorIndexes":[3]},{"name":"Computer Science and Engineering, CSIRO’s Data61 and University of New South Wales, Sydney, Australia","authorIndexes":[4]}]}},
+    {"track":"Main","topicName":"Generative, agentic, and reasoning-based recommendation","subtopicName":"Generative & Language Model Recommendation","anthologyId":"10.1145/3773078.3831742","title":"DPGR: Dual-Domain Spatiotemporal Generative Retrieval for Intent-Aware Local Life Service Recommendation","authors":"Lei Shao, Fei Xiong, Meng Wang, Shiqi Tian, Zihan Yang, Ran Li, Xing Dong, Ming Liu, Hao Gu","url":"https://doi.org/10.1145/3773078.3831742","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3773078.3831742","institutions":[{"name":"Meituan","nameZh":"美团","rorId":"0272kpg92","authorIndexes":[0,1,2,3,4,5,6,7,8]}]}},
+    {"track":"Main","topicName":"Fairness, safety, diversity, bias-mitigation, and societal impact of recommender systems","subtopicName":"Fairness, Debiasing & Evaluation in Recommendation","anthologyId":"10.1145/3773078.3831836","title":"Decoupled Learning and Selection in Slate Recommendation for Privacy and Stability Under Noisy Scores","authors":"Sam Urmian, Qinyi Liu, Mohammad Khalil","url":"https://doi.org/10.1145/3773078.3831836","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3773078.3831836","institutions":[{"name":"University of Bergen","nameZh":"卑尔根大学","rorId":"03zga2b32","authorIndexes":[0,1,2]}]}},
+    {"track":"Main","topicName":"Explainability, transparency, and user control in recommender systems","subtopicName":"User Preference & Personalization Modeling","anthologyId":"10.1145/3773078.3831744","title":"Do We Care About Personalization and Explainability? An Interview Study with News Recommendation Engineers","authors":"Jasmin Kareem, Siddharth Mehrotra, Martijn Willemsen, Maarten de Rijke","url":"https://doi.org/10.1145/3773078.3831744","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3773078.3831744","institutions":[{"name":"University of Amsterdam","nameZh":"阿姆斯特丹大学","rorId":"04dkp9463","authorIndexes":[0,3]},{"name":"Jheronimus Academy of Data Science, 's-Hertogenbosch, Netherlands","authorIndexes":[0,2]},{"name":"Birla Institute of Technology and Science, Pilani","rorId":"001p3jz28","authorIndexes":[1]},{"name":"Eindhoven University of Technology","nameZh":"埃因霍温理工大学","rorId":"02c2kyt77","authorIndexes":[2]}]}},
+    {"track":"Main","topicName":"Recommenders for multi-stakeholder, cross-domain, and multimodal contexts","subtopicName":"Multimodal Recommendation","anthologyId":"10.1145/3773078.3831810","title":"Do We Really Need LLMs to Augment All? A Selective Augmentation Framework with Lightweight Language Models for Multimodal CTR Prediction","authors":"Ziyun Chen, Yuhan Wang, Honghao Li, Mengzi Tang, Qing Xie, Yongjian Liu","url":"https://doi.org/10.1145/3773078.3831810","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3773078.3831810","institutions":[{"name":"Wuhan University of Technology","nameZh":"武汉理工大学","rorId":"03fe7t173","authorIndexes":[0,1,3,4,5]},{"name":"Anhui University","nameZh":"安徽大学","rorId":"05th6yx34","authorIndexes":[2]}]}},
+    {"track":"Main","topicName":"Recommenders for multi-stakeholder, cross-domain, and multimodal contexts","subtopicName":"Cross-Domain & Cold-Start Recommendation","anthologyId":"10.1145/3773078.3831777","title":"Empowering Cross-Domain Sequential Recommendation with Hybrid Tokenization and Serial-Parallel Decoding","authors":"Yuxuan Hu, Yuhao Wang, Tianbo Huang, Chao Zhang, Ziwei Liu, Lihua Zhang, Xiangyu Zhao","url":"https://doi.org/10.1145/3773078.3831777","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3773078.3831777","institutions":[{"name":"City University of Hong Kong","nameZh":"香港城市大学","rorId":"03q8dnn23","authorIndexes":[0,1,3,4,6]},{"name":"ByteDance","nameZh":"字节跳动","authorIndexes":[2,5]}]}},
+    {"track":"Main","topicName":"Foundations of recommender systems","subtopicName":"Sequential & Session-Based Recommendation","anthologyId":"10.1145/3773078.3831798","title":"Residual Dominance as a Structural Account of Last-Item Reliance in Causal Self-Attention Recommenders","authors":"Keito Kozaki, Keigo Sakurai, Ren Togo, Takahiro Ogawa, Miki Haseyama","url":"https://doi.org/10.1145/3773078.3831798","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3773078.3831798","institutions":[{"name":"Hokkaido University","nameZh":"北海道大学","rorId":"02e16g702","authorIndexes":[0,1,2,3,4]}]}},
+    {"track":"Main","topicName":"Explainability, transparency, and user control in recommender systems","subtopicName":"Fairness, Debiasing & Evaluation in Recommendation","anthologyId":"10.1145/3773078.3831792","title":"FASC: A Feature Aspect-Level Sentiment Consistency Framework for Explainable Recommendation Evaluation","authors":"Chenfu Yu, Qinglin Huang, Xiaoxuan Shen, Qian Wan, Zhicheng Dai, Jianwen Sun, Ruxia Liang","url":"https://doi.org/10.1145/3773078.3831792","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3773078.3831792","institutions":[{"name":"Central China Normal University","nameZh":"华中师范大学","rorId":"03x1jna21","authorIndexes":[0,1,2,3,4,5,6]},{"name":"the National Engineering Research Center of Educational Big Data","authorIndexes":[6]}]}},
+    {"track":"Main","topicName":"Foundations of recommender systems","subtopicName":"Sequential & Session-Based Recommendation","anthologyId":"10.1145/3773078.3831797","title":"FiCoRec: Fine-Grained Contrastive Learning with Dual Aggregation for Sequential Recommendation","authors":"Shun Zhang, Ziqiang Yin, Runsen Zhang, Junliang Pan","url":"https://doi.org/10.1145/3773078.3831797","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3773078.3831797","institutions":[{"name":"Anhui University","nameZh":"安徽大学","rorId":"05th6yx34","authorIndexes":[0,1,2,3]}]}},
+    {"track":"Main","topicName":"Fairness, safety, diversity, bias-mitigation, and societal impact of recommender systems","subtopicName":"Fairness, Debiasing & Evaluation in Recommendation","anthologyId":"10.1145/3773078.3831808","title":"From Constraint to Control: Modeling Expected Fairness in Ranking Systems","authors":"Tristan Cladière, Antoine Gourru, Bissan Audeh, Christine Largeron","url":"https://doi.org/10.1145/3773078.3831808","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3773078.3831808","institutions":[{"name":"Laboratoire Hubert Curien, UMR CNRS 5516, Saint-Etienne, France","authorIndexes":[0,1,3]},{"name":"Konduco, Rillieux-la-Pape, France","authorIndexes":[2]}]}},
+    {"track":"Main","topicName":"Foundations of recommender systems","subtopicName":"Collaborative Filtering & Graph Recommendation","anthologyId":"10.1145/3773078.3831790","title":"GSPRec: On Improving Item Representations in Graph Signal Processing for Collaborative Filtering","authors":"Ahmad Bin Rabiah, Julian McAuley","url":"https://doi.org/10.1145/3773078.3831790","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3773078.3831790","institutions":[{"name":"University of California San Diego","nameZh":"加州大学圣迭戈分校","rorId":"0168r3w48","authorIndexes":[0,1]}]}},
+    {"track":"Main","topicName":"Fairness, safety, diversity, bias-mitigation, and societal impact of recommender systems","subtopicName":"Fairness, Debiasing & Evaluation in Recommendation","anthologyId":"10.1145/3773078.3831805","title":"GTP: Mitigating Popularity Bias in PLM-based Sequential Recommendation via Group-Aware Token Pruning","authors":"Ruilin Yuan, Dugang Liu, Hao Chen, Zhong Ming","url":"https://doi.org/10.1145/3773078.3831805","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3773078.3831805","institutions":[{"name":"Shenzhen University","nameZh":"深圳大学","rorId":"01vy4gh70","authorIndexes":[0,1,2]},{"name":"Shenzhen Technology University","nameZh":"深圳技术大学","rorId":"04qzpec27","authorIndexes":[3]}]}},
+    {"track":"Main","topicName":"Foundations of recommender systems","subtopicName":"Collaborative Filtering & Graph Recommendation","anthologyId":"10.1145/3773078.3831765","title":"GateBoxGCN: Hard-Soft Gated Box Embeddings with Graph Convolution for Recommendation","authors":"Fan Mo, Takashi Wada, Rongqin Chen, Chongxian Chen, Xin Fan, Tianwei Chen, Hayato Yamana","url":"https://doi.org/10.1145/3773078.3831765","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3773078.3831765","institutions":[{"name":"ZOZO Research, Chiba, Japan","authorIndexes":[0,1,5]},{"name":"Waseda University","nameZh":"早稻田大学","rorId":"00ntfnx83","authorIndexes":[0,3,4,6]},{"name":"University of Macau","nameZh":"澳门大学","rorId":"01r4q9n85","authorIndexes":[2]}]}},
+    {"track":"Main","topicName":"Recommendation evaluation methodologies and metrics beyond accuracy","subtopicName":"Fairness, Debiasing & Evaluation in Recommendation","anthologyId":"10.1145/3773078.3831731","title":"Generalized Position-Based Model: Rethinking Position Weights in Ranking Off-Policy Evaluation","authors":"Norman Knyazev, Vito Bellini, Huseyin Yurtseven, Ben London","url":"https://doi.org/10.1145/3773078.3831731","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3773078.3831731","institutions":[{"name":"Radboud University Nijmegen","rorId":"016xsfp80","authorIndexes":[0]},{"name":"Amazon Music, Berlin, Germany","authorIndexes":[1,2]},{"name":"Amazon Music, Seattle, USA","authorIndexes":[3]}]}},
+    {"track":"Main","topicName":"Real-world applications, case studies, and deployment insights of recommenders","subtopicName":"User Preference & Personalization Modeling","anthologyId":"10.1145/3773078.3831767","title":"Generating Personalized Images for Sparse-Interaction Users with Uncertainty-Aware Retrieval and Dense Knowledge Guidance","authors":"Yuting Zhang, Ying Sun, Dazhong Shen, Ziwei Xie, Feng Liu, Changwang Zhang, Xiang Liu, Jun Wang, Hui Xiong","url":"https://doi.org/10.1145/3773078.3831767","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3773078.3831767","institutions":[{"name":"The Hong Kong University of Science and Technology (Guangzhou)","nameZh":"香港科技大学（广州）","rorId":"050h0vm43","authorIndexes":[0,8]},{"name":"National University of Defense Technology","nameZh":"国防科技大学","rorId":"05d2yfz11","authorIndexes":[1]},{"name":"National Key Laboratory of Big Data and Decision, Changsha, Hunan, China","authorIndexes":[1]},{"name":"Nanjing University of Aeronautics and Astronautics","nameZh":"南京航空航天大学","rorId":"01scyh794","authorIndexes":[2]},{"name":"OPPO Research Institute, Shenzhen, Guangdong, China","authorIndexes":[3,4,5,7]},{"name":"OPPO Internet Services System, Shenzhen, Guangdong, China","authorIndexes":[6]}]}},
+    {"track":"Main","topicName":"Fairness, safety, diversity, bias-mitigation, and societal impact of recommender systems","subtopicName":"Fairness, Debiasing & Evaluation in Recommendation","anthologyId":"10.1145/3773078.3831832","title":"Give the Long-tail More SPACE: Promoting Provider Fairness in Next POI Recommendation","authors":"Anran Zhang, Jiaqi Jiang, Jiahui Jin, Yuhan Zhao","url":"https://doi.org/10.1145/3773078.3831832","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3773078.3831832","institutions":[{"name":"Southeast University","nameZh":"东南大学","rorId":"04ct4d772","authorIndexes":[0,1,2]},{"name":"Hong Kong Baptist University","nameZh":"香港浸会大学","rorId":"0145fw131","authorIndexes":[3]}]}},
+    {"track":"Main","topicName":"Foundations of recommender systems","subtopicName":"Sequential & Session-Based Recommendation","anthologyId":"10.1145/3773078.3831793","title":"Hamiltonian Spectral-Temporal Dissipative Dynamics for Sequential Recommendation","authors":"Shuiying Liao, P. Y. Mok","url":"https://doi.org/10.1145/3773078.3831793","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3773078.3831793","institutions":[{"name":"Hong Kong University of Science and Technology","nameZh":"香港科技大学","rorId":"00q4vv597","authorIndexes":[0,1]}]}},
+    {"track":"Main","topicName":"Generative, agentic, and reasoning-based recommendation","subtopicName":"Generative & Language Model Recommendation","anthologyId":"10.1145/3773078.3831740","title":"CoFiRec: Coarse-to-Fine Tokenization for Generative Recommendation","authors":"Tianxin Wei, Xuying Ning, Xuxing Chen, Ruizhong Qiu, Yupeng Hou, Yan Xie, Shuang Yang, Zhigang Hua, Jingrui He","url":"https://doi.org/10.1145/3773078.3831740","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3773078.3831740","institutions":[{"name":"University of Illinois Urbana-Champaign","nameZh":"伊利诺伊大学厄巴纳-香槟分校","rorId":"047426m28","authorIndexes":[0,1,3,8]},{"name":"Meta","authorIndexes":[2,5,6,7]},{"name":"University of California San Diego","nameZh":"加州大学圣迭戈分校","rorId":"0168r3w48","authorIndexes":[4]}]}},
+    {"track":"Main","topicName":"Real-world applications, case studies, and deployment insights of recommenders","subtopicName":"Generative & Language Model Recommendation","anthologyId":"10.1145/3773078.3831753","title":"Improving Rare Medication Recommendation with Counterfactual Data Augmentation and Large Language Models","authors":"Shinhwan Kang, Soo Yong Lee, Jaewon Kim, Kijung Shin, Buru Chang","url":"https://doi.org/10.1145/3773078.3831753","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3773078.3831753","institutions":[{"name":"Korea Advanced Institute of Science and Technology","nameZh":"韩国科学技术院","rorId":"05apxxy63","authorIndexes":[0,1,2,3]},{"name":"Korea University","rorId":"047dqcg40","nameZh":"高丽大学","authorIndexes":[4]}]}},
+    {"track":"Main","topicName":"Foundations of recommender systems","subtopicName":"Sequential & Session-Based Recommendation","anthologyId":"10.1145/3773078.3831795","title":"Information-Aware Long Sequence Compression for Sequential Recommendation","authors":"Wooseung Kang, Minje Kim, Suwon Lee, Gun-Woo Kim, Sang-Min Choi","url":"https://doi.org/10.1145/3773078.3831795","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3773078.3831795","institutions":[{"name":"Gyeongsang National University","nameZh":"庆尚国立大学","rorId":"00saywf64","authorIndexes":[0,1,2,3,4]}]}},
+    {"track":"Main","topicName":"Human-centered and interactive recommendation","subtopicName":"User Preference & Personalization Modeling","anthologyId":"10.1145/3773078.3831787","title":"Inverse Theory of Mind Modeling for Content Recommendation: From Web Browsing to Dynamic Intelligent Interfaces","authors":"Mengyu Chen, Feiyu Lu, Chun-Fu Chen, Lucas Vinh Tran, Jay Katukuri","url":"https://doi.org/10.1145/3773078.3831787","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3773078.3831787","institutions":[{"name":"JPMorganChase, New York City, NY, USA","authorIndexes":[0,1,2]},{"name":"JPMorganChase, London, United Kingdom","authorIndexes":[3]},{"name":"JPMorganChase, Palo Alto, CA, USA","authorIndexes":[4]}]}},
+    {"track":"Main","topicName":"Recommenders for multi-stakeholder, cross-domain, and multimodal contexts","subtopicName":"Multimodal Recommendation","anthologyId":"10.1145/3773078.3831760","title":"Learning Sparse Representations of Multimodal Content for Enhanced Cold Item Recommendation","authors":"Gregor Meehan, Johan Pauwels","url":"https://doi.org/10.1145/3773078.3831760","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3773078.3831760","institutions":[{"name":"Queen Mary University of London","nameZh":"伦敦玛丽女王大学","rorId":"026zzn846","authorIndexes":[0,1]}]}},
+    {"track":"Main","topicName":"Recommenders for multi-stakeholder, cross-domain, and multimodal contexts","subtopicName":"User Preference & Personalization Modeling","anthologyId":"10.1145/3773078.3831764","title":"MODE: Mutual Optimality in Direct Effects of Reciprocal Recommendations in Matching Markets","authors":"Yoji Tomita","url":"https://doi.org/10.1145/3773078.3831764","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3773078.3831764","institutions":[{"name":"AI Lab, CyberAgent, Inc., Tokyo, Japan","authorIndexes":[0]}]}},
+    {"track":"Main","topicName":"Fairness, safety, diversity, bias-mitigation, and societal impact of recommender systems","subtopicName":"Fairness, Debiasing & Evaluation in Recommendation","anthologyId":"10.1145/3773078.3831778","title":"MaskPoison: Intent-Guided Poisoning Attacks on Sequential Recommendation via Masked Discrete Diffusion","authors":"Han Zhou, Hongxu Ma, Hui Fang, Jiayu Xu, Zhu Sun","url":"https://doi.org/10.1145/3773078.3831778","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3773078.3831778","institutions":[{"name":"Shanghai University of Finance and Economics","nameZh":"上海财经大学","rorId":"00wtvfq62","authorIndexes":[0,2,3]},{"name":"Fudan University","nameZh":"复旦大学","rorId":"013q1eq08","authorIndexes":[1]},{"name":"Singapore University of Technology and Design","nameZh":"新加坡科技设计大学","rorId":"05j6fvn87","authorIndexes":[4]}]}},
+    {"track":"Main","topicName":"Fairness, safety, diversity, bias-mitigation, and societal impact of recommender systems","subtopicName":"Fairness, Debiasing & Evaluation in Recommendation","anthologyId":"10.1145/3773078.3831733","title":"Membership Inference Attacks on In-Context Learning Recommendation","authors":"Jiajie He, Min-Chun Chen, Xintong Chen, Xinyang Fang, Yuechun Gu, Keke Chen","url":"https://doi.org/10.1145/3773078.3831733","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3773078.3831733","institutions":[{"name":"University of Maryland, Baltimore County","nameZh":"马里兰大学巴尔的摩县分校","rorId":"02qskvh78","authorIndexes":[0,1,4]},{"name":"McMaster University","nameZh":"麦克马斯特大学","rorId":"02fa3aq29","authorIndexes":[2]},{"name":"University of Southern California","nameZh":"南加州大学","rorId":"03taz7m60","authorIndexes":[3]},{"name":"University of Maryland at Baltimore County, Baltimore, MD, USA","authorIndexes":[5]}]}},
+    {"track":"Main","topicName":"Generative, agentic, and reasoning-based recommendation","subtopicName":"Generative & Language Model Recommendation","anthologyId":"10.1145/3773078.3831756","title":"Not All Branches Are Equal: Adaptive Semantic ID Construction for Generative Recommendation","authors":"Guy Hadad, Haggai Roitman, Bracha Shapira","url":"https://doi.org/10.1145/3773078.3831756","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3773078.3831756","institutions":[{"name":"Ben-Gurion University of the Negev","nameZh":"内盖夫本-古里安大学","rorId":"05tkyf982","authorIndexes":[0,1,2]}]}},
+    {"track":"Main","topicName":"Recommenders for multi-stakeholder, cross-domain, and multimodal contexts","subtopicName":"Candidate Retrieval & Ranking for Recommendation","anthologyId":"10.1145/3773078.3831781","title":"On Reranking Space for Multi-Tenant Retrieval with Adapted Queries","authors":"Jun Woo Chung, Weijie Zhao","url":"https://doi.org/10.1145/3773078.3831781","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3773078.3831781","institutions":[{"name":"Rochester Institute of Technology","nameZh":"罗切斯特理工学院","rorId":"00v4yb702","authorIndexes":[0,1]}]}},
+    {"track":"Main","topicName":"Recommendation evaluation methodologies and metrics beyond accuracy","subtopicName":"Fairness, Debiasing & Evaluation in Recommendation","anthologyId":"10.1145/3773078.3831818","title":"On the Convergent Validity of Offline Evaluation Designs for Recommender Systems","authors":"Sushobhan Parajuli, Samira Vaez Barenji, Michael D. Ekstrand","url":"https://doi.org/10.1145/3773078.3831818","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3773078.3831818","institutions":[{"name":"Drexel University","nameZh":"德雷塞尔大学","rorId":"04bdffz58","authorIndexes":[0,1,2]}]}},
+    {"track":"Main","topicName":"Foundations of recommender systems","subtopicName":"User Preference & Personalization Modeling","anthologyId":"10.1145/3773078.3831754","title":"Probabilistic Residual Learning for Online Recommendations","authors":"Wenyuan Wang, Yusong Zhao, Zihao Xu, Hengyi Wang, Qi Xu, Zhigang Hua, Yan Xie, Yi Wang, Zihao Zhao, Bo Long, Chengzhi Mao, Shuang Yang, Hengguan Huang, Hao Wang","url":"https://doi.org/10.1145/3773078.3831754","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3773078.3831754","institutions":[{"name":"Rutgers University","nameZh":"罗格斯大学","authorIndexes":[0,1,2,3,7,8,10,13]},{"name":"Meta","authorIndexes":[4,5,6,9,11]},{"name":"University of Copenhagen","nameZh":"哥本哈根大学","rorId":"035b05819","authorIndexes":[12]}]}},
+    {"track":"Main","topicName":"Foundations of recommender systems","subtopicName":"Sequential & Session-Based Recommendation","anthologyId":"10.1145/3773078.3831773","title":"Purifying Interaction Sequences: Topology-Aware Spectral Denoising for Side-Information Integrated Sequential Recommendation","authors":"Yang Jiao, Chao Yang, Bin Jiang, Junhao Gao","url":"https://doi.org/10.1145/3773078.3831773","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3773078.3831773","institutions":[{"name":"Hunan University","nameZh":"湖南大学","rorId":"05htk5m33","authorIndexes":[0,1,2,3]}]}},
+    {"track":"Main","topicName":"Generative, agentic, and reasoning-based recommendation","subtopicName":"Agent-Based Recommendation","anthologyId":"10.1145/3773078.3831821","title":"RecRec: Latent Interests Recursive Reasoning for Sequential Recommendation","authors":"Wenhao Deng, Junchen Fu, Hanwen Du, Alexandros Karatzoglou, Ioannis Arapakis, Hangjun Guo, Kaiwen Zheng, Yongxin Ni, Joemon M. Jose","url":"https://doi.org/10.1145/3773078.3831821","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3773078.3831821","institutions":[{"name":"University of Glasgow","nameZh":"格拉斯哥大学","rorId":"00vtgdb53","authorIndexes":[0,1,6,8]},{"name":"The Ohio State University","nameZh":"俄亥俄州立大学","rorId":"00rs6vg23","authorIndexes":[2]},{"name":"Amazon","nameZh":"亚马逊","authorIndexes":[3]},{"name":"Telefónica Scientific Research, Barcelona, Spain","authorIndexes":[4]},{"name":"Carnegie Mellon University","nameZh":"卡内基梅隆大学","rorId":"05x2bcf33","authorIndexes":[5]},{"name":"National University of Singapore","nameZh":"新加坡国立大学","rorId":"01tgyzw49","authorIndexes":[7]}]}},
+    {"track":"Main","topicName":"Fairness, safety, diversity, bias-mitigation, and societal impact of recommender systems","subtopicName":"Fairness, Debiasing & Evaluation in Recommendation","anthologyId":"10.1145/3773078.3831751","title":"Reducing Perceived Polarization through Affect-Balanced News Reframing","authors":"Jia-Hua Jeng, Alain D. Starke, David Elsweiler, Christoph Trattner","url":"https://doi.org/10.1145/3773078.3831751","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3773078.3831751","institutions":[{"name":"University of Bergen","nameZh":"卑尔根大学","rorId":"03zga2b32","authorIndexes":[0,1,3]},{"name":"University of Amsterdam","nameZh":"阿姆斯特丹大学","rorId":"04dkp9463","authorIndexes":[1]},{"name":"University of Regensburg","rorId":"01eezs655","authorIndexes":[2]}]}},
+    {"track":"Main","topicName":"Generative, agentic, and reasoning-based recommendation","subtopicName":"Generative & Language Model Recommendation","anthologyId":"10.1145/3773078.3831745","title":"SAGE: Sequence-level Adaptive Gradient Evolution for Generative Recommendation","authors":"Yu Xie, Xingkai Ren, Qi Ying, Di Jia, Yao Hu","url":"https://doi.org/10.1145/3773078.3831745","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3773078.3831745","institutions":[{"name":"Xiaohongshu","nameZh":"小红书","authorIndexes":[0,1,2,3,4]}]}},
+    {"track":"Main","topicName":"Real-world applications, case studies, and deployment insights of recommenders","subtopicName":"Candidate Retrieval & Ranking for Recommendation","anthologyId":"10.1145/3773078.3831757","title":"SPEAR: Selection-aware Personalized End-to-end Adaptive Rewriting and Retrieval for Community Search","authors":"Wenbin Wu, Yuzhong Wu, Yufan Xu, Kuan Fang, Xing Xu, Cheng Ye, Xiaobin Hu","url":"https://doi.org/10.1145/3773078.3831757","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3773078.3831757","institutions":[{"name":"National University of Singapore","nameZh":"新加坡国立大学","rorId":"01tgyzw49","authorIndexes":[0,6]},{"name":"Shanghai Dewu Information Group Co., Ltd., Shanghai, Shanghai, China","authorIndexes":[1,2,3,4,5]}]}},
+    {"track":"Main","topicName":"Fairness, safety, diversity, bias-mitigation, and societal impact of recommender systems","subtopicName":"Fairness, Debiasing & Evaluation in Recommendation","anthologyId":"10.1145/3773078.3831783","title":"Safety-Aware Next-POI Recommendation with Large Language Models","authors":"Rami Zaboura, Ludovico Boratto, Adir Solomon","url":"https://doi.org/10.1145/3773078.3831783","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3773078.3831783","institutions":[{"name":"University of Haifa","rorId":"02f009v59","authorIndexes":[0,2]},{"name":"University of Cagliari","rorId":"003109y17","authorIndexes":[1]}]}},
+    {"track":"Main","topicName":"Recommendation evaluation methodologies and metrics beyond accuracy","subtopicName":"Agent-Based Recommendation","anthologyId":"10.1145/3773078.3831840","title":"Simulating Diverse User Behavioral Stereotypes for Evaluating Agentic Conversational Recommenders","authors":"Alessandro Petruzzelli, Alessandro Francesco Maria Martina, Cataldo Musto, Marco de Gemmis, Pasquale Lops, Giovanni Semeraro","url":"https://doi.org/10.1145/3773078.3831840","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3773078.3831840","institutions":[{"name":"University of Bari Aldo Moro","rorId":"027ynra39","authorIndexes":[0,2,3,4,5]},{"name":"University of Pisa","nameZh":"比萨大学","rorId":"03ad39j10","authorIndexes":[1]}]}},
+    {"track":"Main","topicName":"Foundations of recommender systems","subtopicName":"Collaborative Filtering & Graph Recommendation","anthologyId":"10.1145/3773078.3831837","title":"Stabilizing Stability and Plasticity in Graph-based Continual Recommender System","authors":"Yixin Chen, Xiangmeng Wang, Qian Li","url":"https://doi.org/10.1145/3773078.3831837","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3773078.3831837","institutions":[{"name":"Jilin University","nameZh":"吉林大学","rorId":"00js3aw79","authorIndexes":[0]},{"name":"Hong Kong Polytechnic University","nameZh":"香港理工大学","rorId":"0030zas98","authorIndexes":[1]},{"name":"Curtin University","rorId":"02n415q13","authorIndexes":[2]}]}},
+    {"track":"Main","topicName":"Fairness, safety, diversity, bias-mitigation, and societal impact of recommender systems","subtopicName":"Sequential & Session-Based Recommendation","anthologyId":"10.1145/3773078.3831762","title":"TAGRec: Tailness-Aware Gate for Sequential Recommendation under Long-Tailed Distributions","authors":"Fengying Li, Jiawei Gao, Sen Li, Rongsheng Dong","url":"https://doi.org/10.1145/3773078.3831762","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3773078.3831762","institutions":[{"name":"Guilin University of Electronic Technology","nameZh":"桂林电子科技大学","rorId":"05arjae42","authorIndexes":[0,1,3]},{"name":"Guangxi Key Laboratory of Digital Infrastructure, Guangxi Zhuang Autonomous Region Information Center, Nanning, China","authorIndexes":[2]}]}},
+    {"track":"Main","topicName":"Explainability, transparency, and user control in recommender systems","subtopicName":"Fairness, Debiasing & Evaluation in Recommendation","anthologyId":"10.1145/3773078.3831796","title":"TRACE: Targeted Ranking-Aware Counterfactual Explanation for Sequential Recommendation","authors":"Ungsik Kim, Sang-Min Choi, Gun-Woo Kim, Suwon Lee","url":"https://doi.org/10.1145/3773078.3831796","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3773078.3831796","institutions":[{"name":"Gyeongsang National University","nameZh":"庆尚国立大学","rorId":"00saywf64","authorIndexes":[0,1,2,3]}]}},
+    {"track":"Main","topicName":"Recommendation evaluation methodologies and metrics beyond accuracy","subtopicName":"Fairness, Debiasing & Evaluation in Recommendation","anthologyId":"10.1145/3773078.3831812","title":"TSMOO: Solving Multi-Objective Experimentation with Constrained Thompson Sampling","authors":"Krishna Chaitanya Kalagarla, Yi Liu, Lin Chai, Wenyang Liu","url":"https://doi.org/10.1145/3773078.3831812","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3773078.3831812","institutions":[{"name":"Amazon","nameZh":"亚马逊","authorIndexes":[0,1,2,3]}]}},
+    {"track":"Main","topicName":"Recommendation evaluation methodologies and metrics beyond accuracy","subtopicName":"Fairness, Debiasing & Evaluation in Recommendation","anthologyId":"10.1145/3773078.3831774","title":"The Cost of Continuous Time: Diagnosing Solver Sensitivity in Recommenders and Mitigating It via Training-Free Routing","authors":"Zixu Li, Sergio Augusto Romaña Ibarra","url":"https://doi.org/10.1145/3773078.3831774","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3773078.3831774","institutions":[{"name":"Sun Yat-sen University","nameZh":"中山大学","rorId":"0064kty71","authorIndexes":[0,1]}]}},
+    {"track":"Main","topicName":"Explainability, transparency, and user control in recommender systems","subtopicName":"Fairness, Debiasing & Evaluation in Recommendation","anthologyId":"10.1145/3773078.3831835","title":"The Utility of LLMs in Recommender Systems Explanation Evaluation","authors":"Kathrin Wardatzky, Oana Inel, Luca Rossetto, Abraham Bernstein","url":"https://doi.org/10.1145/3773078.3831835","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3773078.3831835","institutions":[{"name":"University of Zurich","nameZh":"苏黎世大学","rorId":"02crff812","authorIndexes":[0,1,3]},{"name":"Dublin City University","nameZh":"都柏林城市大学","rorId":"04a1a1e81","authorIndexes":[2]}]}},
+    {"track":"Main","topicName":"Human-centered and interactive recommendation","subtopicName":"User Preference & Personalization Modeling","anthologyId":"10.1145/3773078.3831822","title":"There’s Something About You: Epistemic Recommendation for Latent Interest Discovery","authors":"Daniel Nemirovsky, Priya Nirmal Singh Khokher, Adarsh Jois, Marco Zagha, Joaquin Delgado","url":"https://doi.org/10.1145/3773078.3831822","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3773078.3831822","institutions":[{"name":"Disney, San Francisco, CA, USA","authorIndexes":[0]},{"name":"Disney, Seattle, WA, USA","authorIndexes":[1]},{"name":"Disney, Seattle, USA","authorIndexes":[2]},{"name":"Disney, San Francisco, USA","authorIndexes":[3,4]}]}},
+    {"track":"Main","topicName":"Generative, agentic, and reasoning-based recommendation","subtopicName":"Generative & Language Model Recommendation","anthologyId":"10.1145/3773078.3831780","title":"Topology-Aware Tokenization for Generative Recommendation","authors":"Yaokun Liu, Yifan Liu, Zhenrui Yue, Gyuseok Lee, Zelin Li, Ruichen Yao, Dong Wang","url":"https://doi.org/10.1145/3773078.3831780","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3773078.3831780","institutions":[{"name":"University of Illinois Urbana-Champaign","nameZh":"伊利诺伊大学厄巴纳-香槟分校","rorId":"047426m28","authorIndexes":[0,1,2,3,4,5,6]}]}},
+    {"track":"Main","topicName":"Real-world applications, case studies, and deployment insights of recommenders","subtopicName":"User Preference & Personalization Modeling","anthologyId":"10.1145/3773078.3831788","title":"Towards welfare-oriented recommendations in activity-travel behavior","authors":"Ekin Ugurel, Takahiro Yabe","url":"https://doi.org/10.1145/3773078.3831788","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3773078.3831788","institutions":[{"name":"New York University","nameZh":"纽约大学","rorId":"0190ak572","authorIndexes":[0,1]},{"name":"University of Houston","nameZh":"休斯敦大学","rorId":"048sx0r50","authorIndexes":[0]}]}},
+    {"track":"Main","topicName":"Generative, agentic, and reasoning-based recommendation","subtopicName":"Generative & Language Model Recommendation","anthologyId":"10.1145/3773078.3831776","title":"UniRec: A Unified Expressive-Aligned Generative Recommendation Framework for E-commerce","authors":"Ziliang Wang, Gaoyun Lin, Xuesi Wang, Shaoqiang Liang, Yili Huang, Weijie Bian, Li Zhang, Mingchen Cai, Jian Dong, Guanxing Zhang","url":"https://doi.org/10.1145/3773078.3831776","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3773078.3831776","institutions":[{"name":"Shopee, Singapore, Singapore","authorIndexes":[0,1,2,3,4,5,6,7,8,9]}]}},
+    {"track":"Main","topicName":"Explainability, transparency, and user control in recommender systems","subtopicName":"Fairness, Debiasing & Evaluation in Recommendation","anthologyId":"10.1145/3773078.3831752","title":"When Do Contrastive Explanations Really Matter in Recommender Systems?","authors":"Thi Ngoc Trang Tran, Sebastian Lubos, Alexander Felfernig, Mehrdad Rostami, Viet-Man Le, Damian Garber","url":"https://doi.org/10.1145/3773078.3831752","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3773078.3831752","institutions":[{"name":"Graz University of Technology","nameZh":"格拉茨工业大学","rorId":"00d7xrm67","authorIndexes":[0,1,2,4,5]},{"name":"University of Oulu","nameZh":"奥卢大学","rorId":"03yj89h83","authorIndexes":[3]}]}},
+    {"track":"Main","topicName":"Explainability, transparency, and user control in recommender systems","subtopicName":"User Preference & Personalization Modeling","anthologyId":"10.1145/3773078.3831820","title":"When attention is bounded, structure matters: personalizing recommendation explanations under time constraints","authors":"Deo Munduku, Elsa Negre","url":"https://doi.org/10.1145/3773078.3831820","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3773078.3831820","institutions":[{"name":"UMR CNRS 7243, LAMSADE, Paris-Dauphine University, PSL Research University, Paris, France","authorIndexes":[0,1]}]}},
+    {"track":"Main","topicName":"Foundations of recommender systems","subtopicName":"User Preference & Personalization Modeling","anthologyId":"10.1145/3773078.3831771","title":"Zero-Observation User Reactivation with Gap-Driven Dimensional Gating","authors":"Jiandong Ding, Tianying Liu, Fuyuan Liu, Huijie Qin, Tiandeng Wu","url":"https://doi.org/10.1145/3773078.3831771","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3773078.3831771","institutions":[{"name":"Fudan University","nameZh":"复旦大学","rorId":"013q1eq08","authorIndexes":[0]},{"name":"Huawei Technologies","nameZh":"华为","authorIndexes":[1,2,3,4]}]}},
+    {"track":"Main","topicName":"Real-world applications, case studies, and deployment insights of recommenders","subtopicName":"User Preference & Personalization Modeling","anthologyId":"10.1145/3773078.3831779","title":"A Causal Transformer Multi-Touch Attribution with Dual Debiasing and Explainable Visualization for Advertising Recommendation","authors":"Jiarong Zhang, Jing Gao","url":"https://doi.org/10.1145/3773078.3831779","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3773078.3831779","institutions":[{"name":"Qingdao Huanghai University","rorId":"05e1zbn94","authorIndexes":[0,1]}]}},
+    {"track":"Main","topicName":"Explainability, transparency, and user control in recommender systems","subtopicName":"User Preference & Personalization Modeling","anthologyId":"10.1145/3773078.3831784","title":"Assessing Sentiment Semantics in KG-Based Explainable Recommender Systems","authors":"Alejandro Ariza-Casabona, Pol Pastells, Ludovico Boratto, Maria Salamo","url":"https://doi.org/10.1145/3773078.3831784","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3773078.3831784","institutions":[{"name":"University of Barcelona","nameZh":"巴塞罗那大学","rorId":"021018s57","authorIndexes":[0,1,3]},{"name":"University of Cagliari","rorId":"003109y17","authorIndexes":[2]}]}},
+    {"track":"Main","topicName":"Generative, agentic, and reasoning-based recommendation","subtopicName":"Generative & Language Model Recommendation","anthologyId":"10.1145/3773078.3831831","title":"Beyond Index-Only RoPE: Integrating Time and Order for Generative Recommendation","authors":"Xiaokai Wei, Jiajun Wu, Daiyao Yi, Reza Shirkavand, Michelle Gong","url":"https://doi.org/10.1145/3773078.3831831","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3773078.3831831","institutions":[{"name":"Roblox, San Mateo, CA, USA","authorIndexes":[0,1,2]},{"name":"University of Maryland","nameZh":"马里兰大学","authorIndexes":[3]},{"name":"Roblox Corporation, San Mateo, USA","authorIndexes":[4]}]}},
+    {"track":"Main","topicName":"Real-world applications, case studies, and deployment insights of recommenders","subtopicName":"Generative & Language Model Recommendation","anthologyId":"10.1145/3773078.3831814","title":"BookForYou: Leveraging BART-Generated Narrative Tropes for Content-Based Book Recommendations","authors":"Ritu Rajesh Kanchi, Ruhul Amin Hazarika, Gopalakrishnan Thirumoorthy","url":"https://doi.org/10.1145/3773078.3831814","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3773078.3831814","institutions":[{"name":"Manipal Institute of Technology Bengaluru, Manipal Academy of Higher Education, Manipal, Karnataka, India","authorIndexes":[0,2]},{"name":"University of Calabria","nameZh":"卡拉布里亚大学","rorId":"02rc97e94","authorIndexes":[1]},{"name":"Department of Computer Science and Engineering, Indian Institute of Information Technology Design and Manufacturing, Kurnool, Andhra Pradesh, India","authorIndexes":[1]}]}},
+    {"track":"Main","topicName":"Fairness, safety, diversity, bias-mitigation, and societal impact of recommender systems","subtopicName":"Fairness, Debiasing & Evaluation in Recommendation","anthologyId":"10.1145/3773078.3831819","title":"Candidate Retrieval for Provider Fairness under Severe Recommendation Imbalance","authors":"Patrik Dokoupil, Ludovico Boratto, Ladislav Peška","url":"https://doi.org/10.1145/3773078.3831819","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3773078.3831819","institutions":[{"name":"Charles University","rorId":"024d6js02","authorIndexes":[0,2]},{"name":"University of Cagliari","rorId":"003109y17","authorIndexes":[1]}]}},
+    {"track":"Main","topicName":"Conversational, knowledge-based, and context-aware recommenders","subtopicName":"Conversational & Interactive Recommendation","anthologyId":"10.1145/3773078.3831803","title":"Choosing What Matters: Query-Aware Multimodal Routing for Conversational Recommendation","authors":"Piao Huilin, Seoin Choi, Junbo Shim, Hayoung Oh","url":"https://doi.org/10.1145/3773078.3831803","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3773078.3831803","institutions":[{"name":"Sungkyunkwan University","nameZh":"成均馆大学","rorId":"04q78tk20","authorIndexes":[0,1,2,3]}]}},
+    {"track":"Main","topicName":"Recommendation evaluation methodologies and metrics beyond accuracy","subtopicName":"Fairness, Debiasing & Evaluation in Recommendation","anthologyId":"10.1145/3773078.3831816","title":"Comparability for Recommendation Model Evaluation and Selection from a Multi-stakeholder Perspective","authors":"Stefania Ionescu, Ilia Shilov, Florian Dörfler","url":"https://doi.org/10.1145/3773078.3831816","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3773078.3831816","institutions":[{"name":"ETH Zurich","nameZh":"苏黎世联邦理工学院","rorId":"05a28rw58","authorIndexes":[0,1,2]}]}},
+    {"track":"Main","topicName":"Foundations of recommender systems","subtopicName":"Sequential & Session-Based Recommendation","anthologyId":"10.1145/3773078.3831766","title":"Covariance-Aware Newton-Schulz Orthogonalization for Noise-Robust Sequential Recommendation","authors":"Jinxin Hu, Hao Deng, Haibo Xing, Lingyu Mu","url":"https://doi.org/10.1145/3773078.3831766","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3773078.3831766","institutions":[{"name":"Alibaba International Digital Commerce Group, Beijing, China","authorIndexes":[0,1,3]},{"name":"Alibaba International Digital Commerce Group, Hang Zhou, China","authorIndexes":[2]}]}},
+    {"track":"Main","topicName":"Generative, agentic, and reasoning-based recommendation","subtopicName":"Generative & Language Model Recommendation","anthologyId":"10.1145/3773078.3831770","title":"Distribution-Level Contrastive Supervision for Generative Recommendation","authors":"Ziqi Xue, Dingxian Wang, Yimeng Bai, Shuai Zhu, Jialei Li, Xiaoyan Zhao, Frank Yang, Andrew Rabinovich, Yang Zhang, Pablo N. Mendes","url":"https://doi.org/10.1145/3773078.3831770","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3773078.3831770","institutions":[{"name":"University of Science and Technology of China","nameZh":"中国科学技术大学","rorId":"04c4dkn09","authorIndexes":[0,2,3,4]},{"name":"Upwork, Seattle, USA","authorIndexes":[1,6,7,9]},{"name":"Chinese University of Hong Kong","nameZh":"香港中文大学","rorId":"00t33hh48","authorIndexes":[5]},{"name":"National University of Singapore","nameZh":"新加坡国立大学","rorId":"01tgyzw49","authorIndexes":[8]}]}},
+    {"track":"Main","topicName":"Recommenders for multi-stakeholder, cross-domain, and multimodal contexts","subtopicName":"Cross-Domain & Cold-Start Recommendation","anthologyId":"10.1145/3773078.3831811","title":"Dual Conditional Diffusion for Generative Cross-Domain Recommendation via Disentangled Knowledge Transfer","authors":"Abhradeep Datta, Arin Gupta, Varun Tej Kasula, Ashok Singh Sairam","url":"https://doi.org/10.1145/3773078.3831811","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3773078.3831811","institutions":[{"name":"Indian Institute of Technology Guwahati","nameZh":"印度理工学院古瓦哈提分校","rorId":"0022nd079","authorIndexes":[0,2,3]},{"name":"Data Science, Meesho, Bengaluru, Karnataka, India","authorIndexes":[1]}]}},
+    {"track":"Main","topicName":"Explainability, transparency, and user control in recommender systems","subtopicName":"User Preference & Personalization Modeling","anthologyId":"10.1145/3773078.3831826","title":"On the Way to Explainable Course Recommendation: Enriching Graph-Based Modeling with Sequential Signals","authors":"Md Akib Zabed Khan, Dongsheng Luo, Agoritsa Polyzou","url":"https://doi.org/10.1145/3773078.3831826","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3773078.3831826","institutions":[{"name":"Christopher Newport University","rorId":"00m4rwq02","authorIndexes":[0]},{"name":"Florida International University","rorId":"02gz6gg07","authorIndexes":[1,2]}]}},
+    {"track":"Main","topicName":"Generative, agentic, and reasoning-based recommendation","subtopicName":"Generative & Language Model Recommendation","anthologyId":"10.1145/3773078.3831758","title":"GradSup: Gradient Superposition for Personalised and Scalable LLM Recommendation","authors":"Kanishka Dandeniya, Chirath Dasanayaka, Daswin De Silva, Sam Saltis, Shalinka Jayatilleke, Nishan Mills, Harsha Moraliyage","url":"https://doi.org/10.1145/3773078.3831758","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3773078.3831758","institutions":[{"name":"La Trobe University","nameZh":"拉筹伯大学","rorId":"01rxfrp27","authorIndexes":[0,1,2,4,5,6]},{"name":"Core dna, Melbourne, Australia","authorIndexes":[3]}]}},
+    {"track":"Main","topicName":"Real-world applications, case studies, and deployment insights of recommenders","subtopicName":"Candidate Retrieval & Ranking for Recommendation","anthologyId":"10.1145/3773078.3831759","title":"Hierarchical GTV Estimation: Bridging the Gap between Container-Level Ranking and Item-Level Conversion","authors":"Zerong Lan, Fan Zhang, Chuang Chen, Tianchun Huang, Teng Zhang, Xingxing Wang","url":"https://doi.org/10.1145/3773078.3831759","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3773078.3831759","institutions":[{"name":"Meituan","nameZh":"美团","rorId":"0272kpg92","authorIndexes":[0,1,2,3,4,5]}]}},
+    {"track":"Main","topicName":"Recommendation evaluation methodologies and metrics beyond accuracy","subtopicName":"Fairness, Debiasing & Evaluation in Recommendation","anthologyId":"10.1145/3773078.3831809","title":"Impression Share Prediction: An Offline Evaluation Task for Ranking Systems","authors":"Mohsen Malmir, Houssam Nassif, Danish Nasir Shaikh, Taher Rahgooy, Murat Bayir","url":"https://doi.org/10.1145/3773078.3831809","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3773078.3831809","institutions":[{"name":"Meta","authorIndexes":[0,1,2,3,4]}]}},
+    {"track":"Main","topicName":"Human-centered and interactive recommendation","subtopicName":"Conversational & Interactive Recommendation","anthologyId":"10.1145/3773078.3831813","title":"Interaction Modality and Trust: Investigating System-Driven Conversational Recommendation and Faceted Search","authors":"Laura Modre, Ahmadou Wagne, Thomas Elmar Kolb, Julia Neidhardt","url":"https://doi.org/10.1145/3773078.3831813","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3773078.3831813","institutions":[{"name":"Universität Wien, Vienna, Austria","authorIndexes":[0]},{"name":"Vienna University of Technology","nameZh":"维也纳工业大学","authorIndexes":[1,2,3]}]}},
+    {"track":"Main","topicName":"Conversational, knowledge-based, and context-aware recommenders","subtopicName":"Conversational & Interactive Recommendation","anthologyId":"10.1145/3773078.3831800","title":"LLM-as-a-Judge for Evaluating System Responses in Conversational Music Recommendation","authors":"Seungheon Doh, Bruno Sguerra, Sergio Oramas, Elena V. Epure, Juhan Nam","url":"https://doi.org/10.1145/3773078.3831800","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3773078.3831800","institutions":[{"name":"Korea Advanced Institute of Science and Technology","nameZh":"韩国科学技术院","rorId":"05apxxy63","authorIndexes":[0,4]},{"name":"Deezer Research, Paris, France","authorIndexes":[1]},{"name":"SiriusXM, New York, USA","authorIndexes":[2]},{"name":"Idiap Research Institute, Martigny, Switzerland","authorIndexes":[3]}]}},
+    {"track":"Main","topicName":"Generative, agentic, and reasoning-based recommendation","subtopicName":"Agent-Based Recommendation","anthologyId":"10.1145/3773078.3831794","title":"Personalized Recommendation Tool Learning via Autonomous Language Agents","authors":"Mingdai Yang, Zhiwei Liu, Weizhi Zhang, Yibo Wang, Hao Peng, Philip Yu","url":"https://doi.org/10.1145/3773078.3831794","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3773078.3831794","institutions":[{"name":"University of Illinois Chicago","nameZh":"伊利诺伊大学芝加哥分校","rorId":"02mpq6x41","authorIndexes":[0,2,3,5]},{"name":"Microsoft","nameZh":"微软","authorIndexes":[1]},{"name":"State Key Laboratory of Software Development Environment","nameZh":"软件开发环境国家重点实验室","rorId":"017r4dj03","authorIndexes":[4]},{"name":"Beihang University","nameZh":"北京航空航天大学","rorId":"00wk2mp56","authorIndexes":[4]}]}},
+    {"track":"Main","topicName":"Fairness, safety, diversity, bias-mitigation, and societal impact of recommender systems","subtopicName":"Fairness, Debiasing & Evaluation in Recommendation","anthologyId":"10.1145/3773078.3831801","title":"Position Bias Undermines Preference Consistency in Listwise LLM-Based Reranking","authors":"Ethan Bito, Yongli Ren, Estrid He","url":"https://doi.org/10.1145/3773078.3831801","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3773078.3831801","institutions":[{"name":"Royal Melbourne Institute of Technology","nameZh":"皇家墨尔本理工大学","authorIndexes":[0,1,2]}]}},
+    {"track":"Main","topicName":"Fairness, safety, diversity, bias-mitigation, and societal impact of recommender systems","subtopicName":"Fairness, Debiasing & Evaluation in Recommendation","anthologyId":"10.1145/3773078.3831838","title":"PriCoRec: A Privacy-Aware Cloud–Device Collaborative Framework for Ad Recommendation under Feature Constraints","authors":"Dairui Liu, Zhongyi Lu, Jitao Lu, Aghiles Salah, Mete Sertkan, Roger Zhe Li, Changhong Jin, Barry Smyth, Xingsheng Guo, Ruihai Dong","url":"https://doi.org/10.1145/3773078.3831838","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3773078.3831838","institutions":[{"name":"University College Dublin","nameZh":"都柏林大学","rorId":"05m7pjf47","authorIndexes":[0,1,2,6,7,9]},{"name":"Huawei Ireland Research Centre, Dublin, France","authorIndexes":[3]},{"name":"Huawei Ireland Research Centre, Dublin, Austria","authorIndexes":[4]},{"name":"Huawei Ireland Research Centre, Dublin, Ireland","authorIndexes":[5,8]}]}},
+    {"track":"Main","topicName":"Generative, agentic, and reasoning-based recommendation","subtopicName":"Generative & Language Model Recommendation","anthologyId":"10.1145/3773078.3831732","title":"Probing the LLMs for Generating User Profile of Session-based Social Recommendation","authors":"Mengying Lu, Hai-Tao Zheng, Lan Zhou, Hong-Gee Kim, Guangxin Wang","url":"https://doi.org/10.1145/3773078.3831732","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3773078.3831732","institutions":[{"name":"Tsinghua University","nameZh":"清华大学","rorId":"03cve4549","authorIndexes":[0,1]},{"name":"Peng Cheng Laboratory","nameZh":"鹏城实验室","rorId":"03qdqbt06","authorIndexes":[1]},{"name":"Shenzhen Zhisou Information Technology Co., Ltd., Shenzhen, China","authorIndexes":[2]},{"name":"Seoul National University","nameZh":"首尔大学","rorId":"04h9pn542","authorIndexes":[3]},{"name":"Harbin Institute of Petroleum","nameZh":"哈尔滨石油学院","rorId":"02b9rcr39","authorIndexes":[4]}]}},
+    {"track":"Main","topicName":"Real-world applications, case studies, and deployment insights of recommenders","subtopicName":"Generative & Language Model Recommendation","anthologyId":"10.1145/3773078.3831815","title":"Scaling LLM-Enhanced Linear Autoencoders to Industrial-Size Catalogs","authors":"Maxim Skurikhin, Kiryl Liakhnovich, Oleg Lashinin","url":"https://doi.org/10.1145/3773078.3831815","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3773078.3831815","institutions":[{"name":"Ural Federal University","rorId":"00hs7dr46","authorIndexes":[0]},{"name":"T-Bank, Minsk, Belarus","authorIndexes":[1]},{"name":"Moscow Institute of Physics and Technology, Moscow, Russian Federation and T-Bank, Moscow, Russian Federation","authorIndexes":[2]}]}},
+    {"track":"Main","topicName":"Fairness, safety, diversity, bias-mitigation, and societal impact of recommender systems","subtopicName":"Fairness, Debiasing & Evaluation in Recommendation","anthologyId":"10.1145/3773078.3831768","title":"Structure-Preserving Projection for Mitigating Modality Bias in LLM-Based Sequential Recommendation","authors":"Tzu-Wei Chiu, Song-Duo Ma, Hsin-Yu Lin, Pu-Jen Cheng","url":"https://doi.org/10.1145/3773078.3831768","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3773078.3831768","institutions":[{"name":"National Taiwan University","nameZh":"台湾大学","rorId":"05bqach95","authorIndexes":[0,1,2,3]}]}},
+    {"track":"Main","topicName":"Recommendation evaluation methodologies and metrics beyond accuracy","subtopicName":"Fairness, Debiasing & Evaluation in Recommendation","anthologyId":"10.1145/3773078.3831828","title":"Support Gap: Selecting Fixed-K Candidate Sets for Retained Personalized Headroom","authors":"Teresa Zhang","url":"https://doi.org/10.1145/3773078.3831828","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3773078.3831828","institutions":[{"name":"Stanford University","nameZh":"斯坦福大学","rorId":"00f54p054","authorIndexes":[0]}]}},
+    {"track":"Main","topicName":"Recommendation evaluation methodologies and metrics beyond accuracy","subtopicName":"Fairness, Debiasing & Evaluation in Recommendation","anthologyId":"10.1145/3773078.3831842","title":"Surface Matching in Skill Recommenders: Incomplete Evaluation Hides Simplicity Bias","authors":"Warre Veys, Matthias De Lange, Jens-Joris Decorte, Chris Develder, Thomas Demeester","url":"https://doi.org/10.1145/3773078.3831842","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3773078.3831842","institutions":[{"name":"TechWolf, Ghent, Belgium and Ghent University, Ghent, Belgium","authorIndexes":[0]},{"name":"TechWolf, Ghent, Belgium","authorIndexes":[1,2]},{"name":"Ghent University","rorId":"00cv9y106","authorIndexes":[3,4]}]}},
+    {"track":"Main","topicName":"Foundations of recommender systems","subtopicName":"Collaborative Filtering & Graph Recommendation","anthologyId":"10.1145/3773078.3831789","title":"Towards Efficient Hyperbolic Representation Learning for Recommender Systems","authors":"Tendai Mukande, Noel O'Connor","url":"https://doi.org/10.1145/3773078.3831789","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3773078.3831789","institutions":[{"name":"Dublin City University","nameZh":"都柏林城市大学","rorId":"04a1a1e81","authorIndexes":[0,1]}]}},
+    {"track":"Main","topicName":"Conversational, knowledge-based, and context-aware recommenders","subtopicName":"User Preference & Personalization Modeling","anthologyId":"10.1145/3773078.3831799","title":"Uncertainty-Aware Gated Context Fusion for Next POI Recommendation","authors":"Soyoung Jang, Jaekwang Kim","url":"https://doi.org/10.1145/3773078.3831799","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3773078.3831799","institutions":[{"name":"Sungkyunkwan University","nameZh":"成均馆大学","rorId":"04q78tk20","authorIndexes":[0,1]}]}},
+    {"track":"Main","topicName":"Recommenders for multi-stakeholder, cross-domain, and multimodal contexts","subtopicName":"Sequential & Session-Based Recommendation","anthologyId":"10.1145/3773078.3831739","title":"Understanding ID-Text Complementarity in Sequential Recommendation","authors":"Liam Collins, Bhuvesh Kumar, Mingxuan Ju, Tong Zhao, Donald Loveland, Leonardo Neves, Neil Shah","url":"https://doi.org/10.1145/3773078.3831739","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3773078.3831739","institutions":[{"name":"Snap, Inc., Bellevue, WA, USA","authorIndexes":[0,1,2,3,4,6]},{"name":"Snap, Inc., Santa Monica, CA, USA","authorIndexes":[5]}]}},
+    {"track":"Main","topicName":"Recommendation evaluation methodologies and metrics beyond accuracy","subtopicName":"Fairness, Debiasing & Evaluation in Recommendation","anthologyId":"10.1145/3773078.3831829","title":"When Fixed-Candidate Offline Evaluation Changes Model Selection in Two-Stage Recommenders","authors":"Teresa Zhang","url":"https://doi.org/10.1145/3773078.3831829","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3773078.3831829","institutions":[{"name":"Stanford University","nameZh":"斯坦福大学","rorId":"00f54p054","authorIndexes":[0]}]}}
+  ]
+}

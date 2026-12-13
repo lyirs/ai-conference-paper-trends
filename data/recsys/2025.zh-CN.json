@@ -1,0 +1,306 @@
+{
+  "venue": "RecSys",
+  "year": 2025,
+  "title": "RecSys 2025",
+  "fullPaperSubmissions": 261,
+  "subtopicCount": 16,
+  "tracks": [
+    "主会"
+  ],
+  "acceptanceRates": {
+    "主会长文录取率": 18.77
+  },
+  "methodologyNote": "研究轨长文 49 篇、短文 33 篇。投稿数和录取率采用长文口径。一级方向按照当届征稿主题，结合题名、摘要和分会场归类。",
+  "sourceLinks": [
+    {
+      "label": "主会论文集",
+      "url": "https://doi.org/10.1145/3705328",
+      "kind": "paper"
+    }
+  ],
+  "topics": [
+    {
+      "name": "计算方法创新、评测与实际应用",
+      "englishName": "Computational innovations, evaluation, and real-world applications",
+      "totalCount": 48,
+      "trackCounts": {
+        "主会": 48
+      },
+      "sharePct": 58.54,
+      "prevCount": null,
+      "deltaPp": null,
+      "subtopics": [
+        {
+          "name": "用户偏好与个性化建模",
+          "englishName": "User Preference & Personalization Modeling",
+          "totalCount": 13,
+          "trackCounts": {
+            "主会": 13
+          },
+          "prevCount": null,
+          "deltaPp": null
+        },
+        {
+          "name": "生成式与大模型推荐",
+          "englishName": "Generative & Language Model Recommendation",
+          "totalCount": 11,
+          "trackCounts": {
+            "主会": 11
+          },
+          "prevCount": null,
+          "deltaPp": null
+        },
+        {
+          "name": "跨域与冷启动推荐",
+          "englishName": "Cross-Domain & Cold-Start Recommendation",
+          "totalCount": 7,
+          "trackCounts": {
+            "主会": 7
+          },
+          "prevCount": null,
+          "deltaPp": null
+        },
+        {
+          "name": "协同过滤与图推荐",
+          "englishName": "Collaborative Filtering & Graph Recommendation",
+          "totalCount": 6,
+          "trackCounts": {
+            "主会": 6
+          },
+          "prevCount": null,
+          "deltaPp": null
+        },
+        {
+          "name": "推荐公平、去偏与评测",
+          "englishName": "Fairness, Debiasing & Evaluation in Recommendation",
+          "totalCount": 4,
+          "trackCounts": {
+            "主会": 4
+          },
+          "prevCount": null,
+          "deltaPp": null
+        },
+        {
+          "name": "序列与会话推荐",
+          "englishName": "Sequential & Session-Based Recommendation",
+          "totalCount": 3,
+          "trackCounts": {
+            "主会": 3
+          },
+          "prevCount": null,
+          "deltaPp": null
+        },
+        {
+          "name": "推荐召回与排序",
+          "englishName": "Candidate Retrieval & Ranking for Recommendation",
+          "totalCount": 2,
+          "trackCounts": {
+            "主会": 2
+          },
+          "prevCount": null,
+          "deltaPp": null
+        },
+        {
+          "name": "多模态推荐",
+          "englishName": "Multimodal Recommendation",
+          "totalCount": 2,
+          "trackCounts": {
+            "主会": 2
+          },
+          "prevCount": null,
+          "deltaPp": null
+        }
+      ]
+    },
+    {
+      "name": "以人为中心的推荐方法",
+      "englishName": "Human-centered recommendation approaches",
+      "totalCount": 18,
+      "trackCounts": {
+        "主会": 18
+      },
+      "sharePct": 21.95,
+      "prevCount": null,
+      "deltaPp": null,
+      "subtopics": [
+        {
+          "name": "用户偏好与个性化建模",
+          "englishName": "User Preference & Personalization Modeling",
+          "totalCount": 11,
+          "trackCounts": {
+            "主会": 11
+          },
+          "prevCount": null,
+          "deltaPp": null
+        },
+        {
+          "name": "对话式与交互式推荐",
+          "englishName": "Conversational & Interactive Recommendation",
+          "totalCount": 2,
+          "trackCounts": {
+            "主会": 2
+          },
+          "prevCount": null,
+          "deltaPp": null
+        },
+        {
+          "name": "推荐公平、去偏与评测",
+          "englishName": "Fairness, Debiasing & Evaluation in Recommendation",
+          "totalCount": 2,
+          "trackCounts": {
+            "主会": 2
+          },
+          "prevCount": null,
+          "deltaPp": null
+        },
+        {
+          "name": "生成式与大模型推荐",
+          "englishName": "Generative & Language Model Recommendation",
+          "totalCount": 1,
+          "trackCounts": {
+            "主会": 1
+          },
+          "prevCount": null,
+          "deltaPp": null
+        },
+        {
+          "name": "多模态推荐",
+          "englishName": "Multimodal Recommendation",
+          "totalCount": 1,
+          "trackCounts": {
+            "主会": 1
+          },
+          "prevCount": null,
+          "deltaPp": null
+        },
+        {
+          "name": "序列与会话推荐",
+          "englishName": "Sequential & Session-Based Recommendation",
+          "totalCount": 1,
+          "trackCounts": {
+            "主会": 1
+          },
+          "prevCount": null,
+          "deltaPp": null
+        }
+      ]
+    },
+    {
+      "name": "推荐系统与社会影响",
+      "englishName": "Societal recommender systems",
+      "totalCount": 16,
+      "trackCounts": {
+        "主会": 16
+      },
+      "sharePct": 19.51,
+      "prevCount": null,
+      "deltaPp": null,
+      "subtopics": [
+        {
+          "name": "推荐公平、去偏与评测",
+          "englishName": "Fairness, Debiasing & Evaluation in Recommendation",
+          "totalCount": 15,
+          "trackCounts": {
+            "主会": 15
+          },
+          "prevCount": null,
+          "deltaPp": null
+        },
+        {
+          "name": "用户偏好与个性化建模",
+          "englishName": "User Preference & Personalization Modeling",
+          "totalCount": 1,
+          "trackCounts": {
+            "主会": 1
+          },
+          "prevCount": null,
+          "deltaPp": null
+        }
+      ]
+    }
+  ],
+  "papers": [
+    {"track":"主会","topicName":"计算方法创新、评测与实际应用","subtopicName":"生成式与大模型推荐","anthologyId":"10.1145/3705328.3748053","title":"A Language Model-Based Playlist Generation Recommender System","authors":"Enzo Charolois-Pasqua, Eléa Vellard, Youssra Rebboud, Pasquale Lisena, Raphaël Troncy","url":"https://doi.org/10.1145/3705328.3748053","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3705328.3748053","institutions":[{"name":"EURECOM, Sophia Antipolis, France","authorIndexes":[0,1,2,3,4]}]}},
+    {"track":"主会","topicName":"计算方法创新、评测与实际应用","subtopicName":"协同过滤与图推荐","anthologyId":"10.1145/3705328.3748062","title":"A Multi-Factor Collaborative Prediction for Review-based Recommendation","authors":"Junrui Liu, Tong Li, Mingliang Yu, Shiqiu Yang, Zifang Tang, Zhen Yang","url":"https://doi.org/10.1145/3705328.3748062","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3705328.3748062","institutions":[{"name":"Beijing University of Technology","nameZh":"北京工业大学","rorId":"037b1pp87","authorIndexes":[0,1,3,4,5]},{"name":"TravelSky Technology Limited, Beijing, Beijing, China","authorIndexes":[2]}]}},
+    {"track":"主会","topicName":"计算方法创新、评测与实际应用","subtopicName":"用户偏好与个性化建模","anthologyId":"10.1145/3705328.3748090","title":"A Non-Parametric Choice Model That Learns How Users Choose Between Recommended Options","authors":"Thorsten Krause, Harrie Oosterhuis","url":"https://doi.org/10.1145/3705328.3748090","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3705328.3748090","institutions":[{"name":"Radboud University Nijmegen","rorId":"016xsfp80","authorIndexes":[0,1]}]}},
+    {"track":"主会","topicName":"计算方法创新、评测与实际应用","subtopicName":"跨域与冷启动推荐","anthologyId":"10.1145/3705328.3748084","title":"Affect-aware Cross-Domain Recommendation for Art Therapy via Music Preference Elicitation","authors":"Bereket A. Yilma, Luis A. Leiva","url":"https://doi.org/10.1145/3705328.3748084","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3705328.3748084","institutions":[{"name":"University of Luxembourg","nameZh":"卢森堡大学","rorId":"036x5ad56","authorIndexes":[0,1]}]}},
+    {"track":"主会","topicName":"以人为中心的推荐方法","subtopicName":"生成式与大模型推荐","anthologyId":"10.1145/3705328.3748088","title":"An Off-Policy Learning Approach for Steering Sentence Generation towards Personalization","authors":"Haruka Kiyohara, Daniel Yiming Cao, Yuta Saito, Thorsten Joachims","url":"https://doi.org/10.1145/3705328.3748088","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3705328.3748088","institutions":[{"name":"Cornell University","nameZh":"康奈尔大学","rorId":"05bnh6r87","authorIndexes":[0,1,2,3]}]}},
+    {"track":"主会","topicName":"推荐系统与社会影响","subtopicName":"推荐公平、去偏与评测","anthologyId":"10.1145/3705328.3748074","title":"Auditing Recommender Systems for User Empowerment in Very Large Online Platforms under the Digital Services Act","authors":"Matteo Fabbri, Ludovico Boratto","url":"https://doi.org/10.1145/3705328.3748074","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3705328.3748074","institutions":[{"name":"IMT School for Advanced Studies Lucca, Lucca, Italy","authorIndexes":[0]},{"name":"University of Cagliari","rorId":"003109y17","authorIndexes":[1]}]}},
+    {"track":"主会","topicName":"计算方法创新、评测与实际应用","subtopicName":"用户偏好与个性化建模","anthologyId":"10.1145/3705328.3748076","title":"Beyond Immediate Click: Engagement-Aware and MoE-Enhanced Transformers for Sequential Movie Recommendation","authors":"Haotian Jiang, Sibendu Paul, Haiyang Zhang, Caren Chen","url":"https://doi.org/10.1145/3705328.3748076","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3705328.3748076","institutions":[{"name":"Amazon Prime Video, Sunnyvale, USA","authorIndexes":[0,2]},{"name":"Amazon Prime Video, Seattle, USA","authorIndexes":[1,3]}]}},
+    {"track":"主会","topicName":"计算方法创新、评测与实际应用","subtopicName":"跨域与冷启动推荐","anthologyId":"10.1145/3705328.3748083","title":"Breaking Knowledge Boundaries: Cognitive Distillation-enhanced Cross-Behavior Course Recommendation Model","authors":"Ruoyu Li, Yangtao Zhou, Chenzhang Li, Hua Chu, Jianan Li, Yuhan Bian","url":"https://doi.org/10.1145/3705328.3748083","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3705328.3748083","institutions":[{"name":"Xidian University","nameZh":"西安电子科技大学","rorId":"05s92vm98","authorIndexes":[0,1,2,3,4,5]}]}},
+    {"track":"主会","topicName":"计算方法创新、评测与实际应用","subtopicName":"用户偏好与个性化建模","anthologyId":"10.1145/3705328.3748070","title":"Enhancing Online Video Recommendation via a Coarse-to-fine Dynamic Uplift Modeling Framework","authors":"Chang Meng, Chenhao Zhai, Xueliang Wang, Shuchang Liu, Xiaoqiang Feng, Lantao Hu, Xiu Li, Han Li, Kun Gai","url":"https://doi.org/10.1145/3705328.3748070","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3705328.3748070","institutions":[{"name":"Kuaishou Technology","nameZh":"快手科技","authorIndexes":[0,2,3,4,5,7,8]},{"name":"Tsinghua University","nameZh":"清华大学","rorId":"03cve4549","authorIndexes":[1,6]}]}},
+    {"track":"主会","topicName":"计算方法创新、评测与实际应用","subtopicName":"序列与会话推荐","anthologyId":"10.1145/3705328.3748075","title":"Enhancing Sequential Recommender with Large Language Models for Joint Video and Comment Recommendation","authors":"Bowen Zheng, Zihan Lin, Enze Liu, Chen Yang, Enyang Bai, Cheng Ling, Han Li, Wayne Xin Zhao, Ji-Rong Wen","url":"https://doi.org/10.1145/3705328.3748075","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3705328.3748075","institutions":[{"name":"Renmin University of China","nameZh":"中国人民大学","rorId":"041pakw92","authorIndexes":[0,2,3,7,8]},{"name":"Kuaishou Technology","nameZh":"快手科技","authorIndexes":[1,4,5,6]}]}},
+    {"track":"主会","topicName":"计算方法创新、评测与实际应用","subtopicName":"跨域与冷启动推荐","anthologyId":"10.1145/3705328.3748044","title":"Enhancing Transferability and Consistency in Cross-Domain Recommendations via Supervised Disentanglement","authors":"Yuhan Wang, Qing Xie, Zhifeng Bao, Mengzi Tang, Lin Li, Yongjian Liu","url":"https://doi.org/10.1145/3705328.3748044","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3705328.3748044","institutions":[{"name":"Wuhan University of Technology","nameZh":"武汉理工大学","rorId":"03fe7t173","authorIndexes":[0,1,3,4,5]},{"name":"Engineering Research Center of Intelligent Service Technology for Digital Publishing, Ministry of Education, Wuhan, China","authorIndexes":[0,1,3,4,5]},{"name":"Royal Melbourne Institute of Technology","nameZh":"皇家墨尔本理工大学","authorIndexes":[2]}]}},
+    {"track":"主会","topicName":"计算方法创新、评测与实际应用","subtopicName":"生成式与大模型推荐","anthologyId":"10.1145/3705328.3748046","title":"Exploring Scaling Laws of CTR Model for Online Performance Improvement","authors":"Weijiang Lai, Beihong Jin, Jiongyan Zhang, Yiyuan Zheng, Jian Dong, Jia Cheng, Jun Lei, Xingxing Wang","url":"https://doi.org/10.1145/3705328.3748046","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3705328.3748046","institutions":[{"name":"Institute of Software, Chinese Academy of Sciences","nameZh":"中国科学院软件研究所","authorIndexes":[0,1,3]},{"name":"Meituan","nameZh":"美团","rorId":"0272kpg92","authorIndexes":[2,4,5,6,7]}]}},
+    {"track":"主会","topicName":"计算方法创新、评测与实际应用","subtopicName":"生成式与大模型推荐","anthologyId":"10.1145/3705328.3748056","title":"GRACE: Generative Recommendation via Journey-Aware Sparse Attention on Chain-of-Thought Tokenization","authors":"Luyi Ma, Wanjia Zhang, Kai Zhao, Abhishek Kulkarni, Lalitesh Morishetti, Anjana Ganesh, Ashish Ranjan, Aashika Padmanabhan, Jianpeng Xu, Jason H.D. Cho, Praveen Kumar Kanumala, Kaushiki Nag, Sumit Dutta, Kamiya Motwani, Malay Patel, Evren Korpeoglu, Sushant Kumar, Kannan Achan","url":"https://doi.org/10.1145/3705328.3748056","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3705328.3748056","institutions":[{"name":"Walmart Global Tech, Sunnyvale, USA","authorIndexes":[0,1,2,4,5,6,7,8,9,14,16,17]},{"name":"Walmart Global Tech, Bangalore, India","authorIndexes":[3,12,13]},{"name":"Walmart Inc, Sunnyvale, USA","authorIndexes":[10]},{"name":"Walmart, Sunnyvale, USA","authorIndexes":[11,15]}]}},
+    {"track":"主会","topicName":"计算方法创新、评测与实际应用","subtopicName":"生成式与大模型推荐","anthologyId":"10.1145/3705328.3748071","title":"GenSAR: Unifying Balanced Search and Recommendation with Generative Retrieval","authors":"Teng Shi, Jun Xu, Xiao Zhang, Xiaoxue Zang, Kai Zheng, Yang Song, Enyun Yu","url":"https://doi.org/10.1145/3705328.3748071","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3705328.3748071","institutions":[{"name":"Renmin University of China","nameZh":"中国人民大学","rorId":"041pakw92","authorIndexes":[0,1,2]},{"name":"Kuaishou Technology Co., Ltd., Beijing, China","authorIndexes":[3,4,5]}]}},
+    {"track":"主会","topicName":"计算方法创新、评测与实际应用","subtopicName":"生成式与大模型推荐","anthologyId":"10.1145/3705328.3748085","title":"Heterogeneous User Modeling for LLM-based Recommendation","authors":"Honghui Bao, Wenjie Wang, Xinyu Lin, Fengbin Zhu, Teng Sun, Fuli Feng, Tat-Seng Chua","url":"https://doi.org/10.1145/3705328.3748085","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3705328.3748085","institutions":[{"name":"National University of Singapore","nameZh":"新加坡国立大学","rorId":"01tgyzw49","authorIndexes":[0,2,3,6]},{"name":"University of Science and Technology of China","nameZh":"中国科学技术大学","rorId":"04c4dkn09","authorIndexes":[1,5]},{"name":"Shandong University","nameZh":"山东大学","rorId":"0207yh398","authorIndexes":[4]}]}},
+    {"track":"主会","topicName":"计算方法创新、评测与实际应用","subtopicName":"协同过滤与图推荐","anthologyId":"10.1145/3705328.3748073","title":"Hierarchical Graph Information Bottleneck for Multi-Behavior Recommendation","authors":"Hengyu Zhang, Chunxu Shen, Xiangguo Sun, Jie Tan, Yanchao Tan, Yu Rong, Hong Cheng, Lingling Yi","url":"https://doi.org/10.1145/3705328.3748073","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3705328.3748073","institutions":[{"name":"Chinese University of Hong Kong","nameZh":"香港中文大学","rorId":"00t33hh48","authorIndexes":[0,2,3,5,6]},{"name":"Tencent WeChat","nameZh":"腾讯微信","authorIndexes":[1,7]},{"name":"Fuzhou University","nameZh":"福州大学","rorId":"011xvna82","authorIndexes":[4]}]}},
+    {"track":"主会","topicName":"以人为中心的推荐方法","subtopicName":"用户偏好与个性化建模","anthologyId":"10.1145/3705328.3748066","title":"How Do Users Perceive Recommender Systems’ Objectives?","authors":"Patrik Dokoupil, Ludovico Boratto, Ladislav Peska","url":"https://doi.org/10.1145/3705328.3748066","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3705328.3748066","institutions":[{"name":"Charles University","rorId":"024d6js02","authorIndexes":[0,2]},{"name":"University of Cagliari","rorId":"003109y17","authorIndexes":[1]}]}},
+    {"track":"主会","topicName":"以人为中心的推荐方法","subtopicName":"用户偏好与个性化建模","anthologyId":"10.1145/3705328.3748091","title":"IP2: Entity-Guided Interest Probing for Personalized News Recommendation","authors":"Youlin Wu, Yuanyuan Sun, Xiaokun Zhang, Haoxi Zhan, Bo Xu, Liang Yang, Hongfei Lin","url":"https://doi.org/10.1145/3705328.3748091","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3705328.3748091","institutions":[{"name":"Dalian University of Technology","nameZh":"大连理工大学","rorId":"023hj5876","authorIndexes":[0,1,3,4,5,6]},{"name":"City University of Hong Kong","nameZh":"香港城市大学","rorId":"03q8dnn23","authorIndexes":[2]}]}},
+    {"track":"主会","topicName":"推荐系统与社会影响","subtopicName":"推荐公平、去偏与评测","anthologyId":"10.1145/3705328.3748087","title":"Integrating Individual and Group Fairness for Recommender Systems through Social Choice","authors":"Amanda Aird, Elena Štefancová, Anas Buhayh, Cassidy All, Martin Homola, Nicholas Mattei, Robin Burke","url":"https://doi.org/10.1145/3705328.3748087","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3705328.3748087","institutions":[{"name":"University of Colorado Boulder","nameZh":"科罗拉多大学博尔德分校","rorId":"02ttsq026","authorIndexes":[0,2,3,6]},{"name":"Comenius University Bratislava","rorId":"0587ef340","authorIndexes":[1,4]},{"name":"Tulane University","rorId":"04vmvtb21","authorIndexes":[5]}]}},
+    {"track":"主会","topicName":"推荐系统与社会影响","subtopicName":"推荐公平、去偏与评测","anthologyId":"10.1145/3705328.3748081","title":"LANCE: Exploration and Reflection for LLM-based Textual Attacks on News Recommender Systems","authors":"Yuyue Zhao, Jin Huang, Shuchang Liu, Jiancan Wu, Xiang Wang, Maarten de Rijke","url":"https://doi.org/10.1145/3705328.3748081","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3705328.3748081","institutions":[{"name":"University of Science and Technology of China","nameZh":"中国科学技术大学","rorId":"04c4dkn09","authorIndexes":[0,3,4]},{"name":"University of Amsterdam","nameZh":"阿姆斯特丹大学","rorId":"04dkp9463","authorIndexes":[0,5]},{"name":"University of Cambridge","nameZh":"剑桥大学","rorId":"013meh722","authorIndexes":[1]},{"name":"Rutgers University","nameZh":"罗格斯大学","authorIndexes":[2]}]}},
+    {"track":"主会","topicName":"计算方法创新、评测与实际应用","subtopicName":"用户偏好与个性化建模","anthologyId":"10.1145/3705328.3748078","title":"LEAF: Lightweight, Efficient, Adaptive and Flexible Embedding for Large-Scale Recommendation Models","authors":"Chaoyi Jiang, Abdulla Alshabanah, Murali Annavaram","url":"https://doi.org/10.1145/3705328.3748078","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3705328.3748078","institutions":[{"name":"University of Southern California","nameZh":"南加州大学","rorId":"03taz7m60","authorIndexes":[0,1,2]}]}},
+    {"track":"主会","topicName":"推荐系统与社会影响","subtopicName":"推荐公平、去偏与评测","anthologyId":"10.1145/3705328.3748077","title":"LLM-RecG: A Semantic Bias-Aware Framework for Zero-Shot Sequential Recommendation","authors":"Yunzhe Li, Junting Wang, Hari Sundaram, Zhining Liu","url":"https://doi.org/10.1145/3705328.3748077","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3705328.3748077","institutions":[{"name":"University of Illinois Urbana-Champaign","nameZh":"伊利诺伊大学厄巴纳-香槟分校","rorId":"047426m28","authorIndexes":[0,1,2,3]}]}},
+    {"track":"主会","topicName":"计算方法创新、评测与实际应用","subtopicName":"序列与会话推荐","anthologyId":"10.1145/3705328.3748065","title":"LONGER: Scaling Up Long Sequence Modeling in Industrial Recommenders","authors":"Zheng Chai, Qin Ren, Xijun Xiao, Huizhi Yang, Bo Han, Sijun Zhang, Di Chen, Hui Lu, Wenlin Zhao, Lele Yu, Xionghang Xie, Shiru Ren, Xiang Sun, Yaocheng Tan, Peng Xu, Yuchao Zheng, Di Wu","url":"https://doi.org/10.1145/3705328.3748065","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3705328.3748065","institutions":[{"name":"ByteDance","nameZh":"字节跳动","authorIndexes":[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16]}]}},
+    {"track":"主会","topicName":"计算方法创新、评测与实际应用","subtopicName":"跨域与冷启动推荐","anthologyId":"10.1145/3705328.3748048","title":"Lasso: Large Language Model-based User Simulator for Cross-Domain Recommendation","authors":"Yue Chen, Susen Yang, Tong Zhang, Chao Wang, Mingyue Cheng, Chenyi Lei, Han Li","url":"https://doi.org/10.1145/3705328.3748048","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3705328.3748048","institutions":[{"name":"Sichuan University","nameZh":"四川大学","rorId":"011ashp19","authorIndexes":[0,2]},{"name":"Kuaishou Technology","nameZh":"快手科技","authorIndexes":[1,3,5,6]},{"name":"University of Science and Technology of China","nameZh":"中国科学技术大学","rorId":"04c4dkn09","authorIndexes":[4]}]}},
+    {"track":"主会","topicName":"推荐系统与社会影响","subtopicName":"推荐公平、去偏与评测","anthologyId":"10.1145/3705328.3748082","title":"Leave No One Behind: Fairness-Aware Cross-Domain Recommender Systems for Non-Overlapping Users","authors":"Weixin Chen, Yuhan Zhao, Li Chen, Weike Pan","url":"https://doi.org/10.1145/3705328.3748082","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3705328.3748082","institutions":[{"name":"Hong Kong Baptist University","nameZh":"香港浸会大学","rorId":"0145fw131","authorIndexes":[0,1,2]},{"name":"Shenzhen University","nameZh":"深圳大学","rorId":"01vy4gh70","authorIndexes":[3]}]}},
+    {"track":"主会","topicName":"计算方法创新、评测与实际应用","subtopicName":"多模态推荐","anthologyId":"10.1145/3705328.3748061","title":"MDSBR: Multimodal Denoising for Session-based Recommendation","authors":"Yutong Li, Xinyi Zhang","url":"https://doi.org/10.1145/3705328.3748061","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3705328.3748061","institutions":[{"name":"University College London","nameZh":"伦敦大学学院","rorId":"02jx3x895","authorIndexes":[0]},{"name":"Imperial College London","nameZh":"帝国理工学院","rorId":"041kmwe10","authorIndexes":[1]}]}},
+    {"track":"主会","topicName":"推荐系统与社会影响","subtopicName":"用户偏好与个性化建模","anthologyId":"10.1145/3705328.3748079","title":"Mapping Stakeholder Needs to Multi-Sided Fairness in Candidate Recommendation for Algorithmic Hiring","authors":"Mesut Kaya, Toine Bogers","url":"https://doi.org/10.1145/3705328.3748079","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3705328.3748079","institutions":[{"name":"Jobindex A/S, Copenhagen, Denmark","authorIndexes":[0]},{"name":"IT University of Copenhagen","rorId":"02309jg23","authorIndexes":[0,1]}]}},
+    {"track":"主会","topicName":"推荐系统与社会影响","subtopicName":"推荐公平、去偏与评测","anthologyId":"10.1145/3705328.3748092","title":"Measuring Interaction-Level Unlearning Difficulty for Collaborative Filtering","authors":"Haocheng Dou, Tao Lian, Xin Xin","url":"https://doi.org/10.1145/3705328.3748092","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3705328.3748092","institutions":[{"name":"Taiyuan University of Technology","nameZh":"太原理工大学","rorId":"03kv08d37","authorIndexes":[0,1]},{"name":"Shandong University","nameZh":"山东大学","rorId":"0207yh398","authorIndexes":[2]}]}},
+    {"track":"主会","topicName":"计算方法创新、评测与实际应用","subtopicName":"生成式与大模型推荐","anthologyId":"10.1145/3705328.3748055","title":"MoRE: A Mixture of Reflectors Framework for Large Language Model-Based Sequential Recommendation","authors":"Weicong Qin, Yi Xu, Weijie Yu, Chenglei Shen, Xiao Zhang, Ming He, Jianping Fan, Jun Xu","url":"https://doi.org/10.1145/3705328.3748055","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3705328.3748055","institutions":[{"name":"Renmin University of China","nameZh":"中国人民大学","rorId":"041pakw92","authorIndexes":[0,1,3,4,7]},{"name":"University of International Business and Economics","nameZh":"对外经济贸易大学","rorId":"05khqpb71","authorIndexes":[2]},{"name":"AI Lab at Lenovo Research, Lenovo Group Limited, Beijing, China","authorIndexes":[5,6]}]}},
+    {"track":"主会","topicName":"计算方法创新、评测与实际应用","subtopicName":"用户偏好与个性化建模","anthologyId":"10.1145/3705328.3748045","title":"Modeling Long-term User Behaviors with Diffusion-driven Multi-interest Network for CTR Prediction","authors":"Weijiang Lai, Beihong Jin, Yapeng Zhang, Yiyuan Zheng, Rui Zhao, Jian Dong, Jun Lei, Xingxing Wang","url":"https://doi.org/10.1145/3705328.3748045","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3705328.3748045","institutions":[{"name":"Institute of Software, Chinese Academy of Sciences","nameZh":"中国科学院软件研究所","authorIndexes":[0,1,3,4]},{"name":"Meituan","nameZh":"美团","rorId":"0272kpg92","authorIndexes":[2,5,6,7]}]}},
+    {"track":"主会","topicName":"计算方法创新、评测与实际应用","subtopicName":"用户偏好与个性化建模","anthologyId":"10.1145/3705328.3748080","title":"Multi-Granularity Distribution Modeling for Video Watch Time Prediction via Exponential-Gaussian Mixture Network","authors":"Xu Zhao, Ruibo Ma, Jiaqi Chen, Weiqi Zhao, Ping Yang, Yao Hu","url":"https://doi.org/10.1145/3705328.3748080","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3705328.3748080","institutions":[{"name":"Xiaohongshu","nameZh":"小红书","authorIndexes":[0,1,2,3,4,5]}]}},
+    {"track":"主会","topicName":"计算方法创新、评测与实际应用","subtopicName":"协同过滤与图推荐","anthologyId":"10.1145/3705328.3748059","title":"NLGCL: Naturally Existing Neighbor Layers Graph Contrastive Learning for Recommendation","authors":"Jinfeng Xu, Zheyu Chen, Shuo Yang, Jinze Li, Hewei Wang, Wei Wang, Xiping Hu, Edith Ngai","url":"https://doi.org/10.1145/3705328.3748059","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3705328.3748059","institutions":[{"name":"University of Hong Kong","nameZh":"香港大学","rorId":"02zhqgq86","authorIndexes":[0,3,7]},{"name":"Hong Kong Polytechnic University","nameZh":"香港理工大学","rorId":"0030zas98","authorIndexes":[1]},{"name":"The Univerisity of Hong Kong, Hong Kong, Hong Kong","authorIndexes":[2]},{"name":"Carnegie Mellon University","nameZh":"卡内基梅隆大学","rorId":"05x2bcf33","authorIndexes":[4]},{"name":"Shenzhen MSU-BIT University","nameZh":"深圳北理莫斯科大学","rorId":"02q963474","authorIndexes":[5]},{"name":"Beijing Institute of Technology","nameZh":"北京理工大学","rorId":"01skt4w74","authorIndexes":[6]}]}},
+    {"track":"主会","topicName":"计算方法创新、评测与实际应用","subtopicName":"协同过滤与图推荐","anthologyId":"10.1145/3705328.3748058","title":"Non-parametric Graph Convolution for Re-ranking in Recommendation Systems","authors":"Zhongyu Ouyang, Mingxuan Ju, Soroush Vosoughi, Yanfang Ye","url":"https://doi.org/10.1145/3705328.3748058","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3705328.3748058","institutions":[{"name":"Dartmouth College","nameZh":"达特茅斯学院","rorId":"049s0rh22","authorIndexes":[0,2]},{"name":"Snap Inc., Bellevue, Washington, USA","authorIndexes":[1]},{"name":"University of Notre Dame","nameZh":"圣母大学","rorId":"00mkhxb43","authorIndexes":[1,3]}]}},
+    {"track":"主会","topicName":"计算方法创新、评测与实际应用","subtopicName":"推荐公平、去偏与评测","anthologyId":"10.1145/3705328.3748047","title":"Off-Policy Evaluation and Learning for Matching Markets","authors":"Yudai Hayashi, Shuhei Goda, Yuta Saito","url":"https://doi.org/10.1145/3705328.3748047","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3705328.3748047","institutions":[{"name":"Wantedly, inc., Tokyo, Japan","authorIndexes":[0]},{"name":"Cornell University","nameZh":"康奈尔大学","rorId":"05bnh6r87","authorIndexes":[2]}]}},
+    {"track":"主会","topicName":"计算方法创新、评测与实际应用","subtopicName":"推荐公平、去偏与评测","anthologyId":"10.1145/3705328.3748057","title":"Off-Policy Evaluation of Candidate Generators in Two-Stage Recommender Systems","authors":"Peiyao Wang, Zhan Shi, Amina Shabbeer, Ben London","url":"https://doi.org/10.1145/3705328.3748057","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3705328.3748057","institutions":[{"name":"Amazon","nameZh":"亚马逊","authorIndexes":[0,1,2,3]}]}},
+    {"track":"主会","topicName":"计算方法创新、评测与实际应用","subtopicName":"推荐公平、去偏与评测","anthologyId":"10.1145/3705328.3748086","title":"On the Reliability of Sampling Strategies in Offline Recommender Evaluation","authors":"Bruno L. Pereira, Alan Said, Rodrygo L. T. Santos","url":"https://doi.org/10.1145/3705328.3748086","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3705328.3748086","institutions":[{"name":"Federal University of Minas Gerais","rorId":"0176yjw32","authorIndexes":[0,2]},{"name":"University of Gothenburg","rorId":"01tm6cn81","authorIndexes":[1]}]}},
+    {"track":"主会","topicName":"以人为中心的推荐方法","subtopicName":"用户偏好与个性化建模","anthologyId":"10.1145/3705328.3748069","title":"Paragon: Parameter Generation for Controllable Multi-Task Recommendation","authors":"Chenglei Shen, Jiahao Zhao, Xiao Zhang, Weijie Yu, Ming He, Jianping Fan","url":"https://doi.org/10.1145/3705328.3748069","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3705328.3748069","institutions":[{"name":"Renmin University of China","nameZh":"中国人民大学","rorId":"041pakw92","authorIndexes":[0,1,2]},{"name":"University of International Business and Economics","nameZh":"对外经济贸易大学","rorId":"05khqpb71","authorIndexes":[3]},{"name":"AI Lab at Lenovo Research, Beijing, China","authorIndexes":[4,5]}]}},
+    {"track":"主会","topicName":"计算方法创新、评测与实际应用","subtopicName":"用户偏好与个性化建模","anthologyId":"10.1145/3705328.3748050","title":"PinFM: Foundation Model for User Activity Sequences at a Billion-scale Visual Discovery Platform","authors":"Xiangyi Chen, Kousik Rajesh, Matthew Lawhon, Zelun Wang, Hanyu Li, Haomiao Li, Saurabh Vishwas Joshi, Pong Eksombatchai, Jaewon Yang, Yi-Ping Hsu, Jiajing Xu, Charles Rosenberg","url":"https://doi.org/10.1145/3705328.3748050","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3705328.3748050","institutions":[{"name":"Pinterest, San Francisco, CA, USA","authorIndexes":[0,1,2,3,4,5,6,7,8,9,10,11]}]}},
+    {"track":"主会","topicName":"推荐系统与社会影响","subtopicName":"推荐公平、去偏与评测","anthologyId":"10.1145/3705328.3748051","title":"Privacy-Preserving Social Recommendation: Privacy Leakage and Countermeasure","authors":"Yuyue Chen, Peng Yang, Zoe Lin Jiang, Wenhao Wu, Junbin Fang, Xuan Wang, Chuanyi Liu","url":"https://doi.org/10.1145/3705328.3748051","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3705328.3748051","institutions":[{"name":"Harbin Institute of Technology, Shenzhen","nameZh":"哈尔滨工业大学（深圳）","authorIndexes":[0,1,2,3,5,6]},{"name":"University of Hong Kong","nameZh":"香港大学","rorId":"02zhqgq86","authorIndexes":[1]},{"name":"Guangdong Key Laboratory of New Security and Intelligence Technology, Shenzhen, China","authorIndexes":[2]},{"name":"Jinan University","nameZh":"暨南大学","rorId":"02xe5ns62","authorIndexes":[4]}]}},
+    {"track":"主会","topicName":"计算方法创新、评测与实际应用","subtopicName":"生成式与大模型推荐","anthologyId":"10.1145/3705328.3748072","title":"Prompt-to-Slate: Diffusion Models for Prompt-Conditioned Slate Generation","authors":"Federico Tomasi, Francesco Fabbri, Justin Carter, Elias Kalomiris, Mounia Lalmas, Zhenwen Dai","url":"https://doi.org/10.1145/3705328.3748072","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3705328.3748072","institutions":[{"name":"Spotify, London, United Kingdom","authorIndexes":[0,4,5]},{"name":"Spotify, Barcelona, Spain","authorIndexes":[1]},{"name":"Spotify, New York, USA","authorIndexes":[2,3]}]}},
+    {"track":"主会","topicName":"推荐系统与社会影响","subtopicName":"推荐公平、去偏与评测","anthologyId":"10.1145/3705328.3748052","title":"RecPS: Privacy Risk Scoring for Recommender Systems","authors":"Jiajie He, Yuechun Gu, Keke Chen","url":"https://doi.org/10.1145/3705328.3748052","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3705328.3748052","institutions":[{"name":"University of Maryland, Baltimore County","nameZh":"马里兰大学巴尔的摩县分校","rorId":"02qskvh78","authorIndexes":[0,1,2]}]}},
+    {"track":"主会","topicName":"以人为中心的推荐方法","subtopicName":"用户偏好与个性化建模","anthologyId":"10.1145/3705328.3748063","title":"Recommendation and Temptation","authors":"Md Sanzeed Anwar, Paramveer S. Dhillon, Grant Schoenebeck","url":"https://doi.org/10.1145/3705328.3748063","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3705328.3748063","institutions":[{"name":"University of Michigan","nameZh":"密歇根大学","rorId":"00jmfr291","authorIndexes":[0,1,2]}]}},
+    {"track":"主会","topicName":"计算方法创新、评测与实际应用","subtopicName":"生成式与大模型推荐","anthologyId":"10.1145/3705328.3748068","title":"R 4 ec: A Reasoning, Reflection, and Refinement Framework for Recommendation Systems","authors":"Hao Gu, Rui Zhong, Yu Xia, Wei Yang, Chi Lu, Peng Jiang, Kun Gai","url":"https://doi.org/10.1145/3705328.3748068","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3705328.3748068","institutions":[{"name":"Institute of Automation, Chinese Academy of Sciences","nameZh":"中国科学院自动化研究所","authorIndexes":[0]},{"name":"Kuaishou Technology","nameZh":"快手科技","authorIndexes":[1,3,4,5,6]},{"name":"University of Chinese Academy of Sciences","nameZh":"中国科学院大学","rorId":"05qbk4x57","authorIndexes":[2]}]}},
+    {"track":"主会","topicName":"计算方法创新、评测与实际应用","subtopicName":"协同过滤与图推荐","anthologyId":"10.1145/3705328.3748049","title":"Scalable Data Debugging for Neighborhood-based Recommendation with Data Shapley Values","authors":"Barrie Kersbergen, Olivier Sprangers, Bojan Karlaš, Maarten de Rijke, Sebastian Schelter","url":"https://doi.org/10.1145/3705328.3748049","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3705328.3748049","institutions":[{"name":"Bol & University of Amsterdam, Amsterdam, Netherlands","authorIndexes":[0]},{"name":"Nixtla, Amsterdam, Netherlands","authorIndexes":[1]},{"name":"Harvard University","nameZh":"哈佛大学","rorId":"03vek6s52","authorIndexes":[2]},{"name":"University of Amsterdam","nameZh":"阿姆斯特丹大学","rorId":"04dkp9463","authorIndexes":[3]},{"name":"BIFOLD & TU Berlin, Berlin, Germany","authorIndexes":[4]}]}},
+    {"track":"主会","topicName":"计算方法创新、评测与实际应用","subtopicName":"跨域与冷启动推荐","anthologyId":"10.1145/3705328.3748067","title":"Tag-augmented Dual-target Cross-domain Recommendation","authors":"Mingfan Pan, Qingyang Mao, Xu An, Jianhui Ma, Gang Zhou, Mingyue Cheng, Enhong Chen","url":"https://doi.org/10.1145/3705328.3748067","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3705328.3748067","institutions":[{"name":"University of Science and Technology of China","nameZh":"中国科学技术大学","rorId":"04c4dkn09","authorIndexes":[0,1,2,3,5,6]},{"name":"Information Engineering University, Hefei, Anhui, China","authorIndexes":[4]}]}},
+    {"track":"主会","topicName":"计算方法创新、评测与实际应用","subtopicName":"序列与会话推荐","anthologyId":"10.1145/3705328.3748060","title":"Test-Time Alignment with State Space Model for Tracking User Interest Shifts in Sequential Recommendation","authors":"Changshuo Zhang, Xiao Zhang, Teng Shi, Jun Xu, Ji-Rong Wen","url":"https://doi.org/10.1145/3705328.3748060","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3705328.3748060","institutions":[{"name":"Renmin University of China","nameZh":"中国人民大学","rorId":"041pakw92","authorIndexes":[0,1,2,3,4]}]}},
+    {"track":"主会","topicName":"以人为中心的推荐方法","subtopicName":"对话式与交互式推荐","anthologyId":"10.1145/3705328.3748089","title":"USB-Rec: An Effective Framework for Improving Conversational Recommendation Capability of Large Language Model","authors":"Jianyu Wen, Jingyun Wang, Cilin Yan, Jiayin Cai, Xiaolong Jiang, Ying Zhang","url":"https://doi.org/10.1145/3705328.3748089","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3705328.3748089","institutions":[{"name":"Harbin Institute of Technology, Shenzhen","nameZh":"哈尔滨工业大学（深圳）","authorIndexes":[0,5]},{"name":"Beihang University","nameZh":"北京航空航天大学","rorId":"00wk2mp56","authorIndexes":[1]},{"name":"Xiaohongshu Inc., Beijing, China","authorIndexes":[2,3,4]}]}},
+    {"track":"主会","topicName":"计算方法创新、评测与实际应用","subtopicName":"多模态推荐","anthologyId":"10.1145/3705328.3748064","title":"VL-CLIP: Enhancing Multimodal Recommendations via Visual Grounding and LLM-Augmented CLIP Embeddings","authors":"Ramin Giahi, Kehui Yao, Sriram Kollipara, Kai Zhao, Vahid Mirjalili, Jianpeng Xu, Topojoy Biswas, Evren Korpeoglu, Kannan Achan","url":"https://doi.org/10.1145/3705328.3748064","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3705328.3748064","institutions":[{"name":"Walmart Global Tech, Sunnyvale, California, USA","authorIndexes":[0,2,3,4,5,6,7,8]},{"name":"Walmart Global Tech, Bellevue, Washington, USA","authorIndexes":[1]}]}},
+    {"track":"主会","topicName":"以人为中心的推荐方法","subtopicName":"推荐公平、去偏与评测","anthologyId":"10.1145/3705328.3748054","title":"You Don't Bring Me Flowers: Mitigating Unwanted Recommendations Through Conformal Risk Control","authors":"Giovanni De Toni, Erasmo Purificato, Emilia Gomez, Andrea Passerini, Bruno Lepri, Cristian Consonni","url":"https://doi.org/10.1145/3705328.3748054","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3705328.3748054","institutions":[{"name":"Fondazione Bruno Kessler (FBK), Trento, Italy","authorIndexes":[0,4]},{"name":"European Commission, Joint Research Centre (JRC), Ispra, Italy","authorIndexes":[1,5]},{"name":"European Commission, Joint Research Centre (JRC), Seville, Spain","authorIndexes":[2]},{"name":"University of Trento","nameZh":"特伦托大学","rorId":"05trd4x28","authorIndexes":[3]}]}},
+    {"track":"主会","topicName":"以人为中心的推荐方法","subtopicName":"用户偏好与个性化建模","anthologyId":"10.1145/3705328.3748026","title":"A Multistakeholder Approach to Value-Driven Co-Design of Recommender Systems Evaluation Metrics in Digital Archives","authors":"Florian Atzenhofer-Baumgartner, Georg Vogeler, Dominik Kowald","url":"https://doi.org/10.1145/3705328.3748026","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3705328.3748026","institutions":[{"name":"Graz University of Technology","nameZh":"格拉茨工业大学","rorId":"00d7xrm67","authorIndexes":[0]},{"name":"University of Graz","rorId":"01faaaf77","authorIndexes":[1]},{"name":"Know Center Research GmbH, Graz, Austria and Graz University of Technology, Graz, Austria","authorIndexes":[2]}]}},
+    {"track":"主会","topicName":"以人为中心的推荐方法","subtopicName":"序列与会话推荐","anthologyId":"10.1145/3705328.3748018","title":"\"Beyond the past\": Leveraging Audio and Human Memory for Sequential Music Recommendation","authors":"Viet Anh Tran, Bruno Sguerra, Gabriel Meseguer-Brocal, Lea Briand, Manuel Moussallam","url":"https://doi.org/10.1145/3705328.3748018","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3705328.3748018","institutions":[{"name":"Deezer, Paris, France","authorIndexes":[0,1,2,3,4]}]}},
+    {"track":"主会","topicName":"以人为中心的推荐方法","subtopicName":"推荐公平、去偏与评测","anthologyId":"10.1145/3705328.3748028","title":"Beyond Top-1: Addressing Inconsistencies in Evaluating Counterfactual Explanations for Recommender Systems","authors":"Amir Reza Mohammadi, Andreas Peintner, Michael Müller, Eva Zangerle","url":"https://doi.org/10.1145/3705328.3748028","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3705328.3748028","institutions":[{"name":"University of Innsbruck","nameZh":"因斯布鲁克大学","rorId":"054pv6659","authorIndexes":[0,1,2,3]}]}},
+    {"track":"主会","topicName":"计算方法创新、评测与实际应用","subtopicName":"用户偏好与个性化建模","anthologyId":"10.1145/3705328.3748014","title":"Beyond Visit Trajectories: Enhancing POI Recommendation via LLM-Augmented Text and Image Representations","authors":"Zehui Wang, Wolfram Höpken, Dietmar Jannach","url":"https://doi.org/10.1145/3705328.3748014","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3705328.3748014","institutions":[{"name":"University of Applied Sciences Ravensburg-Weingarten","rorId":"00s4rmz74","authorIndexes":[0,1]},{"name":"University of Klagenfurt","rorId":"05q9m0937","authorIndexes":[0,2]}]}},
+    {"track":"主会","topicName":"推荐系统与社会影响","subtopicName":"推荐公平、去偏与评测","anthologyId":"10.1145/3705328.3748030","title":"Biases in LLM-Generated Musical Taste Profiles for Recommendation","authors":"Bruno Sguerra, Elena V. Epure, Harin Lee, Manuel Moussallam","url":"https://doi.org/10.1145/3705328.3748030","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3705328.3748030","institutions":[{"name":"Deezer Research, Paris, France","authorIndexes":[0,1,3]},{"name":"Max Planck Institute for Human Cognitive and Brain Sciences, Leipzig, Germany","authorIndexes":[2]},{"name":"Max Planck Institute for Empirical Aesthetics, Frankfurt am Main, Germany","authorIndexes":[2]}]}},
+    {"track":"主会","topicName":"计算方法创新、评测与实际应用","subtopicName":"用户偏好与个性化建模","anthologyId":"10.1145/3705328.3748023","title":"Collaborative Interest Modeling in Recommender Systems","authors":"Yu-Ting Cheng, Yu-Yen Ho, Jyun-Yu Jiang","url":"https://doi.org/10.1145/3705328.3748023","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3705328.3748023","institutions":[{"name":"National Taiwan Normal University","nameZh":"台湾师范大学","rorId":"059dkdx38","authorIndexes":[0]},{"name":"National Taiwan University","nameZh":"台湾大学","rorId":"05bqach95","authorIndexes":[1]},{"name":"Amazon","nameZh":"亚马逊","authorIndexes":[2]}]}},
+    {"track":"主会","topicName":"以人为中心的推荐方法","subtopicName":"用户偏好与个性化建模","anthologyId":"10.1145/3705328.3748015","title":"Consistent Explainers or Unreliable Narrators? Understanding LLM-generated Group Recommendations","authors":"Cedric Waterschoot, Nava Tintarev, Francesco Barile","url":"https://doi.org/10.1145/3705328.3748015","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3705328.3748015","institutions":[{"name":"Maastricht University","rorId":"02jz4aj89","authorIndexes":[0,1,2]}]}},
+    {"track":"主会","topicName":"计算方法创新、评测与实际应用","subtopicName":"推荐召回与排序","anthologyId":"10.1145/3705328.3748033","title":"Correcting the LogQ Correction: Revisiting Sampled Softmax for Large-Scale Retrieval","authors":"Kirill Khrylchenko, Vladimir Baikalov, Sergei Makeev, Artem Matveev, Sergei Liamaev","url":"https://doi.org/10.1145/3705328.3748033","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3705328.3748033","institutions":[{"name":"Yandex, Moscow, Russian Federation","authorIndexes":[0,1,2,3,4]}]}},
+    {"track":"主会","topicName":"计算方法创新、评测与实际应用","subtopicName":"推荐公平、去偏与评测","anthologyId":"10.1145/3705328.3748011","title":"Counterfactual Inference under Thompson Sampling","authors":"Olivier Jeunen","url":"https://doi.org/10.1145/3705328.3748011","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3705328.3748011","institutions":[{"name":"Aampe, Antwerp, Belgium","authorIndexes":[0]}]}},
+    {"track":"主会","topicName":"推荐系统与社会影响","subtopicName":"推荐公平、去偏与评测","anthologyId":"10.1145/3705328.3748016","title":"D-RDW: Diversity-Driven Random Walks for News Recommender Systems","authors":"Runze Li, Lucien Heitz, Oana Inel, Abraham Bernstein","url":"https://doi.org/10.1145/3705328.3748016","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3705328.3748016","institutions":[{"name":"University of Zurich","nameZh":"苏黎世大学","rorId":"02crff812","authorIndexes":[0,1,2,3]}]}},
+    {"track":"主会","topicName":"以人为中心的推荐方法","subtopicName":"用户偏好与个性化建模","anthologyId":"10.1145/3705328.3748019","title":"Determinants of Users' Chance-Seeking Behavior in Search-Based Recommendation","authors":"Yuki Ninomiya, Yutaro Sone, Kazuhisa Miwa, Yuichiro Sumi, Ryosuke Nakanishi, Eiji Mitsuda, Koji Sato, Tadashi Odashima","url":"https://doi.org/10.1145/3705328.3748019","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3705328.3748019","institutions":[{"name":"Nagoya University","nameZh":"名古屋大学","rorId":"04chrp450","authorIndexes":[0,1,2]},{"name":"Frontier Research Center, Toyota Motor Corporation, Toyota, Aichi, Japan","authorIndexes":[3,4,5,6,7]}]}},
+    {"track":"主会","topicName":"计算方法创新、评测与实际应用","subtopicName":"用户偏好与个性化建模","anthologyId":"10.1145/3705328.3748042","title":"Disentangling User and Item Sequence Patterns in Sequential Recommendation Data Sets","authors":"Kaiyue Liu, Yang Liu, Alan Medlar, Dorota Glowacka","url":"https://doi.org/10.1145/3705328.3748042","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3705328.3748042","institutions":[{"name":"University of Helsinki","nameZh":"赫尔辛基大学","rorId":"040af2s02","authorIndexes":[0,1,2,3]}]}},
+    {"track":"主会","topicName":"计算方法创新、评测与实际应用","subtopicName":"跨域与冷启动推荐","anthologyId":"10.1145/3705328.3748040","title":"Do We Really Need Specialization? Evaluating Generalist Text Embeddings for Zero-Shot Recommendation and Search","authors":"Matteo Attimonelli, Alessandro De Bellis, Claudio Pomo, Dietmar Jannach, Eugenio Di Sciascio, Tommaso Di Noia","url":"https://doi.org/10.1145/3705328.3748040","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3705328.3748040","institutions":[{"name":"Politecnico di Bari, Bari, Italy","authorIndexes":[0,1,2,4,5]},{"name":"Sapienza University of Rome","nameZh":"罗马第一大学","rorId":"02be6w209","authorIndexes":[0]},{"name":"University of Klagenfurt","rorId":"05q9m0937","authorIndexes":[3]}]}},
+    {"track":"主会","topicName":"计算方法创新、评测与实际应用","subtopicName":"生成式与大模型推荐","anthologyId":"10.1145/3705328.3748037","title":"Emotion Vector-Based Fine-Tuning of Large Language Models for Age-Aware Teenage Book Recommendations","authors":"Kate Hill, Yiu-Kai Ng, Joey Sherrill","url":"https://doi.org/10.1145/3705328.3748037","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3705328.3748037","institutions":[{"name":"Brigham Young University","rorId":"047rhhm47","authorIndexes":[0,1,2]}]}},
+    {"track":"主会","topicName":"计算方法创新、评测与实际应用","subtopicName":"用户偏好与个性化建模","anthologyId":"10.1145/3705328.3748029","title":"Estimating Quantum Execution Requirements for Feature Selection in Recommender Systems Using Extreme Value Theory","authors":"Jiayang Niu, Qihan Zou, Jie Li, Ke Deng, Mark Sanderson, Yongli Ren","url":"https://doi.org/10.1145/3705328.3748029","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3705328.3748029","institutions":[{"name":"Royal Melbourne Institute of Technology","nameZh":"皇家墨尔本理工大学","authorIndexes":[0,2,3,4,5]},{"name":"The University of Melbourne","nameZh":"墨尔本大学","rorId":"01ej9dk98","authorIndexes":[1]}]}},
+    {"track":"主会","topicName":"推荐系统与社会影响","subtopicName":"推荐公平、去偏与评测","anthologyId":"10.1145/3705328.3748017","title":"Exploring the Effect of Context-Awareness and Popularity Calibration on Popularity Bias in POI Recommendations","authors":"Andrea Forster, Simone Kopeinik, Denis Helic, Stefan Thalmann, Dominik Kowald","url":"https://doi.org/10.1145/3705328.3748017","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3705328.3748017","institutions":[{"name":"Graz University of Technology","nameZh":"格拉茨工业大学","rorId":"00d7xrm67","authorIndexes":[0,2]},{"name":"Know Center Research GmbH, Graz, Austria","authorIndexes":[1]},{"name":"University of Graz","rorId":"01faaaf77","authorIndexes":[3]},{"name":"Know Center Research GmbH, Graz, Austria and Graz University of Technology, Graz, Austria","authorIndexes":[4]}]}},
+    {"track":"主会","topicName":"以人为中心的推荐方法","subtopicName":"对话式与交互式推荐","anthologyId":"10.1145/3705328.3748043","title":"Failure Prediction in Conversational Recommendation Systems","authors":"Maria Vlachou","url":"https://doi.org/10.1145/3705328.3748043","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3705328.3748043","institutions":[{"name":"University of Glasgow","nameZh":"格拉斯哥大学","rorId":"00vtgdb53","authorIndexes":[0]}]}},
+    {"track":"主会","topicName":"以人为中心的推荐方法","subtopicName":"用户偏好与个性化建模","anthologyId":"10.1145/3705328.3748025","title":"Feedback-Driven Gradual Discovery for Expanding Musical Preferences","authors":"Alec Nonnemaker, Ralvi Isufaj, Zoltán Szlávik, Cynthia Liem","url":"https://doi.org/10.1145/3705328.3748025","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3705328.3748025","institutions":[{"name":"Delft University of Technology","nameZh":"代尔夫特理工大学","rorId":"02e2c7k09","authorIndexes":[0,3]},{"name":"XITE, Amsterdam, Netherlands","authorIndexes":[1,2]}]}},
+    {"track":"主会","topicName":"计算方法创新、评测与实际应用","subtopicName":"用户偏好与个性化建模","anthologyId":"10.1145/3705328.3748041","title":"HiDePCC: A Novel Dual-Pronged Untargeted Attack on Federated Recommendation via Gradient Perturbation and Cluster Crafting","authors":"Yamini Jha, Krishna Tewari, Sukomal Pal","url":"https://doi.org/10.1145/3705328.3748041","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3705328.3748041","institutions":[{"name":"Computer Science and Engineering, Indian Institute of Technology (BHU) Varanasi, Varanasi, Uttar Pradesh, India","authorIndexes":[0,1,2]}]}},
+    {"track":"主会","topicName":"以人为中心的推荐方法","subtopicName":"多模态推荐","anthologyId":"10.1145/3705328.3748020","title":"Just Ask for Music (JAM): Multimodal and Personalized Natural Language Music Recommendation","authors":"Alessandro B. Melchiorre, Elena V. Epure, Shahed Masoudian, Gustavo Escobedo, Anna Hausberger, Manuel Moussallam, Markus Schedl","url":"https://doi.org/10.1145/3705328.3748020","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3705328.3748020","institutions":[{"name":"Johannes Kepler University, Linz, Austria and Criteo AI Lab, Paris, France","authorIndexes":[0]},{"name":"Deezer Research, Paris, France","authorIndexes":[1]},{"name":"Johannes Kepler University, Linz, Austria","authorIndexes":[2,4,6]},{"name":"Joahnnes Kepler University, Linz, Austria","authorIndexes":[3]},{"name":"Deezer, Paris, France","authorIndexes":[5]}]}},
+    {"track":"主会","topicName":"计算方法创新、评测与实际应用","subtopicName":"推荐召回与排序","anthologyId":"10.1145/3705328.3748027","title":"Large Scale E-Commerce Model for Learning and Analyzing Long-Term User Preferences","authors":"Yonatan Hadar, Yotam Eshel, Tal Franji, Bracha Shapira, Michelle Hwang, Guy Feigenblat","url":"https://doi.org/10.1145/3705328.3748027","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3705328.3748027","institutions":[{"name":"eBay, Netanya, Israel","authorIndexes":[0,1,2,5]},{"name":"Ben-Gurion University, Beer Sheva, Israel","authorIndexes":[3]},{"name":"eBay, New York, USA","authorIndexes":[4]}]}},
+    {"track":"主会","topicName":"计算方法创新、评测与实际应用","subtopicName":"跨域与冷启动推荐","anthologyId":"10.1145/3705328.3748038","title":"Let It Go? Not Quite: Addressing Item Cold Start in Sequential Recommendations with Content-Based Initialization","authors":"Anton Pembek, Artem Fatkulin, Anton Klenitskiy, Alexey Vasilev","url":"https://doi.org/10.1145/3705328.3748038","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3705328.3748038","institutions":[{"name":"Sber AI Lab, Moscow, Russian Federation and Lomonosov Moscow State University (MSU), Moscow, Russian Federation","authorIndexes":[0]},{"name":"Sber AI Lab, Moscow, Russian Federation and HSE University, Moscow, Russian Federation","authorIndexes":[1,3]},{"name":"Sber AI Lab, Moscow, Russian Federation","authorIndexes":[2]}]}},
+    {"track":"主会","topicName":"推荐系统与社会影响","subtopicName":"推荐公平、去偏与评测","anthologyId":"10.1145/3705328.3748012","title":"Mitigating Latent User Biases in Pre-trained VAE Recommendation Models via On-demand Input Space Transformation","authors":"David Penz, Gustavo Junior Escobedo Ticona, Markus Schedl","url":"https://doi.org/10.1145/3705328.3748012","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3705328.3748012","institutions":[{"name":"Technische Universität Wien, Wien, Austria and Johannes Kepler University Linz, Linz, Austria","authorIndexes":[0]},{"name":"Johannes Kepler University Linz, Linz, Austria","authorIndexes":[1,2]}]}},
+    {"track":"主会","topicName":"计算方法创新、评测与实际应用","subtopicName":"生成式与大模型推荐","anthologyId":"10.1145/3705328.3748013","title":"Not Just What, But When: Integrating Irregular Intervals to LLM for Sequential Recommendation","authors":"Wei-Wei Du, Takuma Udagawa, Kei Tateno","url":"https://doi.org/10.1145/3705328.3748013","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3705328.3748013","institutions":[{"name":"Sony Group Corporation, Tokyo, Japan","authorIndexes":[0,1,2]}]}},
+    {"track":"主会","topicName":"以人为中心的推荐方法","subtopicName":"用户偏好与个性化建模","anthologyId":"10.1145/3705328.3748034","title":"Not One News Recommender To Fit Them All: How Different Recommender Strategies Serve Various User Segments","authors":"Hanne Vandenbroucke, Ulysse Maes, Lien Michiels, Annelien Smets","url":"https://doi.org/10.1145/3705328.3748034","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3705328.3748034","institutions":[{"name":"Vrije Universiteit Brussel","rorId":"006e5kg04","authorIndexes":[0,1,2,3]},{"name":"University of Antwerp","rorId":"008x57b05","authorIndexes":[2]}]}},
+    {"track":"主会","topicName":"推荐系统与社会影响","subtopicName":"推荐公平、去偏与评测","anthologyId":"10.1145/3705328.3748035","title":"On Inherited Popularity Bias in Cold-Start Item Recommendation","authors":"Gregor Meehan, Johan Pauwels","url":"https://doi.org/10.1145/3705328.3748035","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3705328.3748035","institutions":[{"name":"Queen Mary University of London","nameZh":"伦敦玛丽女王大学","rorId":"026zzn846","authorIndexes":[0,1]}]}},
+    {"track":"主会","topicName":"以人为中心的推荐方法","subtopicName":"用户偏好与个性化建模","anthologyId":"10.1145/3705328.3748021","title":"Personalized Persuasion-Aware Explanations in Recommender Systems","authors":"Havva Alizadeh Noughabi, Behshid Behkamal, Fattane Zarrinkalam, Mohsen Kahani","url":"https://doi.org/10.1145/3705328.3748021","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3705328.3748021","institutions":[{"name":"University of Guelph","rorId":"01r7awg59","authorIndexes":[0,2]},{"name":"Western University, London, Canada","authorIndexes":[1]},{"name":"Ferdowsi University of Mashhad","rorId":"00g6ka752","authorIndexes":[3]}]}},
+    {"track":"主会","topicName":"推荐系统与社会影响","subtopicName":"推荐公平、去偏与评测","anthologyId":"10.1145/3705328.3748024","title":"Popularity‑Bias Vulnerability: Semi‑Supervised Label Inference Attack on Federated Recommender Systems","authors":"Kenji Shinoda, Takeyuki Sasai, Shintaro Fukushima","url":"https://doi.org/10.1145/3705328.3748024","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3705328.3748024","institutions":[{"name":"Toyota Motor Corporation, Tokyo, Japan","authorIndexes":[0,1,2]}]}},
+    {"track":"主会","topicName":"计算方法创新、评测与实际应用","subtopicName":"用户偏好与个性化建模","anthologyId":"10.1145/3705328.3748039","title":"Rethinking Overconfidence in VAEs: Can Label Smoothing Help?","authors":"Woo-Seong Yun, YeoJun Choi, Yoon-Sik Cho","url":"https://doi.org/10.1145/3705328.3748039","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3705328.3748039","institutions":[{"name":"Chung-Ang University","nameZh":"中央大学（韩国）","rorId":"01r024a98","authorIndexes":[0,1,2]}]}},
+    {"track":"主会","topicName":"计算方法创新、评测与实际应用","subtopicName":"协同过滤与图推荐","anthologyId":"10.1145/3705328.3748036","title":"SGCL: Unifying Self-Supervised and Supervised Learning for Graph Recommendation","authors":"Weizhi Zhang, Liangwei Yang, Zihe Song, Henry Peng Zou, Ke Xu, Yuanjie Zhu, Philip S. Yu","url":"https://doi.org/10.1145/3705328.3748036","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3705328.3748036","institutions":[{"name":"University of Illinois Chicago","nameZh":"伊利诺伊大学芝加哥分校","rorId":"02mpq6x41","authorIndexes":[0,2,3,4,5,6]},{"name":"Salesforce AI Research, Palo Alto, USA","authorIndexes":[1]}]}},
+    {"track":"主会","topicName":"推荐系统与社会影响","subtopicName":"推荐公平、去偏与评测","anthologyId":"10.1145/3705328.3748031","title":"Stairway to Fairness: Connecting Group and Individual Fairness","authors":"Theresia Veronika Rampisela, Maria Maistro, Tuukka Ruotsalo, Falk Scholer, Christina Lioma","url":"https://doi.org/10.1145/3705328.3748031","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3705328.3748031","institutions":[{"name":"University of Copenhagen","nameZh":"哥本哈根大学","rorId":"035b05819","authorIndexes":[0,1,2,4]},{"name":"LUT University, Lahti, Finland","authorIndexes":[2]},{"name":"Royal Melbourne Institute of Technology","nameZh":"皇家墨尔本理工大学","authorIndexes":[3]}]}},
+    {"track":"主会","topicName":"以人为中心的推荐方法","subtopicName":"用户偏好与个性化建模","anthologyId":"10.1145/3705328.3748032","title":"Towards Personality-Aware Explanations for Music Recommendations Using Generative AI","authors":"Gabrielle Alves, Dietmar Jannach, Luan Soares de Souza, Marcelo Garcia Manzato","url":"https://doi.org/10.1145/3705328.3748032","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3705328.3748032","institutions":[{"name":"University of São Paulo","rorId":"036rp1748","authorIndexes":[0,2,3]},{"name":"University of Klagenfurt","rorId":"05q9m0937","authorIndexes":[1]}]}},
+    {"track":"主会","topicName":"计算方法创新、评测与实际应用","subtopicName":"生成式与大模型推荐","anthologyId":"10.1145/3705328.3748022","title":"TreatRAG: A Framework for Personalized Treatment Recommendation","authors":"Chao-Chin Liu, Hao-Ren Yao, Der-Chen Chang, Ophir Frieder","url":"https://doi.org/10.1145/3705328.3748022","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3705328.3748022","institutions":[{"name":"Georgetown University","nameZh":"乔治敦大学","rorId":"05vzafd60","authorIndexes":[0,2,3]},{"name":"Carnegie Mellon University","nameZh":"卡内基梅隆大学","rorId":"05x2bcf33","authorIndexes":[1]}]}}
+  ]
+}

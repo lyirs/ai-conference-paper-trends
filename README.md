@@ -13,10 +13,17 @@
 | ACMMM | [2025](data/acmmm/2025.json) · [2026](data/acmmm/2026.json) |
 | CHI | [2025](data/chi/2025.json) · [2026](data/chi/2026.json) |
 | CVPR | [2024](data/cvpr/2024.json) · [2025](data/cvpr/2025.json) · [2026](data/cvpr/2026.json) |
-| EMNLP | [2025](data/emnlp/2025.json) · [2026](data/emnlp/2026.json) |
+| ECCV | [2024](data/eccv/2024.json) · [2026](data/eccv/2026.json) |
+| EMNLP | [2024](data/emnlp/2024.json) · [2025](data/emnlp/2025.json) · [2026](data/emnlp/2026.json) |
+| ICASSP | [2025](data/icassp/2025.json) · [2026](data/icassp/2026.json) |
+| ICCV | [2025](data/iccv/2025.json) |
 | ICLR | [2024](data/iclr/2024.json) · [2025](data/iclr/2025.json) · [2026](data/iclr/2026.json) |
 | ICML | [2024](data/icml/2024.json) · [2025](data/icml/2025.json) · [2026](data/icml/2026.json) |
+| ICRA | [2025](data/icra/2025.json) · [2026](data/icra/2026.json) |
+| IJCAI | [2025](data/ijcai/2025.json) · [2026](data/ijcai/2026.json) |
+| KDD | [2025](data/kdd/2025.json) · [2026](data/kdd/2026.json) |
 | NeurIPS | [2024](data/neurips/2024.json) · [2025](data/neurips/2025.json) · [2026](data/neurips/2026.json) |
+| RecSys | [2025](data/recsys/2025.json) · [2026](data/recsys/2026.json) |
 | SIGGRAPH | [2025](data/siggraph/2025.json) · [2026](data/siggraph/2026.json) |
 | SIGIR | [2025](data/sigir/2025.json) · [2026](data/sigir/2026.json) |
 | WWW | [2025](data/www/2025.json) · [2026](data/www/2026.json) |
