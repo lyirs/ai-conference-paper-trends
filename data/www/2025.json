@@ -1,7 +1,7 @@
 {
   "venue": "WWW",
   "year": 2025,
-  "compareYear": null,
+  "compareYear": 2024,
   "title": "WWW 2025",
   "tracks": [
     "Main"
@@ -36,7 +36,9 @@
           "trackCounts": {
             "Main": 26
           },
-          "totalCount": 26
+          "totalCount": 26,
+          "prevCount": 24,
+          "deltaPp": 0.43
         },
         {
           "name": "Graph Neural Networks and Graph Representations",
@@ -44,7 +46,9 @@
           "trackCounts": {
             "Main": 17
           },
-          "totalCount": 17
+          "totalCount": 17,
+          "prevCount": 15,
+          "deltaPp": 0.45
         },
         {
           "name": "Temporal, Heterogeneous and Dynamic Graphs",
@@ -52,7 +56,9 @@
           "trackCounts": {
             "Main": 11
           },
-          "totalCount": 11
+          "totalCount": 11,
+          "prevCount": 7,
+          "deltaPp": 0.96
         },
         {
           "name": "Graph Mining and Scalable Graph Algorithms",
@@ -60,7 +66,9 @@
           "trackCounts": {
             "Main": 10
           },
-          "totalCount": 10
+          "totalCount": 10,
+          "prevCount": 10,
+          "deltaPp": -0.02
         },
         {
           "name": "Graph Foundation Models and Graph Language Modeling",
@@ -68,9 +76,13 @@
           "trackCounts": {
             "Main": 9
           },
-          "totalCount": 9
+          "totalCount": 9,
+          "prevCount": 12,
+          "deltaPp": -0.76
         }
-      ]
+      ],
+      "prevCount": 69,
+      "deltaPp": 0.81
     },
     {
       "name": "User Modeling, Personalization and Recommendation",
@@ -87,7 +99,9 @@
           "trackCounts": {
             "Main": 18
           },
-          "totalCount": 18
+          "totalCount": 18,
+          "prevCount": 12,
+          "deltaPp": 1.44
         },
         {
           "name": "Collaborative Filtering and Graph Recommendation",
@@ -95,7 +109,9 @@
           "trackCounts": {
             "Main": 16
           },
-          "totalCount": 16
+          "totalCount": 16,
+          "prevCount": 18,
+          "deltaPp": -0.53
         },
         {
           "name": "Cross-Domain, Multi-Behavior and Multimodal Recommendation",
@@ -103,7 +119,9 @@
           "trackCounts": {
             "Main": 15
           },
-          "totalCount": 15
+          "totalCount": 15,
+          "prevCount": 12,
+          "deltaPp": 0.7
         },
         {
           "name": "Generative and LLM-Based Recommendation",
@@ -111,7 +129,9 @@
           "trackCounts": {
             "Main": 14
           },
-          "totalCount": 14
+          "totalCount": 14,
+          "prevCount": 9,
+          "deltaPp": 1.2
         },
         {
           "name": "Debiasing, Evaluation and User Modeling",
@@ -119,9 +139,13 @@
           "trackCounts": {
             "Main": 10
           },
-          "totalCount": 10
+          "totalCount": 10,
+          "prevCount": 18,
+          "deltaPp": -2
         }
-      ]
+      ],
+      "prevCount": 76,
+      "deltaPp": -0.92
     },
     {
       "name": "Security and Privacy",
@@ -181,7 +205,9 @@
           "trackCounts": {
             "Main": 22
           },
-          "totalCount": 22
+          "totalCount": 22,
+          "prevCount": 30,
+          "deltaPp": -2.03
         },
         {
           "name": "Multimodal Web Content Mining",
@@ -189,7 +215,9 @@
           "trackCounts": {
             "Main": 16
           },
-          "totalCount": 16
+          "totalCount": 16,
+          "prevCount": 10,
+          "deltaPp": 1.44
         },
         {
           "name": "Data Quality, Integration and Pattern Discovery",
@@ -197,7 +225,9 @@
           "trackCounts": {
             "Main": 1
           },
-          "totalCount": 1
+          "totalCount": 1,
+          "prevCount": 2,
+          "deltaPp": -0.25
         },
         {
           "name": "Spatiotemporal Data, Forecasting and Anomalies",
@@ -205,9 +235,13 @@
           "trackCounts": {
             "Main": 1
           },
-          "totalCount": 1
+          "totalCount": 1,
+          "prevCount": 6,
+          "deltaPp": -1.24
         }
-      ]
+      ],
+      "prevCount": 48,
+      "deltaPp": -2.07
     },
     {
       "name": "Semantics and Knowledge",
@@ -224,7 +258,9 @@
           "trackCounts": {
             "Main": 18
           },
-          "totalCount": 18
+          "totalCount": 18,
+          "prevCount": 23,
+          "deltaPp": -1.28
         },
         {
           "name": "Structured Data and Language Models",
@@ -232,7 +268,9 @@
           "trackCounts": {
             "Main": 13
           },
-          "totalCount": 13
+          "totalCount": 13,
+          "prevCount": 4,
+          "deltaPp": 2.19
         },
         {
           "name": "Knowledge Reasoning, Rules and Complex Queries",
@@ -240,9 +278,13 @@
           "trackCounts": {
             "Main": 7
           },
-          "totalCount": 7
+          "totalCount": 7,
+          "prevCount": 9,
+          "deltaPp": -0.51
         }
-      ]
+      ],
+      "prevCount": 36,
+      "deltaPp": 0.4
     },
     {
       "name": "Social Networks and Social Media",
@@ -259,7 +301,9 @@
           "trackCounts": {
             "Main": 12
           },
-          "totalCount": 12
+          "totalCount": 12,
+          "prevCount": 16,
+          "deltaPp": -1.02
         },
         {
           "name": "Information Diffusion and Influence",
@@ -267,7 +311,9 @@
           "trackCounts": {
             "Main": 9
           },
-          "totalCount": 9
+          "totalCount": 9,
+          "prevCount": 7,
+          "deltaPp": 0.47
         },
         {
           "name": "Communities and Social Network Structure",
@@ -275,7 +321,9 @@
           "trackCounts": {
             "Main": 7
           },
-          "totalCount": 7
+          "totalCount": 7,
+          "prevCount": 5,
+          "deltaPp": 0.48
         },
         {
           "name": "Online Behavior, Public Opinion and Social Issues",
@@ -283,9 +331,13 @@
           "trackCounts": {
             "Main": 4
           },
-          "totalCount": 4
+          "totalCount": 4,
+          "prevCount": 5,
+          "deltaPp": -0.26
         }
-      ]
+      ],
+      "prevCount": 33,
+      "deltaPp": -0.32
     },
     {
       "name": "Economics, Online Markets and Human Computation",
@@ -302,7 +354,9 @@
           "trackCounts": {
             "Main": 13
           },
-          "totalCount": 13
+          "totalCount": 13,
+          "prevCount": 15,
+          "deltaPp": -0.53
         },
         {
           "name": "Platform Economics and Strategic Behavior",
@@ -310,7 +364,9 @@
           "trackCounts": {
             "Main": 5
           },
-          "totalCount": 5
+          "totalCount": 5,
+          "prevCount": 6,
+          "deltaPp": -0.26
         },
         {
           "name": "Advertising, Pricing and Revenue Optimization",
@@ -318,7 +374,9 @@
           "trackCounts": {
             "Main": 4
           },
-          "totalCount": 4
+          "totalCount": 4,
+          "prevCount": 3,
+          "deltaPp": 0.24
         },
         {
           "name": "Crowdsourcing, Incentives and Human Computation",
@@ -326,9 +384,13 @@
           "trackCounts": {
             "Main": 1
           },
-          "totalCount": 1
+          "totalCount": 1,
+          "prevCount": 3,
+          "deltaPp": -0.5
         }
-      ]
+      ],
+      "prevCount": 27,
+      "deltaPp": -1.04
     },
     {
       "name": "Systems and Infrastructure for Web, Mobile, and Web of Things",
@@ -345,7 +407,9 @@
           "trackCounts": {
             "Main": 9
           },
-          "totalCount": 9
+          "totalCount": 9,
+          "prevCount": 11,
+          "deltaPp": -0.52
         },
         {
           "name": "Blockchain Architecture and Web Interoperability",
@@ -353,7 +417,9 @@
           "trackCounts": {
             "Main": 7
           },
-          "totalCount": 7
+          "totalCount": 7,
+          "prevCount": 4,
+          "deltaPp": 0.72
         },
         {
           "name": "Data Processing and AI Serving Systems",
@@ -361,7 +427,9 @@
           "trackCounts": {
             "Main": 5
           },
-          "totalCount": 5
+          "totalCount": 5,
+          "prevCount": 19,
+          "deltaPp": -3.47
         },
         {
           "name": "Mobile, Edge and Internet of Things Systems",
@@ -369,9 +437,13 @@
           "trackCounts": {
             "Main": 1
           },
-          "totalCount": 1
+          "totalCount": 1,
+          "prevCount": 5,
+          "deltaPp": -0.99
         }
-      ]
+      ],
+      "prevCount": 39,
+      "deltaPp": -4.25
     },
     {
       "name": "Responsible Web",
@@ -388,7 +460,9 @@
           "trackCounts": {
             "Main": 17
           },
-          "totalCount": 17
+          "totalCount": 17,
+          "prevCount": 15,
+          "deltaPp": 0.45
         },
         {
           "name": "Fairness, Bias and Algorithmic Accountability",
@@ -396,7 +470,9 @@
           "trackCounts": {
             "Main": 3
           },
-          "totalCount": 3
+          "totalCount": 3,
+          "prevCount": 4,
+          "deltaPp": -0.25
         },
         {
           "name": "Misinformation, Harm and Governance",
@@ -404,9 +480,13 @@
           "trackCounts": {
             "Main": 1
           },
-          "totalCount": 1
+          "totalCount": 1,
+          "prevCount": 2,
+          "deltaPp": -0.25
         }
-      ]
+      ],
+      "prevCount": 22,
+      "deltaPp": -0.3
     },
     {
       "name": "Search and Retrieval-Augmented AI",

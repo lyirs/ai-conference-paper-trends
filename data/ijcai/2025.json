@@ -1,6 +1,7 @@
 {
   "venue": "IJCAI",
   "year": 2025,
+  "compareYear": 2024,
   "title": "IJCAI 2025",
   "totalSubmissions": 5404,
   "subtopicCount": 228,
@@ -28,8 +29,8 @@
         "Main": 286
       },
       "sharePct": 28.21,
-      "prevCount": null,
-      "deltaPp": null,
+      "prevCount": 234,
+      "deltaPp": -1.42,
       "subtopics": [
         {
           "name": "Efficient Models & Neural Architectures",
@@ -38,8 +39,8 @@
           "trackCounts": {
             "Main": 33
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 22,
+          "deltaPp": 0.47
         },
         {
           "name": "Graph Representation & Graph Neural Networks",
@@ -48,8 +49,8 @@
           "trackCounts": {
             "Main": 30
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 12,
+          "deltaPp": 1.44
         },
         {
           "name": "Federated & Distributed Learning",
@@ -58,8 +59,8 @@
           "trackCounts": {
             "Main": 29
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 21,
+          "deltaPp": 0.2
         },
         {
           "name": "Classification, Clustering & Feature Learning",
@@ -68,8 +69,8 @@
           "trackCounts": {
             "Main": 23
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 19,
+          "deltaPp": -0.14
         },
         {
           "name": "Time Series & Spatiotemporal Data Mining",
@@ -78,8 +79,8 @@
           "trackCounts": {
             "Main": 17
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 17,
+          "deltaPp": -0.48
         },
         {
           "name": "Multi-View Clustering & Graph Representation Learning",
@@ -88,8 +89,8 @@
           "trackCounts": {
             "Main": 16
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 10,
+          "deltaPp": 0.31
         },
         {
           "name": "Policy Learning & Value Estimation",
@@ -98,8 +99,8 @@
           "trackCounts": {
             "Main": 16
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 13,
+          "deltaPp": -0.07
         },
         {
           "name": "Offline Reinforcement Learning",
@@ -108,8 +109,8 @@
           "trackCounts": {
             "Main": 15
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 22,
+          "deltaPp": -1.31
         },
         {
           "name": "Privacy-Preserving & Federated Learning",
@@ -118,8 +119,8 @@
           "trackCounts": {
             "Main": 15
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 10,
+          "deltaPp": 0.21
         },
         {
           "name": "Transfer Learning & Domain Adaptation",
@@ -128,8 +129,8 @@
           "trackCounts": {
             "Main": 14
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 15,
+          "deltaPp": -0.52
         },
         {
           "name": "Multimodal Foundation Models",
@@ -138,8 +139,8 @@
           "trackCounts": {
             "Main": 9
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 7,
+          "deltaPp": 0
         },
         {
           "name": "Statistical Learning & Generalization",
@@ -148,8 +149,8 @@
           "trackCounts": {
             "Main": 8
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 7,
+          "deltaPp": -0.1
         },
         {
           "name": "Causal Discovery & Inference",
@@ -158,8 +159,8 @@
           "trackCounts": {
             "Main": 6
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 6,
+          "deltaPp": -0.17
         },
         {
           "name": "Generative Modeling & Distribution Learning",
@@ -168,8 +169,8 @@
           "trackCounts": {
             "Main": 6
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 3,
+          "deltaPp": 0.21
         },
         {
           "name": "Continual & Incremental Learning",
@@ -178,8 +179,8 @@
           "trackCounts": {
             "Main": 5
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 5,
+          "deltaPp": -0.14
         },
         {
           "name": "Model & Agent Security",
@@ -188,8 +189,8 @@
           "trackCounts": {
             "Main": 5
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": 0.37
         },
         {
           "name": "Clinical Modeling & Healthcare Decision Support",
@@ -208,8 +209,8 @@
           "trackCounts": {
             "Main": 4
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": 0.27
         },
         {
           "name": "Representation & Self-Supervised Learning",
@@ -218,8 +219,8 @@
           "trackCounts": {
             "Main": 4
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 16,
+          "deltaPp": -1.63
         },
         {
           "name": "Benchmarks & Evaluation Metrics",
@@ -248,8 +249,8 @@
           "trackCounts": {
             "Main": 2
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": 0.07
         },
         {
           "name": "Computational Chemistry & Drug Discovery",
@@ -258,8 +259,8 @@
           "trackCounts": {
             "Main": 2
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 2,
+          "deltaPp": -0.06
         },
         {
           "name": "Language Modeling & Pretraining",
@@ -268,8 +269,8 @@
           "trackCounts": {
             "Main": 2
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": 0.07
         },
         {
           "name": "Physiological Signals & Brain Computing",
@@ -308,8 +309,8 @@
           "trackCounts": {
             "Main": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": -0.03
         },
         {
           "name": "Diffusion & Score-Based Models",
@@ -318,8 +319,8 @@
           "trackCounts": {
             "Main": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": -0.03
         },
         {
           "name": "Efficient Inference & Model Serving",
@@ -358,8 +359,8 @@
           "trackCounts": {
             "Main": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 2,
+          "deltaPp": -0.15
         },
         {
           "name": "Privacy-Preserving Learning & Machine Unlearning",
@@ -368,8 +369,8 @@
           "trackCounts": {
             "Main": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 4,
+          "deltaPp": -0.41
         },
         {
           "name": "Retrieval-Augmented Generation & Evidence Retrieval",
@@ -388,8 +389,8 @@
           "trackCounts": {
             "Main": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 3,
+          "deltaPp": -0.28
         },
         {
           "name": "Sentiment, Stance & Argument Analysis",
@@ -421,8 +422,8 @@
         "Main": 210
       },
       "sharePct": 20.71,
-      "prevCount": null,
-      "deltaPp": null,
+      "prevCount": 140,
+      "deltaPp": 2.99,
       "subtopics": [
         {
           "name": "Image Restoration, Enhancement & Computational Imaging",
@@ -431,8 +432,8 @@
           "trackCounts": {
             "Main": 16
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 18,
+          "deltaPp": -0.7
         },
         {
           "name": "Depth Estimation & 3D Perception",
@@ -441,8 +442,8 @@
           "trackCounts": {
             "Main": 15
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 5,
+          "deltaPp": 0.85
         },
         {
           "name": "Image & Video Segmentation",
@@ -451,8 +452,8 @@
           "trackCounts": {
             "Main": 14
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 13,
+          "deltaPp": -0.26
         },
         {
           "name": "Image Synthesis & Editing",
@@ -461,8 +462,8 @@
           "trackCounts": {
             "Main": 14
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 3,
+          "deltaPp": 1
         },
         {
           "name": "Medical Imaging & Computational Pathology",
@@ -471,8 +472,8 @@
           "trackCounts": {
             "Main": 13
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 5,
+          "deltaPp": 0.65
         },
         {
           "name": "Cross-Modal Alignment & Fusion",
@@ -481,8 +482,8 @@
           "trackCounts": {
             "Main": 12
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 3,
+          "deltaPp": 0.8
         },
         {
           "name": "Visual Robustness, Open-Set Recognition & Anomaly Detection",
@@ -491,8 +492,8 @@
           "trackCounts": {
             "Main": 9
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 4,
+          "deltaPp": 0.38
         },
         {
           "name": "Transfer Learning & Domain Adaptation",
@@ -501,8 +502,8 @@
           "trackCounts": {
             "Main": 8
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 6,
+          "deltaPp": 0.03
         },
         {
           "name": "Video Understanding & Action Recognition",
@@ -511,8 +512,8 @@
           "trackCounts": {
             "Main": 8
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 2,
+          "deltaPp": 0.54
         },
         {
           "name": "Content Authentication, Watermarking & Provenance",
@@ -521,8 +522,8 @@
           "trackCounts": {
             "Main": 7
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 2,
+          "deltaPp": 0.44
         },
         {
           "name": "Human Pose & Biometric Perception",
@@ -531,8 +532,8 @@
           "trackCounts": {
             "Main": 7
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 4,
+          "deltaPp": 0.18
         },
         {
           "name": "Model & Agent Security",
@@ -541,8 +542,8 @@
           "trackCounts": {
             "Main": 6
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 7,
+          "deltaPp": -0.29
         },
         {
           "name": "Neural Rendering & Novel View Synthesis",
@@ -551,8 +552,8 @@
           "trackCounts": {
             "Main": 6
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": 0.47
         },
         {
           "name": "Object Tracking & Motion Estimation",
@@ -561,8 +562,8 @@
           "trackCounts": {
             "Main": 6
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 2,
+          "deltaPp": 0.34
         },
         {
           "name": "Video Generation & Editing",
@@ -571,8 +572,8 @@
           "trackCounts": {
             "Main": 6
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 2,
+          "deltaPp": 0.34
         },
         {
           "name": "Camera Localization, Geometric Matching & SLAM",
@@ -591,8 +592,8 @@
           "trackCounts": {
             "Main": 4
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 2,
+          "deltaPp": 0.14
         },
         {
           "name": "Object Detection & Visual Localization",
@@ -601,8 +602,8 @@
           "trackCounts": {
             "Main": 4
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 9,
+          "deltaPp": -0.74
         },
         {
           "name": "Representation & Self-Supervised Learning",
@@ -611,8 +612,8 @@
           "trackCounts": {
             "Main": 4
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": 0.27
         },
         {
           "name": "Visual Recognition & Image Classification",
@@ -621,8 +622,8 @@
           "trackCounts": {
             "Main": 4
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 2,
+          "deltaPp": 0.14
         },
         {
           "name": "Digital Humans & Character Animation",
@@ -631,8 +632,8 @@
           "trackCounts": {
             "Main": 3
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": 0.17
         },
         {
           "name": "Garment Modeling, Style Synthesis & Virtual Try-On",
@@ -641,8 +642,8 @@
           "trackCounts": {
             "Main": 3
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": 0.17
         },
         {
           "name": "Multimodal Affect Understanding",
@@ -661,8 +662,8 @@
           "trackCounts": {
             "Main": 3
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": 0.17
         },
         {
           "name": "3D & Dynamic Scene Reconstruction",
@@ -671,8 +672,8 @@
           "trackCounts": {
             "Main": 2
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": 0.07
         },
         {
           "name": "3D Scene & Asset Generation",
@@ -691,8 +692,8 @@
           "trackCounts": {
             "Main": 2
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 2,
+          "deltaPp": -0.06
         },
         {
           "name": "Clinical Modeling & Healthcare Decision Support",
@@ -701,8 +702,8 @@
           "trackCounts": {
             "Main": 2
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": 0.07
         },
         {
           "name": "Document, Chart & Scene Text Understanding",
@@ -711,8 +712,8 @@
           "trackCounts": {
             "Main": 2
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 4,
+          "deltaPp": -0.31
         },
         {
           "name": "Human Motion Modeling & Human–Object Interaction",
@@ -721,8 +722,8 @@
           "trackCounts": {
             "Main": 2
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 2,
+          "deltaPp": -0.06
         },
         {
           "name": "Referring Expressions & Visual Grounding",
@@ -761,8 +762,8 @@
           "trackCounts": {
             "Main": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 2,
+          "deltaPp": -0.15
         },
         {
           "name": "Composed Image Retrieval",
@@ -771,8 +772,8 @@
           "trackCounts": {
             "Main": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": -0.03
         },
         {
           "name": "Cross-Modal & Multimedia Retrieval",
@@ -781,8 +782,8 @@
           "trackCounts": {
             "Main": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 12,
+          "deltaPp": -1.42
         },
         {
           "name": "Efficient Inference & Model Serving",
@@ -791,8 +792,8 @@
           "trackCounts": {
             "Main": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 2,
+          "deltaPp": -0.15
         },
         {
           "name": "Efficient Models & Neural Architectures",
@@ -801,8 +802,8 @@
           "trackCounts": {
             "Main": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 2,
+          "deltaPp": -0.15
         },
         {
           "name": "Factuality & Hallucination",
@@ -851,8 +852,8 @@
           "trackCounts": {
             "Main": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 2,
+          "deltaPp": -0.15
         },
         {
           "name": "Multimodal Content Understanding & Generation",
@@ -861,8 +862,8 @@
           "trackCounts": {
             "Main": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": -0.03
         },
         {
           "name": "Perceptual Quality & Aesthetic Assessment",
@@ -871,8 +872,8 @@
           "trackCounts": {
             "Main": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": -0.03
         },
         {
           "name": "Privacy-Preserving Learning & Machine Unlearning",
@@ -901,8 +902,8 @@
           "trackCounts": {
             "Main": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": -0.03
         }
       ]
     },
@@ -914,8 +915,8 @@
         "Main": 114
       },
       "sharePct": 11.24,
-      "prevCount": null,
-      "deltaPp": null,
+      "prevCount": 71,
+      "deltaPp": 2.26,
       "subtopics": [
         {
           "name": "Graph Representation & Graph Neural Networks",
@@ -924,8 +925,8 @@
           "trackCounts": {
             "Main": 31
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 19,
+          "deltaPp": 0.65
         },
         {
           "name": "Time Series & Spatiotemporal Data Mining",
@@ -934,8 +935,8 @@
           "trackCounts": {
             "Main": 19
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 11,
+          "deltaPp": 0.48
         },
         {
           "name": "Anomaly Detection & Attribution",
@@ -944,8 +945,8 @@
           "trackCounts": {
             "Main": 14
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 6,
+          "deltaPp": 0.62
         },
         {
           "name": "Sequential & Session-Based Recommendation",
@@ -954,8 +955,8 @@
           "trackCounts": {
             "Main": 9
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 2,
+          "deltaPp": 0.63
         },
         {
           "name": "User Preference & Personalization Modeling",
@@ -964,8 +965,8 @@
           "trackCounts": {
             "Main": 4
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 5,
+          "deltaPp": -0.24
         },
         {
           "name": "Fairness, Debiasing & Evaluation in Recommendation",
@@ -974,8 +975,8 @@
           "trackCounts": {
             "Main": 3
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 3,
+          "deltaPp": -0.08
         },
         {
           "name": "Generative & Language Model Recommendation",
@@ -984,8 +985,8 @@
           "trackCounts": {
             "Main": 3
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": 0.17
         },
         {
           "name": "Knowledge Graph Construction, Completion & Reasoning",
@@ -994,8 +995,8 @@
           "trackCounts": {
             "Main": 3
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 3,
+          "deltaPp": -0.08
         },
         {
           "name": "Bundle & Package Recommendation",
@@ -1024,8 +1025,8 @@
           "trackCounts": {
             "Main": 2
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 4,
+          "deltaPp": -0.31
         },
         {
           "name": "Model & Agent Security",
@@ -1054,8 +1055,8 @@
           "trackCounts": {
             "Main": 2
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": 0.07
         },
         {
           "name": "Transportation & Urban Computing",
@@ -1064,8 +1065,8 @@
           "trackCounts": {
             "Main": 2
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 2,
+          "deltaPp": -0.06
         },
         {
           "name": "Bioinformatics & Cellular Modeling",
@@ -1074,8 +1075,8 @@
           "trackCounts": {
             "Main": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": -0.03
         },
         {
           "name": "Climate Science & Earth Observation",
@@ -1084,8 +1085,8 @@
           "trackCounts": {
             "Main": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": -0.03
         },
         {
           "name": "Collaborative Filtering & Graph Recommendation",
@@ -1094,8 +1095,8 @@
           "trackCounts": {
             "Main": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 4,
+          "deltaPp": -0.41
         },
         {
           "name": "Diffusion & Score-Based Models",
@@ -1124,8 +1125,8 @@
           "trackCounts": {
             "Main": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": -0.03
         },
         {
           "name": "Long-Horizon Planning & Autonomous Execution",
@@ -1184,8 +1185,8 @@
           "trackCounts": {
             "Main": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": -0.03
         },
         {
           "name": "Sequence, Network & Time-Series Modeling",
@@ -1217,8 +1218,8 @@
         "Main": 78
       },
       "sharePct": 7.69,
-      "prevCount": null,
-      "deltaPp": null,
+      "prevCount": 46,
+      "deltaPp": 1.87,
       "subtopics": [
         {
           "name": "Physical Modeling & Scientific Computing",
@@ -1227,8 +1228,8 @@
           "trackCounts": {
             "Main": 18
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 7,
+          "deltaPp": 0.89
         },
         {
           "name": "Bioinformatics & Cellular Modeling",
@@ -1237,8 +1238,8 @@
           "trackCounts": {
             "Main": 5
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 4,
+          "deltaPp": -0.01
         },
         {
           "name": "Business, Finance & Public Services",
@@ -1247,8 +1248,8 @@
           "trackCounts": {
             "Main": 4
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 2,
+          "deltaPp": 0.14
         },
         {
           "name": "Computational Chemistry & Drug Discovery",
@@ -1257,8 +1258,8 @@
           "trackCounts": {
             "Main": 4
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 4,
+          "deltaPp": -0.11
         },
         {
           "name": "Graph Representation & Graph Neural Networks",
@@ -1267,8 +1268,8 @@
           "trackCounts": {
             "Main": 4
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 4,
+          "deltaPp": -0.11
         },
         {
           "name": "Time Series & Spatiotemporal Data Mining",
@@ -1277,8 +1278,8 @@
           "trackCounts": {
             "Main": 4
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 2,
+          "deltaPp": 0.14
         },
         {
           "name": "Clinical Modeling & Healthcare Decision Support",
@@ -1287,8 +1288,8 @@
           "trackCounts": {
             "Main": 3
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 4,
+          "deltaPp": -0.21
         },
         {
           "name": "Transportation & Urban Computing",
@@ -1297,8 +1298,8 @@
           "trackCounts": {
             "Main": 3
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 4,
+          "deltaPp": -0.21
         },
         {
           "name": "Datasets, Corpora & Data Governance",
@@ -1317,8 +1318,8 @@
           "trackCounts": {
             "Main": 2
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": 0.07
         },
         {
           "name": "Image & Video Segmentation",
@@ -1447,8 +1448,8 @@
           "trackCounts": {
             "Main": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": -0.03
         },
         {
           "name": "Long-Horizon Planning & Autonomous Execution",
@@ -1497,8 +1498,8 @@
           "trackCounts": {
             "Main": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 2,
+          "deltaPp": -0.15
         },
         {
           "name": "Privacy-Preserving Learning & Machine Unlearning",
@@ -1507,8 +1508,8 @@
           "trackCounts": {
             "Main": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": -0.03
         },
         {
           "name": "Representation & Self-Supervised Learning",
@@ -1557,8 +1558,8 @@
           "trackCounts": {
             "Main": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": -0.03
         },
         {
           "name": "Trustworthy Graph Learning & Graph Anomaly Detection",
@@ -1577,8 +1578,8 @@
           "trackCounts": {
             "Main": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": -0.03
         }
       ]
     },
@@ -1590,8 +1591,8 @@
         "Main": 50
       },
       "sharePct": 4.93,
-      "prevCount": null,
-      "deltaPp": null,
+      "prevCount": 48,
+      "deltaPp": -1.14,
       "subtopics": [
         {
           "name": "Logic, Ontologies & Rule-Based Reasoning",
@@ -1600,8 +1601,8 @@
           "trackCounts": {
             "Main": 40
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 39,
+          "deltaPp": -0.99
         },
         {
           "name": "Neuro-Symbolic Reasoning",
@@ -1610,8 +1611,8 @@
           "trackCounts": {
             "Main": 6
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 6,
+          "deltaPp": -0.17
         },
         {
           "name": "Knowledge Graph Construction, Completion & Reasoning",
@@ -1620,8 +1621,8 @@
           "trackCounts": {
             "Main": 3
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 3,
+          "deltaPp": -0.08
         },
         {
           "name": "Collaborative Filtering & Graph Recommendation",
@@ -1643,8 +1644,8 @@
         "Main": 45
       },
       "sharePct": 4.44,
-      "prevCount": null,
-      "deltaPp": null,
+      "prevCount": 57,
+      "deltaPp": -2.78,
       "subtopics": [
         {
           "name": "Sentiment, Stance & Argument Analysis",
@@ -1653,8 +1654,8 @@
           "trackCounts": {
             "Main": 5
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 2,
+          "deltaPp": 0.24
         },
         {
           "name": "Logical, Causal & Commonsense Reasoning",
@@ -1663,8 +1664,8 @@
           "trackCounts": {
             "Main": 4
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 3,
+          "deltaPp": 0.01
         },
         {
           "name": "Model Compression, Quantization & Pruning",
@@ -1673,8 +1674,8 @@
           "trackCounts": {
             "Main": 4
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 4,
+          "deltaPp": -0.11
         },
         {
           "name": "Entity, Relation & Event Extraction",
@@ -1683,8 +1684,8 @@
           "trackCounts": {
             "Main": 3
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 8,
+          "deltaPp": -0.72
         },
         {
           "name": "Retrieval-Augmented Generation & Evidence Retrieval",
@@ -1703,8 +1704,8 @@
           "trackCounts": {
             "Main": 2
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 2,
+          "deltaPp": -0.06
         },
         {
           "name": "Dialogue Systems & Language Interaction",
@@ -1713,8 +1714,8 @@
           "trackCounts": {
             "Main": 2
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": 0.07
         },
         {
           "name": "Factuality & Hallucination",
@@ -1723,8 +1724,8 @@
           "trackCounts": {
             "Main": 2
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 2,
+          "deltaPp": -0.06
         },
         {
           "name": "Model Knowledge Editing & Unlearning",
@@ -1733,8 +1734,8 @@
           "trackCounts": {
             "Main": 2
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 3,
+          "deltaPp": -0.18
         },
         {
           "name": "Speech Recognition & Spoken Language Understanding",
@@ -1743,8 +1744,8 @@
           "trackCounts": {
             "Main": 2
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 8,
+          "deltaPp": -0.82
         },
         {
           "name": "Text Understanding & Semantic Inference",
@@ -1753,8 +1754,8 @@
           "trackCounts": {
             "Main": 2
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 6,
+          "deltaPp": -0.56
         },
         {
           "name": "Efficient Inference & Model Serving",
@@ -1783,8 +1784,8 @@
           "trackCounts": {
             "Main": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 2,
+          "deltaPp": -0.15
         },
         {
           "name": "Knowledge Graph Construction, Completion & Reasoning",
@@ -1863,8 +1864,8 @@
           "trackCounts": {
             "Main": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": -0.03
         },
         {
           "name": "Uncertainty Quantification & Calibration",
@@ -1893,8 +1894,8 @@
           "trackCounts": {
             "Main": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": -0.03
         }
       ]
     },
@@ -1906,8 +1907,8 @@
         "Main": 43
       },
       "sharePct": 4.24,
-      "prevCount": null,
-      "deltaPp": null,
+      "prevCount": 47,
+      "deltaPp": -1.71,
       "subtopics": [
         {
           "name": "Fair Division & Matching",
@@ -1916,8 +1917,8 @@
           "trackCounts": {
             "Main": 16
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 14,
+          "deltaPp": -0.19
         },
         {
           "name": "Game Theory & Strategic Interaction",
@@ -1926,8 +1927,8 @@
           "trackCounts": {
             "Main": 12
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 12,
+          "deltaPp": -0.34
         },
         {
           "name": "Computational Social Choice & Voting",
@@ -1936,8 +1937,8 @@
           "trackCounts": {
             "Main": 10
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 15,
+          "deltaPp": -0.91
         },
         {
           "name": "Mechanism Design & Auctions",
@@ -1946,8 +1947,8 @@
           "trackCounts": {
             "Main": 5
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 6,
+          "deltaPp": -0.27
         }
       ]
     },
@@ -1959,8 +1960,8 @@
         "Main": 38
       },
       "sharePct": 3.75,
-      "prevCount": null,
-      "deltaPp": null,
+      "prevCount": 27,
+      "deltaPp": 0.33,
       "subtopics": [
         {
           "name": "Algorithmic Fairness & Societal Impact",
@@ -1969,8 +1970,8 @@
           "trackCounts": {
             "Main": 12
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 15,
+          "deltaPp": -0.72
         },
         {
           "name": "Interpretability & Mechanistic Analysis",
@@ -1989,8 +1990,8 @@
           "trackCounts": {
             "Main": 6
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 3,
+          "deltaPp": 0.21
         },
         {
           "name": "Privacy-Preserving Learning & Machine Unlearning",
@@ -1999,8 +2000,8 @@
           "trackCounts": {
             "Main": 4
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": 0.27
         },
         {
           "name": "Robustness & Reliability",
@@ -2019,8 +2020,8 @@
           "trackCounts": {
             "Main": 2
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 2,
+          "deltaPp": -0.06
         },
         {
           "name": "Preference Learning & Value Alignment",
@@ -2029,8 +2030,8 @@
           "trackCounts": {
             "Main": 2
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 2,
+          "deltaPp": -0.06
         }
       ]
     },
@@ -2042,8 +2043,8 @@
         "Main": 36
       },
       "sharePct": 3.55,
-      "prevCount": null,
-      "deltaPp": null,
+      "prevCount": 36,
+      "deltaPp": -1.01,
       "subtopics": [
         {
           "name": "Multi-Agent Collaboration & Communication",
@@ -2052,8 +2053,8 @@
           "trackCounts": {
             "Main": 9
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 3,
+          "deltaPp": 0.51
         },
         {
           "name": "Game Theory & Strategic Interaction",
@@ -2062,8 +2063,8 @@
           "trackCounts": {
             "Main": 4
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 9,
+          "deltaPp": -0.74
         },
         {
           "name": "Logic, Ontologies & Rule-Based Reasoning",
@@ -2082,8 +2083,8 @@
           "trackCounts": {
             "Main": 3
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 12,
+          "deltaPp": -1.22
         },
         {
           "name": "Automated Planning, Search & Scheduling",
@@ -2092,8 +2093,8 @@
           "trackCounts": {
             "Main": 2
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 8,
+          "deltaPp": -0.82
         },
         {
           "name": "Fair Division & Matching",
@@ -2122,8 +2123,8 @@
           "trackCounts": {
             "Main": 2
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": 0.07
         },
         {
           "name": "Agent Memory & Long-Term Interaction",
@@ -2225,8 +2226,8 @@
         "Main": 32
       },
       "sharePct": 3.16,
-      "prevCount": null,
-      "deltaPp": null,
+      "prevCount": 15,
+      "deltaPp": 1.26,
       "subtopics": [
         {
           "name": "Automated Planning, Search & Scheduling",
@@ -2235,8 +2236,8 @@
           "trackCounts": {
             "Main": 32
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 15,
+          "deltaPp": 1.26
         }
       ]
     },
@@ -2248,8 +2249,8 @@
         "Main": 23
       },
       "sharePct": 2.27,
-      "prevCount": null,
-      "deltaPp": null,
+      "prevCount": 21,
+      "deltaPp": -0.39,
       "subtopics": [
         {
           "name": "Black-Box, Bayesian & Zeroth-Order Optimization",
@@ -2258,8 +2259,8 @@
           "trackCounts": {
             "Main": 13
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 7,
+          "deltaPp": 0.4
         },
         {
           "name": "Combinatorial Optimization & Constraint Solving",
@@ -2268,8 +2269,8 @@
           "trackCounts": {
             "Main": 7
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 12,
+          "deltaPp": -0.83
         },
         {
           "name": "Automated Planning, Search & Scheduling",
@@ -2278,8 +2279,8 @@
           "trackCounts": {
             "Main": 3
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 2,
+          "deltaPp": 0.04
         }
       ]
     },
@@ -2291,8 +2292,8 @@
         "Main": 21
       },
       "sharePct": 2.07,
-      "prevCount": null,
-      "deltaPp": null,
+      "prevCount": 16,
+      "deltaPp": 0.05,
       "subtopics": [
         {
           "name": "Human-AI Collaboration & Decision Support",
@@ -2301,8 +2302,8 @@
           "trackCounts": {
             "Main": 15
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 7,
+          "deltaPp": 0.59
         },
         {
           "name": "User Preferences & Personalized Interaction",
@@ -2311,8 +2312,8 @@
           "trackCounts": {
             "Main": 3
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 2,
+          "deltaPp": 0.04
         },
         {
           "name": "User-Centered Explanations & Trust",
@@ -2321,8 +2322,8 @@
           "trackCounts": {
             "Main": 2
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 7,
+          "deltaPp": -0.69
         },
         {
           "name": "Conversational & Interactive Recommendation",
@@ -2344,8 +2345,8 @@
         "Main": 15
       },
       "sharePct": 1.48,
-      "prevCount": null,
-      "deltaPp": null,
+      "prevCount": 17,
+      "deltaPp": -0.67,
       "subtopics": [
         {
           "name": "Combinatorial Optimization & Constraint Solving",
@@ -2354,8 +2355,8 @@
           "trackCounts": {
             "Main": 15
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 17,
+          "deltaPp": -0.67
         }
       ]
     },
@@ -2367,8 +2368,8 @@
         "Main": 13
       },
       "sharePct": 1.28,
-      "prevCount": null,
-      "deltaPp": null,
+      "prevCount": 8,
+      "deltaPp": 0.27,
       "subtopics": [
         {
           "name": "Embodied Navigation & Localization",
@@ -2397,8 +2398,8 @@
           "trackCounts": {
             "Main": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": -0.03
         },
         {
           "name": "Human–Robot Interaction & Embodied Learning",
@@ -2407,8 +2408,8 @@
           "trackCounts": {
             "Main": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": -0.03
         },
         {
           "name": "Inverse Reinforcement Learning & Imitation Learning",
@@ -2447,8 +2448,8 @@
           "trackCounts": {
             "Main": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 2,
+          "deltaPp": -0.15
         }
       ]
     },
@@ -2460,8 +2461,8 @@
         "Main": 10
       },
       "sharePct": 0.99,
-      "prevCount": null,
-      "deltaPp": null,
+      "prevCount": 7,
+      "deltaPp": 0.1,
       "subtopics": [
         {
           "name": "Causal Discovery & Inference",
@@ -2470,8 +2471,8 @@
           "trackCounts": {
             "Main": 4
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 4,
+          "deltaPp": -0.11
         },
         {
           "name": "Probabilistic Modeling & Bayesian Inference",
@@ -2480,8 +2481,8 @@
           "trackCounts": {
             "Main": 4
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": 0.27
         },
         {
           "name": "Reasoning & Decision-Making under Uncertainty",
@@ -2490,8 +2491,8 @@
           "trackCounts": {
             "Main": 2
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 2,
+          "deltaPp": -0.06
         }
       ]
     }

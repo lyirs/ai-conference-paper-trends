@@ -1,6 +1,7 @@
 {
   "venue": "ICRA",
   "year": 2025,
+  "compareYear": 2024,
   "title": "ICRA 2025",
   "totalSubmissions": 4250,
   "subtopicCount": 156,
@@ -28,8 +29,8 @@
         "主会": 197
       },
       "sharePct": 12.28,
-      "prevCount": null,
-      "deltaPp": null,
+      "prevCount": 254,
+      "deltaPp": -2.15,
       "subtopics": [
         {
           "name": "机器人操控与全身控制",
@@ -38,8 +39,8 @@
           "trackCounts": {
             "主会": 144
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 177,
+          "deltaPp": -1.08
         },
         {
           "name": "机器人触觉与多传感器融合",
@@ -48,8 +49,8 @@
           "trackCounts": {
             "主会": 35
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 51,
+          "deltaPp": -0.72
         },
         {
           "name": "人机协作与具身学习",
@@ -58,8 +59,8 @@
           "trackCounts": {
             "主会": 9
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 5,
+          "deltaPp": 0.28
         },
         {
           "name": "机器人机构设计与驱动",
@@ -68,8 +69,8 @@
           "trackCounts": {
             "主会": 6
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 13,
+          "deltaPp": -0.36
         },
         {
           "name": "人体动作建模与人–物交互",
@@ -78,8 +79,8 @@
           "trackCounts": {
             "主会": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 3,
+          "deltaPp": -0.11
         },
         {
           "name": "多机器人协同与集群",
@@ -111,8 +112,8 @@
         "主会": 196
       },
       "sharePct": 12.22,
-      "prevCount": null,
-      "deltaPp": null,
+      "prevCount": 222,
+      "deltaPp": -0.39,
       "subtopics": [
         {
           "name": "视觉识别与图像分类",
@@ -121,8 +122,8 @@
           "trackCounts": {
             "主会": 45
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 47,
+          "deltaPp": 0.14
         },
         {
           "name": "深度估计与三维感知",
@@ -131,8 +132,8 @@
           "trackCounts": {
             "主会": 39
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 61,
+          "deltaPp": -1.03
         },
         {
           "name": "目标检测与视觉定位",
@@ -141,8 +142,8 @@
           "trackCounts": {
             "主会": 33
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 34,
+          "deltaPp": 0.13
         },
         {
           "name": "图像与视频分割",
@@ -151,8 +152,8 @@
           "trackCounts": {
             "主会": 22
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 23,
+          "deltaPp": 0.06
         },
         {
           "name": "神经渲染与新视角合成",
@@ -161,8 +162,8 @@
           "trackCounts": {
             "主会": 13
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 5,
+          "deltaPp": 0.53
         },
         {
           "name": "自动驾驶与移动机器人",
@@ -171,8 +172,8 @@
           "trackCounts": {
             "主会": 9
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 9,
+          "deltaPp": 0.05
         },
         {
           "name": "具身导航与定位",
@@ -181,8 +182,8 @@
           "trackCounts": {
             "主会": 8
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 6,
+          "deltaPp": 0.16
         },
         {
           "name": "目标跟踪与运动估计",
@@ -191,8 +192,8 @@
           "trackCounts": {
             "主会": 7
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 10,
+          "deltaPp": -0.13
         },
         {
           "name": "三维与动态场景重建",
@@ -201,8 +202,8 @@
           "trackCounts": {
             "主会": 5
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 9,
+          "deltaPp": -0.2
         },
         {
           "name": "相机定位、几何匹配与 SLAM",
@@ -211,8 +212,8 @@
           "trackCounts": {
             "主会": 2
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": 0.07
         },
         {
           "name": "图像复原、增强与计算成像",
@@ -221,8 +222,8 @@
           "trackCounts": {
             "主会": 2
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 5,
+          "deltaPp": -0.16
         },
         {
           "name": "多模态基础模型",
@@ -231,8 +232,8 @@
           "trackCounts": {
             "主会": 2
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 2,
+          "deltaPp": 0.01
         },
         {
           "name": "机器人触觉与多传感器融合",
@@ -241,8 +242,8 @@
           "trackCounts": {
             "主会": 2
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 2,
+          "deltaPp": 0.01
         },
         {
           "name": "跨模态对齐与融合",
@@ -261,8 +262,8 @@
           "trackCounts": {
             "主会": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": 0.01
         },
         {
           "name": "多模态描述与视觉叙事",
@@ -271,8 +272,8 @@
           "trackCounts": {
             "主会": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": 0.01
         },
         {
           "name": "指代表达理解与视觉定位",
@@ -291,8 +292,8 @@
           "trackCounts": {
             "主会": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": 0.01
         },
         {
           "name": "机器人机构设计与驱动",
@@ -324,8 +325,8 @@
         "主会": 166
       },
       "sharePct": 10.35,
-      "prevCount": null,
-      "deltaPp": null,
+      "prevCount": 158,
+      "deltaPp": 1.37,
       "subtopics": [
         {
           "name": "自动驾驶与移动机器人",
@@ -334,8 +335,8 @@
           "trackCounts": {
             "主会": 61
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 68,
+          "deltaPp": -0.06
         },
         {
           "name": "具身导航与定位",
@@ -344,8 +345,8 @@
           "trackCounts": {
             "主会": 59
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 82,
+          "deltaPp": -0.98
         },
         {
           "name": "机器人动力学与反馈控制",
@@ -354,8 +355,8 @@
           "trackCounts": {
             "主会": 15
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": 0.88
         },
         {
           "name": "目标检测与视觉定位",
@@ -424,8 +425,8 @@
           "trackCounts": {
             "主会": 2
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": 0.07
         },
         {
           "name": "空中机器人与自主飞行",
@@ -477,8 +478,8 @@
         "主会": 124
       },
       "sharePct": 7.73,
-      "prevCount": null,
-      "deltaPp": null,
+      "prevCount": 117,
+      "deltaPp": 1.08,
       "subtopics": [
         {
           "name": "具身学习与视觉语言动作模型",
@@ -487,8 +488,8 @@
           "trackCounts": {
             "主会": 44
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 44,
+          "deltaPp": 0.24
         },
         {
           "name": "策略学习与价值估计",
@@ -497,8 +498,8 @@
           "trackCounts": {
             "主会": 30
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 62,
+          "deltaPp": -1.65
         },
         {
           "name": "逆强化学习与模仿学习",
@@ -507,8 +508,8 @@
           "trackCounts": {
             "主会": 26
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 6,
+          "deltaPp": 1.28
         },
         {
           "name": "具身导航与定位",
@@ -537,8 +538,8 @@
           "trackCounts": {
             "主会": 3
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": 0.13
         },
         {
           "name": "腿式机器人与步态控制",
@@ -557,8 +558,8 @@
           "trackCounts": {
             "主会": 2
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": 0.07
         },
         {
           "name": "跨模态对齐与融合",
@@ -597,8 +598,8 @@
           "trackCounts": {
             "主会": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": 0.01
         },
         {
           "name": "视觉鲁棒性、开放集与异常检测",
@@ -620,8 +621,8 @@
         "主会": 121
       },
       "sharePct": 7.54,
-      "prevCount": null,
-      "deltaPp": null,
+      "prevCount": 96,
+      "deltaPp": 2.09,
       "subtopics": [
         {
           "name": "机器人运动规划与避障",
@@ -630,8 +631,8 @@
           "trackCounts": {
             "主会": 99
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 79,
+          "deltaPp": 1.68
         },
         {
           "name": "具身导航与定位",
@@ -640,8 +641,8 @@
           "trackCounts": {
             "主会": 7
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 6,
+          "deltaPp": 0.1
         },
         {
           "name": "自动驾驶与移动机器人",
@@ -650,8 +651,8 @@
           "trackCounts": {
             "主会": 3
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 6,
+          "deltaPp": -0.15
         },
         {
           "name": "机器人动力学与反馈控制",
@@ -660,8 +661,8 @@
           "trackCounts": {
             "主会": 2
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": 0.07
         },
         {
           "name": "机器人操控与全身控制",
@@ -670,8 +671,8 @@
           "trackCounts": {
             "主会": 2
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 2,
+          "deltaPp": 0.01
         },
         {
           "name": "人体动作建模与人–物交互",
@@ -763,8 +764,8 @@
         "主会": 116
       },
       "sharePct": 7.23,
-      "prevCount": null,
-      "deltaPp": null,
+      "prevCount": 156,
+      "deltaPp": -1.63,
       "subtopics": [
         {
           "name": "具身导航与定位",
@@ -813,8 +814,8 @@
           "trackCounts": {
             "主会": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 156,
+          "deltaPp": -8.8
         },
         {
           "name": "指代表达理解与视觉定位",
@@ -876,8 +877,8 @@
         "主会": 104
       },
       "sharePct": 6.48,
-      "prevCount": null,
-      "deltaPp": null,
+      "prevCount": 81,
+      "deltaPp": 1.88,
       "subtopics": [
         {
           "name": "腿式机器人与步态控制",
@@ -886,8 +887,8 @@
           "trackCounts": {
             "主会": 95
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 77,
+          "deltaPp": 1.55
         },
         {
           "name": "机器人触觉与多传感器融合",
@@ -896,8 +897,8 @@
           "trackCounts": {
             "主会": 4
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 2,
+          "deltaPp": 0.14
         },
         {
           "name": "机器人运动规划与避障",
@@ -926,8 +927,8 @@
           "trackCounts": {
             "主会": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": 0.01
         },
         {
           "name": "世界模型与物理动态仿真",
@@ -949,8 +950,8 @@
         "主会": 93
       },
       "sharePct": 5.8,
-      "prevCount": null,
-      "deltaPp": null,
+      "prevCount": 111,
+      "deltaPp": -0.51,
       "subtopics": [
         {
           "name": "多机器人协同与集群",
@@ -959,8 +960,8 @@
           "trackCounts": {
             "主会": 90
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 106,
+          "deltaPp": -0.41
         },
         {
           "name": "空中机器人与自主飞行",
@@ -1002,8 +1003,8 @@
         "主会": 73
       },
       "sharePct": 4.55,
-      "prevCount": null,
-      "deltaPp": null,
+      "prevCount": 58,
+      "deltaPp": 1.26,
       "subtopics": [
         {
           "name": "机器人动力学与反馈控制",
@@ -1012,8 +1013,8 @@
           "trackCounts": {
             "主会": 20
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 5,
+          "deltaPp": 0.96
         },
         {
           "name": "自动驾驶与移动机器人",
@@ -1022,8 +1023,8 @@
           "trackCounts": {
             "主会": 12
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 3,
+          "deltaPp": 0.58
         },
         {
           "name": "目标检测与视觉定位",
@@ -1032,8 +1033,8 @@
           "trackCounts": {
             "主会": 8
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 4,
+          "deltaPp": 0.27
         },
         {
           "name": "具身导航与定位",
@@ -1042,8 +1043,8 @@
           "trackCounts": {
             "主会": 7
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 14,
+          "deltaPp": -0.36
         },
         {
           "name": "具身学习与视觉语言动作模型",
@@ -1062,8 +1063,8 @@
           "trackCounts": {
             "主会": 3
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 2,
+          "deltaPp": 0.07
         },
         {
           "name": "腿式机器人与步态控制",
@@ -1072,8 +1073,8 @@
           "trackCounts": {
             "主会": 3
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 3,
+          "deltaPp": 0.02
         },
         {
           "name": "机器人操控与全身控制",
@@ -1082,8 +1083,8 @@
           "trackCounts": {
             "主会": 3
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": 0.13
         },
         {
           "name": "三维与动态场景重建",
@@ -1092,8 +1093,8 @@
           "trackCounts": {
             "主会": 2
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": 0.07
         },
         {
           "name": "深度估计与三维感知",
@@ -1102,8 +1103,8 @@
           "trackCounts": {
             "主会": 2
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": 0.07
         },
         {
           "name": "机器人机构设计与驱动",
@@ -1112,8 +1113,8 @@
           "trackCounts": {
             "主会": 2
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 6,
+          "deltaPp": -0.22
         },
         {
           "name": "机器人触觉与多传感器融合",
@@ -1122,8 +1123,8 @@
           "trackCounts": {
             "主会": 2
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 5,
+          "deltaPp": -0.16
         },
         {
           "name": "多机器人协同与集群",
@@ -1132,8 +1133,8 @@
           "trackCounts": {
             "主会": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 3,
+          "deltaPp": -0.11
         },
         {
           "name": "多模态基础模型",
@@ -1162,8 +1163,8 @@
           "trackCounts": {
             "主会": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": 0.01
         }
       ]
     },
@@ -1175,8 +1176,8 @@
         "主会": 71
       },
       "sharePct": 4.43,
-      "prevCount": null,
-      "deltaPp": null,
+      "prevCount": 90,
+      "deltaPp": -0.69,
       "subtopics": [
         {
           "name": "空中机器人与自主飞行",
@@ -1185,8 +1186,8 @@
           "trackCounts": {
             "主会": 68
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 82,
+          "deltaPp": -0.42
         },
         {
           "name": "腿式机器人与步态控制",
@@ -1195,8 +1196,8 @@
           "trackCounts": {
             "主会": 3
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": 0.13
         }
       ]
     },
@@ -1208,8 +1209,8 @@
         "主会": 67
       },
       "sharePct": 4.18,
-      "prevCount": null,
-      "deltaPp": null,
+      "prevCount": 92,
+      "deltaPp": -1.05,
       "subtopics": [
         {
           "name": "手术与康复机器人",
@@ -1218,8 +1219,8 @@
           "trackCounts": {
             "主会": 63
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 91,
+          "deltaPp": -1.24
         },
         {
           "name": "图像与视频分割",
@@ -1271,8 +1272,8 @@
         "主会": 50
       },
       "sharePct": 3.12,
-      "prevCount": null,
-      "deltaPp": null,
+      "prevCount": 54,
+      "deltaPp": 0.05,
       "subtopics": [
         {
           "name": "人机协作与具身学习",
@@ -1281,8 +1282,8 @@
           "trackCounts": {
             "主会": 44
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 48,
+          "deltaPp": 0.02
         },
         {
           "name": "具身导航与定位",
@@ -1291,8 +1292,8 @@
           "trackCounts": {
             "主会": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": 0.01
         },
         {
           "name": "人体动作建模与人–物交互",
@@ -1301,8 +1302,8 @@
           "trackCounts": {
             "主会": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 2,
+          "deltaPp": -0.05
         },
         {
           "name": "人体、姿态与生物特征感知",
@@ -1311,8 +1312,8 @@
           "trackCounts": {
             "主会": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": 0.01
         },
         {
           "name": "腿式机器人与步态控制",
@@ -1354,8 +1355,8 @@
         "主会": 49
       },
       "sharePct": 3.05,
-      "prevCount": null,
-      "deltaPp": null,
+      "prevCount": 72,
+      "deltaPp": -1.04,
       "subtopics": [
         {
           "name": "机器人机构设计与驱动",
@@ -1364,8 +1365,8 @@
           "trackCounts": {
             "主会": 33
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 42,
+          "deltaPp": -0.33
         },
         {
           "name": "机器人动力学与反馈控制",
@@ -1374,8 +1375,8 @@
           "trackCounts": {
             "主会": 14
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 25,
+          "deltaPp": -0.55
         },
         {
           "name": "机器人操控与全身控制",
@@ -1384,8 +1385,8 @@
           "trackCounts": {
             "主会": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 2,
+          "deltaPp": -0.05
         },
         {
           "name": "机器人运动规划与避障",
@@ -1407,8 +1408,8 @@
         "主会": 47
       },
       "sharePct": 2.93,
-      "prevCount": null,
-      "deltaPp": null,
+      "prevCount": 43,
+      "deltaPp": 0.49,
       "subtopics": [
         {
           "name": "软体、微型与仿生机器人",
@@ -1417,8 +1418,8 @@
           "trackCounts": {
             "主会": 41
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 42,
+          "deltaPp": 0.17
         },
         {
           "name": "机器人触觉与多传感器融合",
@@ -1447,8 +1448,8 @@
           "trackCounts": {
             "主会": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": 0.01
         },
         {
           "name": "机器人机构设计与驱动",
@@ -1480,8 +1481,8 @@
         "主会": 32
       },
       "sharePct": 2.0,
-      "prevCount": null,
-      "deltaPp": null,
+      "prevCount": 26,
+      "deltaPp": 0.52,
       "subtopics": [
         {
           "name": "机器人动力学与反馈控制",
@@ -1490,8 +1491,8 @@
           "trackCounts": {
             "主会": 32
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 24,
+          "deltaPp": 0.63
         }
       ]
     },
@@ -1503,8 +1504,8 @@
         "主会": 20
       },
       "sharePct": 1.25,
-      "prevCount": null,
-      "deltaPp": null,
+      "prevCount": 23,
+      "deltaPp": -0.06,
       "subtopics": [
         {
           "name": "人机协作与具身学习",
@@ -1513,8 +1514,8 @@
           "trackCounts": {
             "主会": 19
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 20,
+          "deltaPp": 0.05
         },
         {
           "name": "腿式机器人与步态控制",
@@ -1523,8 +1524,8 @@
           "trackCounts": {
             "主会": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": 0.01
         }
       ]
     },
@@ -1536,8 +1537,8 @@
         "主会": 19
       },
       "sharePct": 1.18,
-      "prevCount": null,
-      "deltaPp": null,
+      "prevCount": 35,
+      "deltaPp": -0.8,
       "subtopics": [
         {
           "name": "机器人动力学与反馈控制",
@@ -1546,8 +1547,8 @@
           "trackCounts": {
             "主会": 9
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 15,
+          "deltaPp": -0.29
         },
         {
           "name": "深度估计与三维感知",
@@ -1556,8 +1557,8 @@
           "trackCounts": {
             "主会": 4
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 8,
+          "deltaPp": -0.21
         },
         {
           "name": "目标跟踪与运动估计",
@@ -1566,8 +1567,8 @@
           "trackCounts": {
             "主会": 2
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 3,
+          "deltaPp": -0.05
         },
         {
           "name": "空中机器人与自主飞行",
@@ -1596,8 +1597,8 @@
           "trackCounts": {
             "主会": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": 0.01
         },
         {
           "name": "目标检测与视觉定位",
@@ -1619,8 +1620,8 @@
         "主会": 15
       },
       "sharePct": 0.94,
-      "prevCount": null,
-      "deltaPp": null,
+      "prevCount": 5,
+      "deltaPp": 0.65,
       "subtopics": [
         {
           "name": "自动规划、搜索与调度",
@@ -1629,8 +1630,8 @@
           "trackCounts": {
             "主会": 11
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 4,
+          "deltaPp": 0.46
         },
         {
           "name": "具身导航与定位",
@@ -1682,8 +1683,8 @@
         "主会": 14
       },
       "sharePct": 0.87,
-      "prevCount": null,
-      "deltaPp": null,
+      "prevCount": 19,
+      "deltaPp": -0.21,
       "subtopics": [
         {
           "name": "软体、微型与仿生机器人",
@@ -1692,8 +1693,8 @@
           "trackCounts": {
             "主会": 10
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 15,
+          "deltaPp": -0.23
         },
         {
           "name": "多机器人协同与集群",
@@ -1712,8 +1713,8 @@
           "trackCounts": {
             "主会": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": 0.01
         },
         {
           "name": "手术与康复机器人",
@@ -1735,8 +1736,8 @@
         "主会": 12
       },
       "sharePct": 0.75,
-      "prevCount": null,
-      "deltaPp": null,
+      "prevCount": 16,
+      "deltaPp": -0.16,
       "subtopics": [
         {
           "name": "工业监测与运维",
@@ -1745,8 +1746,8 @@
           "trackCounts": {
             "主会": 7
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 15,
+          "deltaPp": -0.42
         },
         {
           "name": "多模态基础模型",
@@ -1785,8 +1786,8 @@
           "trackCounts": {
             "主会": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": 0.01
         }
       ]
     },
@@ -1798,8 +1799,8 @@
         "主会": 10
       },
       "sharePct": 0.62,
-      "prevCount": null,
-      "deltaPp": null,
+      "prevCount": 16,
+      "deltaPp": -0.29,
       "subtopics": [
         {
           "name": "具身学习与视觉语言动作模型",
@@ -1808,8 +1809,8 @@
           "trackCounts": {
             "主会": 7
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 11,
+          "deltaPp": -0.19
         },
         {
           "name": "多模态基础模型",
@@ -1818,8 +1819,8 @@
           "trackCounts": {
             "主会": 2
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": 0.07
         },
         {
           "name": "视频理解与动作识别",
@@ -1841,8 +1842,8 @@
         "主会": 5
       },
       "sharePct": 0.31,
-      "prevCount": null,
-      "deltaPp": null,
+      "prevCount": 8,
+      "deltaPp": -0.14,
       "subtopics": [
         {
           "name": "机器人机构设计与驱动",
@@ -1851,8 +1852,8 @@
           "trackCounts": {
             "主会": 5
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 6,
+          "deltaPp": -0.03
         }
       ]
     },
@@ -1864,8 +1865,8 @@
         "主会": 3
       },
       "sharePct": 0.19,
-      "prevCount": null,
-      "deltaPp": null,
+      "prevCount": 8,
+      "deltaPp": -0.27,
       "subtopics": [
         {
           "name": "自动驾驶与移动机器人",
@@ -1874,8 +1875,8 @@
           "trackCounts": {
             "主会": 3
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": 0.13
         }
       ]
     }

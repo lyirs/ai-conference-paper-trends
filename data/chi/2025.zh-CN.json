@@ -1,7 +1,7 @@
 {
   "venue": "CHI",
   "year": 2025,
-  "compareYear": null,
+  "compareYear": 2024,
   "title": "CHI 2025",
   "tracks": [
     "主会"
@@ -36,7 +36,9 @@
           "trackCounts": {
             "主会": 100
           },
-          "totalCount": 100
+          "totalCount": 100,
+          "prevCount": 46,
+          "deltaPp": 3.65
         },
         {
           "name": "对话智能体与社交机器人",
@@ -44,7 +46,9 @@
           "trackCounts": {
             "主会": 69
           },
-          "totalCount": 69
+          "totalCount": 69,
+          "prevCount": 28,
+          "deltaPp": 2.88
         },
         {
           "name": "信任、解释与决策支持",
@@ -52,7 +56,9 @@
           "trackCounts": {
             "主会": 37
           },
-          "totalCount": 37
+          "totalCount": 37,
+          "prevCount": 24,
+          "deltaPp": 0.69
         },
         {
           "name": "AI 素养与用户心智模型",
@@ -60,7 +66,9 @@
           "trackCounts": {
             "主会": 33
           },
-          "totalCount": 33
+          "totalCount": 33,
+          "prevCount": 15,
+          "deltaPp": 1.22
         },
         {
           "name": "人机协作与任务分工",
@@ -68,7 +76,9 @@
           "trackCounts": {
             "主会": 20
           },
-          "totalCount": 20
+          "totalCount": 20,
+          "prevCount": 21,
+          "deltaPp": -0.39
         },
         {
           "name": "AI 治理、问责与算法公平",
@@ -76,9 +86,13 @@
           "trackCounts": {
             "主会": 7
           },
-          "totalCount": 7
+          "totalCount": 7,
+          "prevCount": 11,
+          "deltaPp": -0.48
         }
-      ]
+      ],
+      "prevCount": 145,
+      "deltaPp": 7.58
     },
     {
       "name": "扩展现实与空间交互",
@@ -95,7 +109,9 @@
           "trackCounts": {
             "主会": 63
           },
-          "totalCount": 63
+          "totalCount": 63,
+          "prevCount": 64,
+          "deltaPp": -1.01
         },
         {
           "name": "增强现实与空间界面",
@@ -103,7 +119,9 @@
           "trackCounts": {
             "主会": 42
           },
-          "totalCount": 42
+          "totalCount": 42,
+          "prevCount": 27,
+          "deltaPp": 0.81
         },
         {
           "name": "虚拟化身、具身感与社交虚拟现实",
@@ -111,7 +129,9 @@
           "trackCounts": {
             "主会": 37
           },
-          "totalCount": 37
+          "totalCount": 37,
+          "prevCount": 14,
+          "deltaPp": 1.64
         },
         {
           "name": "沉浸式创作与训练",
@@ -119,9 +139,13 @@
           "trackCounts": {
             "主会": 16
           },
-          "totalCount": 16
+          "totalCount": 16,
+          "prevCount": 9,
+          "deltaPp": 0.43
         }
-      ]
+      ],
+      "prevCount": 114,
+      "deltaPp": 1.86
     },
     {
       "name": "交互技术与设备",
@@ -138,7 +162,9 @@
           "trackCounts": {
             "主会": 39
           },
-          "totalCount": 39
+          "totalCount": 39,
+          "prevCount": 36,
+          "deltaPp": -0.28
         },
         {
           "name": "手势、眼动与身体输入",
@@ -146,7 +172,9 @@
           "trackCounts": {
             "主会": 35
           },
-          "totalCount": 35
+          "totalCount": 35,
+          "prevCount": 71,
+          "deltaPp": -3.91
         },
         {
           "name": "输入、指向与文本交互",
@@ -154,7 +182,9 @@
           "trackCounts": {
             "主会": 24
           },
-          "totalCount": 24
+          "totalCount": 24,
+          "prevCount": 8,
+          "deltaPp": 1.16
         },
         {
           "name": "实体交互与数字制造",
@@ -162,7 +192,9 @@
           "trackCounts": {
             "主会": 24
           },
-          "totalCount": 24
+          "totalCount": 24,
+          "prevCount": 26,
+          "deltaPp": -0.54
         },
         {
           "name": "声音与多模态界面",
@@ -170,7 +202,9 @@
           "trackCounts": {
             "主会": 18
           },
-          "totalCount": 18
+          "totalCount": 18,
+          "prevCount": 14,
+          "deltaPp": 0.12
         },
         {
           "name": "感知系统与生理信号",
@@ -178,9 +212,13 @@
           "trackCounts": {
             "主会": 14
           },
-          "totalCount": 14
+          "totalCount": 14,
+          "prevCount": 7,
+          "deltaPp": 0.46
         }
-      ]
+      ],
+      "prevCount": 162,
+      "deltaPp": -3
     },
     {
       "name": "创作、软件与可视化",
@@ -197,7 +235,9 @@
           "trackCounts": {
             "主会": 48
           },
-          "totalCount": 48
+          "totalCount": 48,
+          "prevCount": 46,
+          "deltaPp": -0.51
         },
         {
           "name": "创意支持与协同设计",
@@ -205,7 +245,9 @@
           "trackCounts": {
             "主会": 45
           },
-          "totalCount": 45
+          "totalCount": 45,
+          "prevCount": 39,
+          "deltaPp": -0.09
         },
         {
           "name": "写作、叙事与表达",
@@ -213,7 +255,9 @@
           "trackCounts": {
             "主会": 25
           },
-          "totalCount": 25
+          "totalCount": 25,
+          "prevCount": 30,
+          "deltaPp": -0.84
         },
         {
           "name": "开发者体验与软件工具",
@@ -221,7 +265,9 @@
           "trackCounts": {
             "主会": 8
           },
-          "totalCount": 8
+          "totalCount": 8,
+          "prevCount": 12,
+          "deltaPp": -0.49
         },
         {
           "name": "艺术、音乐与表演",
@@ -229,9 +275,13 @@
           "trackCounts": {
             "主会": 5
           },
-          "totalCount": 5
+          "totalCount": 5,
+          "prevCount": 18,
+          "deltaPp": -1.3
         }
-      ]
+      ],
+      "prevCount": 145,
+      "deltaPp": -3.23
     },
     {
       "name": "无障碍与辅助技术",
@@ -248,7 +298,9 @@
           "trackCounts": {
             "主会": 49
           },
-          "totalCount": 49
+          "totalCount": 49,
+          "prevCount": 45,
+          "deltaPp": -0.33
         },
         {
           "name": "视障与非视觉交互",
@@ -256,7 +308,9 @@
           "trackCounts": {
             "主会": 31
           },
-          "totalCount": 31
+          "totalCount": 31,
+          "prevCount": 17,
+          "deltaPp": 0.87
         },
         {
           "name": "神经多样性与认知无障碍",
@@ -264,7 +318,9 @@
           "trackCounts": {
             "主会": 30
           },
-          "totalCount": 30
+          "totalCount": 30,
+          "prevCount": 35,
+          "deltaPp": -0.91
         },
         {
           "name": "听障、手语与字幕",
@@ -272,7 +328,9 @@
           "trackCounts": {
             "主会": 19
           },
-          "totalCount": 19
+          "totalCount": 19,
+          "prevCount": 13,
+          "deltaPp": 0.29
         },
         {
           "name": "运动与言语障碍辅助",
@@ -280,9 +338,13 @@
           "trackCounts": {
             "主会": 1
           },
-          "totalCount": 1
+          "totalCount": 1,
+          "prevCount": 7,
+          "deltaPp": -0.58
         }
-      ]
+      ],
+      "prevCount": 117,
+      "deltaPp": -0.66
     },
     {
       "name": "设计方法、社会与环境",
@@ -299,7 +361,9 @@
           "trackCounts": {
             "主会": 58
           },
-          "totalCount": 58
+          "totalCount": 58,
+          "prevCount": 39,
+          "deltaPp": 0.95
         },
         {
           "name": "可持续性、气候与自然",
@@ -307,7 +371,9 @@
           "trackCounts": {
             "主会": 26
           },
-          "totalCount": 26
+          "totalCount": 26,
+          "prevCount": 15,
+          "deltaPp": 0.66
         },
         {
           "name": "参与式设计与社区实践",
@@ -315,7 +381,9 @@
           "trackCounts": {
             "主会": 20
           },
-          "totalCount": 20
+          "totalCount": 20,
+          "prevCount": 16,
+          "deltaPp": 0.09
         },
         {
           "name": "出行、汽车与公共空间",
@@ -323,7 +391,9 @@
           "trackCounts": {
             "主会": 12
           },
-          "totalCount": 12
+          "totalCount": 12,
+          "prevCount": 8,
+          "deltaPp": 0.2
         },
         {
           "name": "批判性、反思性与思辨设计",
@@ -339,9 +409,13 @@
           "trackCounts": {
             "主会": 2
           },
-          "totalCount": 2
+          "totalCount": 2,
+          "prevCount": 2,
+          "deltaPp": -0.03
         }
-      ]
+      ],
+      "prevCount": 80,
+      "deltaPp": 2.44
     },
     {
       "name": "社会计算与协同工作",
@@ -358,7 +432,9 @@
           "trackCounts": {
             "主会": 25
           },
-          "totalCount": 25
+          "totalCount": 25,
+          "prevCount": 20,
+          "deltaPp": 0.11
         },
         {
           "name": "社交媒体与在线社区",
@@ -366,7 +442,9 @@
           "trackCounts": {
             "主会": 16
           },
-          "totalCount": 16
+          "totalCount": 16,
+          "prevCount": 12,
+          "deltaPp": 0.15
         },
         {
           "name": "错误信息与新闻参与",
@@ -374,7 +452,9 @@
           "trackCounts": {
             "主会": 12
           },
-          "totalCount": 12
+          "totalCount": 12,
+          "prevCount": 7,
+          "deltaPp": 0.3
         },
         {
           "name": "家庭、亲密关系与沟通",
@@ -382,7 +462,9 @@
           "trackCounts": {
             "主会": 9
           },
-          "totalCount": 9
+          "totalCount": 9,
+          "prevCount": 7,
+          "deltaPp": 0.06
         },
         {
           "name": "协作、团队与远程工作",
@@ -390,7 +472,9 @@
           "trackCounts": {
             "主会": 7
           },
-          "totalCount": 7
+          "totalCount": 7,
+          "prevCount": 8,
+          "deltaPp": -0.2
         },
         {
           "name": "内容治理、骚扰与网络伤害",
@@ -398,7 +482,9 @@
           "trackCounts": {
             "主会": 7
           },
-          "totalCount": 7
+          "totalCount": 7,
+          "prevCount": 3,
+          "deltaPp": 0.28
         },
         {
           "name": "身份、文化与边缘社群",
@@ -406,9 +492,13 @@
           "trackCounts": {
             "主会": 3
           },
-          "totalCount": 3
+          "totalCount": 3,
+          "prevCount": 2,
+          "deltaPp": 0.05
         }
-      ]
+      ],
+      "prevCount": 59,
+      "deltaPp": 0.74
     },
     {
       "name": "学习、游戏与玩乐",
@@ -425,7 +515,9 @@
           "trackCounts": {
             "主会": 24
           },
-          "totalCount": 24
+          "totalCount": 24,
+          "prevCount": 16,
+          "deltaPp": 0.41
         },
         {
           "name": "游戏设计与玩家体验",
@@ -433,7 +525,9 @@
           "trackCounts": {
             "主会": 22
           },
-          "totalCount": 22
+          "totalCount": 22,
+          "prevCount": 21,
+          "deltaPp": -0.23
         },
         {
           "name": "编程教育与学习工具",
@@ -441,7 +535,9 @@
           "trackCounts": {
             "主会": 14
           },
-          "totalCount": 14
+          "totalCount": 14,
+          "prevCount": 13,
+          "deltaPp": -0.11
         },
         {
           "name": "儿童、青少年与家庭学习",
@@ -449,7 +545,9 @@
           "trackCounts": {
             "主会": 13
           },
-          "totalCount": 13
+          "totalCount": 13,
+          "prevCount": 8,
+          "deltaPp": 0.28
         },
         {
           "name": "技能培养与语言学习",
@@ -457,9 +555,13 @@
           "trackCounts": {
             "主会": 5
           },
-          "totalCount": 5
+          "totalCount": 5,
+          "prevCount": 7,
+          "deltaPp": -0.26
         }
-      ]
+      ],
+      "prevCount": 65,
+      "deltaPp": 0.1
     },
     {
       "name": "健康与福祉",
@@ -476,7 +578,9 @@
           "trackCounts": {
             "主会": 29
           },
-          "totalCount": 29
+          "totalCount": 29,
+          "prevCount": 46,
+          "deltaPp": -2.03
         },
         {
           "name": "衰老、康复与辅助生活",
@@ -484,7 +588,9 @@
           "trackCounts": {
             "主会": 12
           },
-          "totalCount": 12
+          "totalCount": 12,
+          "prevCount": 8,
+          "deltaPp": 0.2
         },
         {
           "name": "临床工作与医疗决策",
@@ -492,7 +598,9 @@
           "trackCounts": {
             "主会": 9
           },
-          "totalCount": 9
+          "totalCount": 9,
+          "prevCount": 14,
+          "deltaPp": -0.6
         },
         {
           "name": "身心健康与数字疗愈",
@@ -500,7 +608,9 @@
           "trackCounts": {
             "主会": 9
           },
-          "totalCount": 9
+          "totalCount": 9,
+          "prevCount": 23,
+          "deltaPp": -1.46
         },
         {
           "name": "慢病管理与患者照护",
@@ -508,7 +618,9 @@
           "trackCounts": {
             "主会": 7
           },
-          "totalCount": 7
+          "totalCount": 7,
+          "prevCount": 3,
+          "deltaPp": 0.28
         },
         {
           "name": "生殖与性健康",
@@ -516,9 +628,13 @@
           "trackCounts": {
             "主会": 4
           },
-          "totalCount": 4
+          "totalCount": 4,
+          "prevCount": 6,
+          "deltaPp": -0.25
         }
-      ]
+      ],
+      "prevCount": 100,
+      "deltaPp": -3.86
     },
     {
       "name": "可用安全、隐私与数字安全",
@@ -535,7 +651,9 @@
           "trackCounts": {
             "主会": 28
           },
-          "totalCount": 28
+          "totalCount": 28,
+          "prevCount": 37,
+          "deltaPp": -1.26
         },
         {
           "name": "隐私决策与个人数据控制",
@@ -543,7 +661,9 @@
           "trackCounts": {
             "主会": 24
           },
-          "totalCount": 24
+          "totalCount": 24,
+          "prevCount": 30,
+          "deltaPp": -0.92
         },
         {
           "name": "安全与隐私工程实践",
@@ -551,7 +671,9 @@
           "trackCounts": {
             "主会": 3
           },
-          "totalCount": 3
+          "totalCount": 3,
+          "prevCount": 1,
+          "deltaPp": 0.15
         },
         {
           "name": "监控、跟踪与人身安全",
@@ -559,9 +681,13 @@
           "trackCounts": {
             "主会": 3
           },
-          "totalCount": 3
+          "totalCount": 3,
+          "prevCount": 2,
+          "deltaPp": 0.05
         }
-      ]
+      ],
+      "prevCount": 70,
+      "deltaPp": -1.98
     }
   ],
   "papers": [

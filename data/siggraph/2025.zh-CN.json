@@ -1,7 +1,7 @@
 {
   "venue": "SIGGRAPH",
   "year": 2025,
-  "compareYear": null,
+  "compareYear": 2024,
   "title": "SIGGRAPH 2025",
   "tracks": [
     "主会"
@@ -41,7 +41,9 @@
           "trackCounts": {
             "主会": 27
           },
-          "totalCount": 27
+          "totalCount": 27,
+          "prevCount": 22,
+          "deltaPp": 0.09
         },
         {
           "name": "三维资产与场景生成",
@@ -49,7 +51,9 @@
           "trackCounts": {
             "主会": 21
           },
-          "totalCount": 21
+          "totalCount": 21,
+          "prevCount": 13,
+          "deltaPp": 1.7
         },
         {
           "name": "图像与视频编辑",
@@ -57,7 +61,9 @@
           "trackCounts": {
             "主会": 12
           },
-          "totalCount": 12
+          "totalCount": 12,
+          "prevCount": 1,
+          "deltaPp": 3.52
         },
         {
           "name": "服饰、纹理与风格生成",
@@ -65,9 +71,13 @@
           "trackCounts": {
             "主会": 7
           },
-          "totalCount": 7
+          "totalCount": 7,
+          "prevCount": 11,
+          "deltaPp": -2.08
         }
-      ]
+      ],
+      "prevCount": 47,
+      "deltaPp": 3.24
     },
     {
       "name": "三维重建与新视角合成",
@@ -84,7 +94,9 @@
           "trackCounts": {
             "主会": 36
           },
-          "totalCount": 36
+          "totalCount": 36,
+          "prevCount": 27,
+          "deltaPp": 1.05
         },
         {
           "name": "人体、面部与数字化身重建",
@@ -92,7 +104,9 @@
           "trackCounts": {
             "主会": 18
           },
-          "totalCount": 18
+          "totalCount": 18,
+          "prevCount": 11,
+          "deltaPp": 1.52
         },
         {
           "name": "动态场景与四维重建",
@@ -108,9 +122,13 @@
           "trackCounts": {
             "主会": 3
           },
-          "totalCount": 3
+          "totalCount": 3,
+          "prevCount": 3,
+          "deltaPp": -0.21
         }
-      ]
+      ],
+      "prevCount": 41,
+      "deltaPp": 4.32
     },
     {
       "name": "几何处理与建模",
@@ -127,7 +145,9 @@
           "trackCounts": {
             "主会": 19
           },
-          "totalCount": 19
+          "totalCount": 19,
+          "prevCount": 10,
+          "deltaPp": 2.24
         },
         {
           "name": "形状分析与表示",
@@ -135,7 +155,9 @@
           "trackCounts": {
             "主会": 12
           },
-          "totalCount": 12
+          "totalCount": 12,
+          "prevCount": 14,
+          "deltaPp": -1.63
         },
         {
           "name": "形状变形与几何优化",
@@ -143,7 +165,9 @@
           "trackCounts": {
             "主会": 8
           },
-          "totalCount": 8
+          "totalCount": 8,
+          "prevCount": 9,
+          "deltaPp": -0.96
         },
         {
           "name": "CAD、曲线与程序化设计",
@@ -151,9 +175,13 @@
           "trackCounts": {
             "主会": 6
           },
-          "totalCount": 6
+          "totalCount": 6,
+          "prevCount": 3,
+          "deltaPp": 0.77
         }
-      ]
+      ],
+      "prevCount": 36,
+      "deltaPp": 0.42
     },
     {
       "name": "物理仿真",
@@ -170,7 +198,9 @@
           "trackCounts": {
             "主会": 14
           },
-          "totalCount": 14
+          "totalCount": 14,
+          "prevCount": 12,
+          "deltaPp": -0.19
         },
         {
           "name": "流体、烟雾与多相流",
@@ -178,7 +208,9 @@
           "trackCounts": {
             "主会": 13
           },
-          "totalCount": 13
+          "totalCount": 13,
+          "prevCount": 8,
+          "deltaPp": 1.07
         },
         {
           "name": "可微仿真与数值求解器",
@@ -186,7 +218,9 @@
           "trackCounts": {
             "主会": 8
           },
-          "totalCount": 8
+          "totalCount": 8,
+          "prevCount": 6,
+          "deltaPp": 0.23
         },
         {
           "name": "碰撞、接触与摩擦",
@@ -194,7 +228,9 @@
           "trackCounts": {
             "主会": 6
           },
-          "totalCount": 6
+          "totalCount": 6,
+          "prevCount": 3,
+          "deltaPp": 0.77
         },
         {
           "name": "地形、侵蚀与自然现象",
@@ -202,9 +238,13 @@
           "trackCounts": {
             "主会": 1
           },
-          "totalCount": 1
+          "totalCount": 1,
+          "prevCount": 6,
+          "deltaPp": -2.05
         }
-      ]
+      ],
+      "prevCount": 35,
+      "deltaPp": -0.16
     },
     {
       "name": "渲染、外观与光照",
@@ -221,7 +261,9 @@
           "trackCounts": {
             "主会": 19
           },
-          "totalCount": 19
+          "totalCount": 19,
+          "prevCount": 15,
+          "deltaPp": 0.26
         },
         {
           "name": "逆渲染、光照估计与重光照",
@@ -229,7 +271,9 @@
           "trackCounts": {
             "主会": 11
           },
-          "totalCount": 11
+          "totalCount": 11,
+          "prevCount": 11,
+          "deltaPp": -0.77
         },
         {
           "name": "实时与神经渲染",
@@ -237,7 +281,9 @@
           "trackCounts": {
             "主会": 6
           },
-          "totalCount": 6
+          "totalCount": 6,
+          "prevCount": 10,
+          "deltaPp": -2.01
         },
         {
           "name": "材质、反射与外观建模",
@@ -245,9 +291,13 @@
           "trackCounts": {
             "主会": 2
           },
-          "totalCount": 2
+          "totalCount": 2,
+          "prevCount": 2,
+          "deltaPp": -0.14
         }
-      ]
+      ],
+      "prevCount": 38,
+      "deltaPp": -2.66
     },
     {
       "name": "动画与运动",
@@ -264,7 +314,9 @@
           "trackCounts": {
             "主会": 16
           },
-          "totalCount": 16
+          "totalCount": 16,
+          "prevCount": 16,
+          "deltaPp": -1.12
         },
         {
           "name": "交互、抓取与多人运动",
@@ -272,7 +324,9 @@
           "trackCounts": {
             "主会": 9
           },
-          "totalCount": 9
+          "totalCount": 9,
+          "prevCount": 2,
+          "deltaPp": 2.15
         },
         {
           "name": "面部、头发与表情动画",
@@ -280,7 +334,9 @@
           "trackCounts": {
             "主会": 4
           },
-          "totalCount": 4
+          "totalCount": 4,
+          "prevCount": 3,
+          "deltaPp": 0.12
         },
         {
           "name": "动作捕捉、重定向与编辑",
@@ -288,9 +344,13 @@
           "trackCounts": {
             "主会": 1
           },
-          "totalCount": 1
+          "totalCount": 1,
+          "prevCount": 4,
+          "deltaPp": -1.26
         }
-      ]
+      ],
+      "prevCount": 25,
+      "deltaPp": -0.12
     },
     {
       "name": "制造、设计工具与图形系统",
@@ -307,7 +367,9 @@
           "trackCounts": {
             "主会": 8
           },
-          "totalCount": 8
+          "totalCount": 8,
+          "prevCount": 8,
+          "deltaPp": -0.56
         },
         {
           "name": "图形系统、存储与并行计算",
@@ -325,7 +387,9 @@
           },
           "totalCount": 1
         }
-      ]
+      ],
+      "prevCount": 8,
+      "deltaPp": 0.42
     },
     {
       "name": "计算成像与显示",
@@ -342,7 +406,9 @@
           "trackCounts": {
             "主会": 4
           },
-          "totalCount": 4
+          "totalCount": 4,
+          "prevCount": 7,
+          "deltaPp": -1.47
         },
         {
           "name": "显示、光学与感知",
@@ -350,7 +416,9 @@
           "trackCounts": {
             "主会": 3
           },
-          "totalCount": 3
+          "totalCount": 3,
+          "prevCount": 8,
+          "deltaPp": -2.19
         },
         {
           "name": "沉浸式交互与空间体验",
@@ -358,9 +426,13 @@
           "trackCounts": {
             "主会": 3
           },
-          "totalCount": 3
+          "totalCount": 3,
+          "prevCount": 7,
+          "deltaPp": -1.8
         }
-      ]
+      ],
+      "prevCount": 22,
+      "deltaPp": -5.46
     }
   ],
   "papers": [

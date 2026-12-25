@@ -1,6 +1,7 @@
 {
   "venue": "SIGIR",
   "year": 2025,
+  "compareYear": 2024,
   "title": "SIGIR 2025",
   "fullPaperSubmissions": 1071,
   "subtopicCount": 64,
@@ -36,8 +37,8 @@
           "trackCounts": {
             "Main": 25
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 28,
+          "deltaPp": -3.39
         },
         {
           "name": "Collaborative Filtering and Graph Recommendation",
@@ -46,8 +47,8 @@
           "trackCounts": {
             "Main": 13
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 16,
+          "deltaPp": -2.2
         },
         {
           "name": "Conversational Recommendation and Preference Modeling",
@@ -56,8 +57,8 @@
           "trackCounts": {
             "Main": 13
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 7,
+          "deltaPp": 0.51
         },
         {
           "name": "Cold-Start and Cross-Domain Recommendation",
@@ -66,8 +67,8 @@
           "trackCounts": {
             "Main": 10
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 11,
+          "deltaPp": -1.3
         },
         {
           "name": "Generative Recommendation and LLM Reasoning",
@@ -76,8 +77,8 @@
           "trackCounts": {
             "Main": 10
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 8,
+          "deltaPp": -0.39
         },
         {
           "name": "Multi-Behavior and Multi-Objective Recommendation",
@@ -86,8 +87,8 @@
           "trackCounts": {
             "Main": 9
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 14,
+          "deltaPp": -2.4
         },
         {
           "name": "Multimodal Recommendation",
@@ -96,8 +97,8 @@
           "trackCounts": {
             "Main": 8
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 7,
+          "deltaPp": -0.5
         },
         {
           "name": "Recommendation Diversity and Exposure Fairness",
@@ -106,8 +107,8 @@
           "trackCounts": {
             "Main": 8
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 6,
+          "deltaPp": -0.19
         },
         {
           "name": "Diffusion and Flow Matching for Recommendation",
@@ -116,8 +117,8 @@
           "trackCounts": {
             "Main": 5
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 2,
+          "deltaPp": 0.41
         },
         {
           "name": "Semantic IDs and Item Tokenization",
@@ -129,7 +130,9 @@
           "prevCount": null,
           "deltaPp": null
         }
-      ]
+      ],
+      "prevCount": 100,
+      "deltaPp": -9.35
     },
     {
       "name": "Domain Applications and Information Services",
@@ -147,8 +150,8 @@
           "trackCounts": {
             "Main": 14
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 6,
+          "deltaPp": 1.02
         },
         {
           "name": "Scholarly Search and Research Information Services",
@@ -157,8 +160,8 @@
           "trackCounts": {
             "Main": 10
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 2,
+          "deltaPp": 1.41
         },
         {
           "name": "E-Commerce and Product Search",
@@ -167,8 +170,8 @@
           "trackCounts": {
             "Main": 9
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 6,
+          "deltaPp": 0.01
         },
         {
           "name": "Text Analytics and Language Modeling",
@@ -177,8 +180,8 @@
           "trackCounts": {
             "Main": 9
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 11,
+          "deltaPp": -1.5
         },
         {
           "name": "Social Media and Opinion Analysis",
@@ -187,8 +190,8 @@
           "trackCounts": {
             "Main": 8
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 3,
+          "deltaPp": 0.71
         },
         {
           "name": "Educational Retrieval and Learning Analytics",
@@ -197,8 +200,8 @@
           "trackCounts": {
             "Main": 6
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 2,
+          "deltaPp": 0.61
         },
         {
           "name": "Medical and Health Information Retrieval",
@@ -207,8 +210,8 @@
           "trackCounts": {
             "Main": 6
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 5,
+          "deltaPp": -0.3
         },
         {
           "name": "Spatial Search and Point-of-Interest Recommendation",
@@ -217,8 +220,8 @@
           "trackCounts": {
             "Main": 6
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 4,
+          "deltaPp": 0
         },
         {
           "name": "Legal Retrieval and Judicial Analytics",
@@ -227,8 +230,8 @@
           "trackCounts": {
             "Main": 4
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 8,
+          "deltaPp": -1.6
         },
         {
           "name": "Financial Information Retrieval and Analytics",
@@ -237,10 +240,12 @@
           "trackCounts": {
             "Main": 2
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": 0.1
         }
-      ]
+      ],
+      "prevCount": 48,
+      "deltaPp": 0.46
     },
     {
       "name": "Retrieval Models and Ranking",
@@ -258,8 +263,8 @@
           "trackCounts": {
             "Main": 26
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 24,
+          "deltaPp": -1.99
         },
         {
           "name": "Sparse Retrieval and Lexical Matching",
@@ -268,8 +273,8 @@
           "trackCounts": {
             "Main": 9
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 4,
+          "deltaPp": 0.61
         },
         {
           "name": "Generative Retrieval and Document Identifiers",
@@ -278,8 +283,8 @@
           "trackCounts": {
             "Main": 8
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 8,
+          "deltaPp": -0.8
         },
         {
           "name": "Cross-Lingual and Low-Resource Retrieval",
@@ -288,8 +293,8 @@
           "trackCounts": {
             "Main": 7
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 5,
+          "deltaPp": -0.09
         },
         {
           "name": "Dense Retrieval and Embeddings",
@@ -298,8 +303,8 @@
           "trackCounts": {
             "Main": 5
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 10,
+          "deltaPp": -2
         },
         {
           "name": "Multi-Vector Retrieval and Late Interaction",
@@ -308,8 +313,8 @@
           "trackCounts": {
             "Main": 4
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 2,
+          "deltaPp": 0.2
         },
         {
           "name": "Query Rewriting and Expansion",
@@ -318,8 +323,8 @@
           "trackCounts": {
             "Main": 4
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 2,
+          "deltaPp": 0.2
         },
         {
           "name": "Query Intent and Search Suggestions",
@@ -328,10 +333,12 @@
           "trackCounts": {
             "Main": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": -0.1
         }
-      ]
+      ],
+      "prevCount": 56,
+      "deltaPp": -3.96
     },
     {
       "name": "Knowledge Representation and Language Understanding",
@@ -349,8 +356,8 @@
           "trackCounts": {
             "Main": 12
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 13,
+          "deltaPp": -1.5
         },
         {
           "name": "Knowledge Graph Representation and Reasoning",
@@ -359,8 +366,8 @@
           "trackCounts": {
             "Main": 12
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 8,
+          "deltaPp": 0.01
         },
         {
           "name": "Language Model Alignment, Reasoning and Evaluation",
@@ -369,8 +376,8 @@
           "trackCounts": {
             "Main": 11
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 9,
+          "deltaPp": -0.49
         },
         {
           "name": "Entity Recognition and Information Extraction",
@@ -379,8 +386,8 @@
           "trackCounts": {
             "Main": 10
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 3,
+          "deltaPp": 1.11
         },
         {
           "name": "Table, Database and Code Retrieval",
@@ -389,8 +396,8 @@
           "trackCounts": {
             "Main": 5
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 2,
+          "deltaPp": 0.41
         },
         {
           "name": "Dataset Discovery and Retrieval",
@@ -399,10 +406,12 @@
           "trackCounts": {
             "Main": 2
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 2,
+          "deltaPp": -0.2
         }
-      ]
+      ],
+      "prevCount": 37,
+      "deltaPp": -0.66
     },
     {
       "name": "Data and Evaluation Methodology",
@@ -420,8 +429,8 @@
           "trackCounts": {
             "Main": 19
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 6,
+          "deltaPp": 2.02
         },
         {
           "name": "Automated Relevance Judgments and LLM Judges",
@@ -430,8 +439,8 @@
           "trackCounts": {
             "Main": 10
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 7,
+          "deltaPp": -0.09
         },
         {
           "name": "Evaluation Metrics and Experimental Methods",
@@ -440,8 +449,8 @@
           "trackCounts": {
             "Main": 10
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 2,
+          "deltaPp": 1.41
         },
         {
           "name": "Recommender System Evaluation",
@@ -450,8 +459,8 @@
           "trackCounts": {
             "Main": 5
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 2,
+          "deltaPp": 0.41
         },
         {
           "name": "IR Test Collections and Evaluation Benchmarks",
@@ -460,8 +469,8 @@
           "trackCounts": {
             "Main": 4
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 6,
+          "deltaPp": -1
         },
         {
           "name": "Online Experimentation and Causal Effect Estimation",
@@ -483,7 +492,9 @@
           "prevCount": null,
           "deltaPp": null
         }
-      ]
+      ],
+      "prevCount": 23,
+      "deltaPp": 3.15
     },
     {
       "name": "Trustworthy and Responsible Information Retrieval",
@@ -501,8 +512,8 @@
           "trackCounts": {
             "Main": 13
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 6,
+          "deltaPp": 0.81
         },
         {
           "name": "Explainable Retrieval and Recommendation",
@@ -511,8 +522,8 @@
           "trackCounts": {
             "Main": 9
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 7,
+          "deltaPp": -0.29
         },
         {
           "name": "Security and Robustness in Retrieval and Recommendation",
@@ -521,8 +532,8 @@
           "trackCounts": {
             "Main": 9
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 5,
+          "deltaPp": 0.31
         },
         {
           "name": "Fairness and Bias in Information Access",
@@ -531,8 +542,8 @@
           "trackCounts": {
             "Main": 8
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": 1.31
         },
         {
           "name": "Privacy, Federated Learning and Unlearning",
@@ -541,10 +552,12 @@
           "trackCounts": {
             "Main": 8
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 4,
+          "deltaPp": 0.41
         }
-      ]
+      ],
+      "prevCount": 23,
+      "deltaPp": 2.55
     },
     {
       "name": "Multimodal Retrieval and Understanding",
@@ -562,8 +575,8 @@
           "trackCounts": {
             "Main": 22
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 8,
+          "deltaPp": 2.03
         },
         {
           "name": "Video Retrieval and Temporal Grounding",
@@ -572,8 +585,8 @@
           "trackCounts": {
             "Main": 6
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": 0.91
         },
         {
           "name": "Multimodal Content Understanding and Generation",
@@ -582,8 +595,8 @@
           "trackCounts": {
             "Main": 4
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 5,
+          "deltaPp": -0.7
         },
         {
           "name": "Audio and Music Retrieval",
@@ -592,8 +605,8 @@
           "trackCounts": {
             "Main": 3
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": 0.3
         },
         {
           "name": "Visual Document Retrieval and Multimodal QA",
@@ -602,8 +615,8 @@
           "trackCounts": {
             "Main": 3
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": 0.3
         },
         {
           "name": "Composed Image Retrieval",
@@ -612,10 +625,12 @@
           "trackCounts": {
             "Main": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 3,
+          "deltaPp": -0.7
         }
-      ]
+      ],
+      "prevCount": 19,
+      "deltaPp": 2.14
     },
     {
       "name": "Retrieval-Augmented Generation and Search Agents",
@@ -633,8 +648,8 @@
           "trackCounts": {
             "Main": 12
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 13,
+          "deltaPp": -1.5
         },
         {
           "name": "Graph Retrieval-Augmented Generation",
@@ -653,8 +668,8 @@
           "trackCounts": {
             "Main": 6
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": 0.91
         },
         {
           "name": "Answer Faithfulness and Evidence Attribution",
@@ -673,10 +688,12 @@
           "trackCounts": {
             "Main": 2
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": 0.1
         }
-      ]
+      ],
+      "prevCount": 15,
+      "deltaPp": 1.13
     },
     {
       "name": "User Behavior and Interactive Search",
@@ -694,8 +711,8 @@
           "trackCounts": {
             "Main": 10
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": 1.71
         },
         {
           "name": "User Simulation and Feedback Modeling",
@@ -704,8 +721,8 @@
           "trackCounts": {
             "Main": 7
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 5,
+          "deltaPp": -0.09
         },
         {
           "name": "Brain Signals and Neuro-Information Retrieval",
@@ -714,8 +731,8 @@
           "trackCounts": {
             "Main": 4
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 2,
+          "deltaPp": 0.2
         },
         {
           "name": "Conversational Search and Clarification",
@@ -727,7 +744,9 @@
           "prevCount": null,
           "deltaPp": null
         }
-      ]
+      ],
+      "prevCount": 8,
+      "deltaPp": 2.63
     },
     {
       "name": "Retrieval Systems and Efficiency",
@@ -745,8 +764,8 @@
           "trackCounts": {
             "Main": 6
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 2,
+          "deltaPp": 0.61
         },
         {
           "name": "Large-Scale Serving and Inference Optimization",
@@ -755,8 +774,8 @@
           "trackCounts": {
             "Main": 5
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": 0.71
         },
         {
           "name": "Inverted Indexing and Efficient Query Processing",
@@ -768,7 +787,9 @@
           "prevCount": null,
           "deltaPp": null
         }
-      ]
+      ],
+      "prevCount": 3,
+      "deltaPp": 1.92
     }
   ],
   "papers": [

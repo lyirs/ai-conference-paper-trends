@@ -1,6 +1,7 @@
 {
   "venue": "RecSys",
   "year": 2025,
+  "compareYear": 2024,
   "title": "RecSys 2025",
   "fullPaperSubmissions": 261,
   "subtopicCount": 16,
@@ -27,8 +28,8 @@
         "主会": 48
       },
       "sharePct": 58.54,
-      "prevCount": null,
-      "deltaPp": null,
+      "prevCount": 64,
+      "deltaPp": -7.44,
       "subtopics": [
         {
           "name": "用户偏好与个性化建模",
@@ -37,8 +38,8 @@
           "trackCounts": {
             "主会": 13
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 7,
+          "deltaPp": 8.64
         },
         {
           "name": "生成式与大模型推荐",
@@ -47,8 +48,8 @@
           "trackCounts": {
             "主会": 11
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 11,
+          "deltaPp": 2.07
         },
         {
           "name": "跨域与冷启动推荐",
@@ -57,8 +58,8 @@
           "trackCounts": {
             "主会": 7
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 7,
+          "deltaPp": 1.32
         },
         {
           "name": "协同过滤与图推荐",
@@ -67,8 +68,8 @@
           "trackCounts": {
             "主会": 6
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 8,
+          "deltaPp": -0.93
         },
         {
           "name": "推荐公平、去偏与评测",
@@ -87,8 +88,8 @@
           "trackCounts": {
             "主会": 3
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 13,
+          "deltaPp": -9.74
         },
         {
           "name": "推荐召回与排序",
@@ -97,8 +98,8 @@
           "trackCounts": {
             "主会": 2
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 13,
+          "deltaPp": -10.96
         },
         {
           "name": "多模态推荐",
@@ -107,8 +108,8 @@
           "trackCounts": {
             "主会": 2
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 5,
+          "deltaPp": -2.72
         }
       ]
     },
@@ -120,8 +121,8 @@
         "主会": 18
       },
       "sharePct": 21.95,
-      "prevCount": null,
-      "deltaPp": null,
+      "prevCount": 13,
+      "deltaPp": 8.55,
       "subtopics": [
         {
           "name": "用户偏好与个性化建模",
@@ -130,8 +131,8 @@
           "trackCounts": {
             "主会": 11
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 4,
+          "deltaPp": 9.29
         },
         {
           "name": "对话式与交互式推荐",
@@ -140,8 +141,8 @@
           "trackCounts": {
             "主会": 2
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 4,
+          "deltaPp": -1.68
         },
         {
           "name": "推荐公平、去偏与评测",
@@ -160,8 +161,8 @@
           "trackCounts": {
             "主会": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 2,
+          "deltaPp": -0.84
         },
         {
           "name": "多模态推荐",
@@ -180,8 +181,8 @@
           "trackCounts": {
             "主会": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": 0.19
         }
       ]
     },
@@ -193,8 +194,8 @@
         "主会": 16
       },
       "sharePct": 19.51,
-      "prevCount": null,
-      "deltaPp": null,
+      "prevCount": 20,
+      "deltaPp": -1.11,
       "subtopics": [
         {
           "name": "推荐公平、去偏与评测",
@@ -203,8 +204,8 @@
           "trackCounts": {
             "主会": 15
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 19,
+          "deltaPp": -1.29
         },
         {
           "name": "用户偏好与个性化建模",

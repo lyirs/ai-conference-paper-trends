@@ -1,6 +1,7 @@
 {
   "venue": "SIGIR",
   "year": 2025,
+  "compareYear": 2024,
   "title": "SIGIR 2025",
   "fullPaperSubmissions": 1071,
   "subtopicCount": 64,
@@ -36,8 +37,8 @@
           "trackCounts": {
             "主会": 25
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 28,
+          "deltaPp": -3.39
         },
         {
           "name": "协同过滤与图推荐",
@@ -46,8 +47,8 @@
           "trackCounts": {
             "主会": 13
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 16,
+          "deltaPp": -2.2
         },
         {
           "name": "对话推荐与偏好建模",
@@ -56,8 +57,8 @@
           "trackCounts": {
             "主会": 13
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 7,
+          "deltaPp": 0.51
         },
         {
           "name": "冷启动与跨域推荐",
@@ -66,8 +67,8 @@
           "trackCounts": {
             "主会": 10
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 11,
+          "deltaPp": -1.3
         },
         {
           "name": "生成式推荐与大模型推理",
@@ -76,8 +77,8 @@
           "trackCounts": {
             "主会": 10
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 8,
+          "deltaPp": -0.39
         },
         {
           "name": "多行为与多目标推荐",
@@ -86,8 +87,8 @@
           "trackCounts": {
             "主会": 9
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 14,
+          "deltaPp": -2.4
         },
         {
           "name": "多模态推荐",
@@ -96,8 +97,8 @@
           "trackCounts": {
             "主会": 8
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 7,
+          "deltaPp": -0.5
         },
         {
           "name": "推荐多样性与曝光公平",
@@ -106,8 +107,8 @@
           "trackCounts": {
             "主会": 8
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 6,
+          "deltaPp": -0.19
         },
         {
           "name": "扩散与流匹配推荐",
@@ -116,8 +117,8 @@
           "trackCounts": {
             "主会": 5
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 2,
+          "deltaPp": 0.41
         },
         {
           "name": "推荐语义标识与物品分词",
@@ -129,7 +130,9 @@
           "prevCount": null,
           "deltaPp": null
         }
-      ]
+      ],
+      "prevCount": 100,
+      "deltaPp": -9.35
     },
     {
       "name": "领域应用与信息服务",
@@ -147,8 +150,8 @@
           "trackCounts": {
             "主会": 14
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 6,
+          "deltaPp": 1.02
         },
         {
           "name": "学术检索与科研信息服务",
@@ -157,8 +160,8 @@
           "trackCounts": {
             "主会": 10
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 2,
+          "deltaPp": 1.41
         },
         {
           "name": "电商与商品搜索",
@@ -167,8 +170,8 @@
           "trackCounts": {
             "主会": 9
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 6,
+          "deltaPp": 0.01
         },
         {
           "name": "文本分析与语言建模",
@@ -177,8 +180,8 @@
           "trackCounts": {
             "主会": 9
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 11,
+          "deltaPp": -1.5
         },
         {
           "name": "社交内容与舆情分析",
@@ -187,8 +190,8 @@
           "trackCounts": {
             "主会": 8
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 3,
+          "deltaPp": 0.71
         },
         {
           "name": "教育检索与学习分析",
@@ -197,8 +200,8 @@
           "trackCounts": {
             "主会": 6
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 2,
+          "deltaPp": 0.61
         },
         {
           "name": "医疗健康信息检索",
@@ -207,8 +210,8 @@
           "trackCounts": {
             "主会": 6
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 5,
+          "deltaPp": -0.3
         },
         {
           "name": "空间检索与兴趣点推荐",
@@ -217,8 +220,8 @@
           "trackCounts": {
             "主会": 6
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 4,
+          "deltaPp": 0
         },
         {
           "name": "法律检索与司法智能",
@@ -227,8 +230,8 @@
           "trackCounts": {
             "主会": 4
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 8,
+          "deltaPp": -1.6
         },
         {
           "name": "金融检索与分析",
@@ -237,10 +240,12 @@
           "trackCounts": {
             "主会": 2
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": 0.1
         }
-      ]
+      ],
+      "prevCount": 48,
+      "deltaPp": 0.46
     },
     {
       "name": "检索模型与排序",
@@ -258,8 +263,8 @@
           "trackCounts": {
             "主会": 26
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 24,
+          "deltaPp": -1.99
         },
         {
           "name": "稀疏检索与词项匹配",
@@ -268,8 +273,8 @@
           "trackCounts": {
             "主会": 9
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 4,
+          "deltaPp": 0.61
         },
         {
           "name": "生成式检索与文档标识",
@@ -278,8 +283,8 @@
           "trackCounts": {
             "主会": 8
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 8,
+          "deltaPp": -0.8
         },
         {
           "name": "跨语言与低资源检索",
@@ -288,8 +293,8 @@
           "trackCounts": {
             "主会": 7
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 5,
+          "deltaPp": -0.09
         },
         {
           "name": "稠密检索与向量表示",
@@ -298,8 +303,8 @@
           "trackCounts": {
             "主会": 5
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 10,
+          "deltaPp": -2
         },
         {
           "name": "多向量检索与后期交互",
@@ -308,8 +313,8 @@
           "trackCounts": {
             "主会": 4
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 2,
+          "deltaPp": 0.2
         },
         {
           "name": "查询改写与扩展",
@@ -318,8 +323,8 @@
           "trackCounts": {
             "主会": 4
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 2,
+          "deltaPp": 0.2
         },
         {
           "name": "查询意图与搜索建议",
@@ -328,10 +333,12 @@
           "trackCounts": {
             "主会": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": -0.1
         }
-      ]
+      ],
+      "prevCount": 56,
+      "deltaPp": -3.96
     },
     {
       "name": "知识表示与语言理解",
@@ -349,8 +356,8 @@
           "trackCounts": {
             "主会": 12
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 13,
+          "deltaPp": -1.5
         },
         {
           "name": "知识图谱表示与推理",
@@ -359,8 +366,8 @@
           "trackCounts": {
             "主会": 12
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 8,
+          "deltaPp": 0.01
         },
         {
           "name": "语言模型对齐、推理与评估",
@@ -369,8 +376,8 @@
           "trackCounts": {
             "主会": 11
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 9,
+          "deltaPp": -0.49
         },
         {
           "name": "实体识别与信息抽取",
@@ -379,8 +386,8 @@
           "trackCounts": {
             "主会": 10
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 3,
+          "deltaPp": 1.11
         },
         {
           "name": "表格、数据库与代码检索",
@@ -389,8 +396,8 @@
           "trackCounts": {
             "主会": 5
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 2,
+          "deltaPp": 0.41
         },
         {
           "name": "数据集发现与检索",
@@ -399,10 +406,12 @@
           "trackCounts": {
             "主会": 2
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 2,
+          "deltaPp": -0.2
         }
-      ]
+      ],
+      "prevCount": 37,
+      "deltaPp": -0.66
     },
     {
       "name": "数据与评测方法",
@@ -420,8 +429,8 @@
           "trackCounts": {
             "主会": 19
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 6,
+          "deltaPp": 2.02
         },
         {
           "name": "自动相关性判断与大模型评审",
@@ -430,8 +439,8 @@
           "trackCounts": {
             "主会": 10
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 7,
+          "deltaPp": -0.09
         },
         {
           "name": "评测指标与实验方法",
@@ -440,8 +449,8 @@
           "trackCounts": {
             "主会": 10
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 2,
+          "deltaPp": 1.41
         },
         {
           "name": "推荐系统评测",
@@ -450,8 +459,8 @@
           "trackCounts": {
             "主会": 5
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 2,
+          "deltaPp": 0.41
         },
         {
           "name": "检索测试集与评测基准",
@@ -460,8 +469,8 @@
           "trackCounts": {
             "主会": 4
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 6,
+          "deltaPp": -1
         },
         {
           "name": "在线实验与因果效果评估",
@@ -483,7 +492,9 @@
           "prevCount": null,
           "deltaPp": null
         }
-      ]
+      ],
+      "prevCount": 23,
+      "deltaPp": 3.15
     },
     {
       "name": "可信与负责任的信息检索",
@@ -501,8 +512,8 @@
           "trackCounts": {
             "主会": 13
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 6,
+          "deltaPp": 0.81
         },
         {
           "name": "可解释检索与推荐",
@@ -511,8 +522,8 @@
           "trackCounts": {
             "主会": 9
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 7,
+          "deltaPp": -0.29
         },
         {
           "name": "检索与推荐的安全鲁棒性",
@@ -521,8 +532,8 @@
           "trackCounts": {
             "主会": 9
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 5,
+          "deltaPp": 0.31
         },
         {
           "name": "检索公平性与偏差",
@@ -531,8 +542,8 @@
           "trackCounts": {
             "主会": 8
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": 1.31
         },
         {
           "name": "隐私、联邦学习与机器遗忘",
@@ -541,10 +552,12 @@
           "trackCounts": {
             "主会": 8
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 4,
+          "deltaPp": 0.41
         }
-      ]
+      ],
+      "prevCount": 23,
+      "deltaPp": 2.55
     },
     {
       "name": "多模态检索与理解",
@@ -562,8 +575,8 @@
           "trackCounts": {
             "主会": 22
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 8,
+          "deltaPp": 2.03
         },
         {
           "name": "视频检索与时刻定位",
@@ -572,8 +585,8 @@
           "trackCounts": {
             "主会": 6
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": 0.91
         },
         {
           "name": "多模态内容理解与生成",
@@ -582,8 +595,8 @@
           "trackCounts": {
             "主会": 4
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 5,
+          "deltaPp": -0.7
         },
         {
           "name": "音频与音乐检索",
@@ -592,8 +605,8 @@
           "trackCounts": {
             "主会": 3
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": 0.3
         },
         {
           "name": "视觉文档检索与多模态问答",
@@ -602,8 +615,8 @@
           "trackCounts": {
             "主会": 3
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": 0.3
         },
         {
           "name": "组合图像检索",
@@ -612,10 +625,12 @@
           "trackCounts": {
             "主会": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 3,
+          "deltaPp": -0.7
         }
-      ]
+      ],
+      "prevCount": 19,
+      "deltaPp": 2.14
     },
     {
       "name": "检索增强生成与搜索智能体",
@@ -633,8 +648,8 @@
           "trackCounts": {
             "主会": 12
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 13,
+          "deltaPp": -1.5
         },
         {
           "name": "图检索增强生成",
@@ -653,8 +668,8 @@
           "trackCounts": {
             "主会": 6
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": 0.91
         },
         {
           "name": "生成答案的忠实性与证据归因",
@@ -673,10 +688,12 @@
           "trackCounts": {
             "主会": 2
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": 0.1
         }
-      ]
+      ],
+      "prevCount": 15,
+      "deltaPp": 1.13
     },
     {
       "name": "用户行为与交互搜索",
@@ -694,8 +711,8 @@
           "trackCounts": {
             "主会": 10
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": 1.71
         },
         {
           "name": "用户模拟与反馈建模",
@@ -704,8 +721,8 @@
           "trackCounts": {
             "主会": 7
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 5,
+          "deltaPp": -0.09
         },
         {
           "name": "脑信号与神经信息检索",
@@ -714,8 +731,8 @@
           "trackCounts": {
             "主会": 4
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 2,
+          "deltaPp": 0.2
         },
         {
           "name": "对话搜索与澄清",
@@ -727,7 +744,9 @@
           "prevCount": null,
           "deltaPp": null
         }
-      ]
+      ],
+      "prevCount": 8,
+      "deltaPp": 2.63
     },
     {
       "name": "检索系统与计算效率",
@@ -745,8 +764,8 @@
           "trackCounts": {
             "主会": 6
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 2,
+          "deltaPp": 0.61
         },
         {
           "name": "大规模服务与推理优化",
@@ -755,8 +774,8 @@
           "trackCounts": {
             "主会": 5
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": 0.71
         },
         {
           "name": "倒排索引与高效查询",
@@ -768,7 +787,9 @@
           "prevCount": null,
           "deltaPp": null
         }
-      ]
+      ],
+      "prevCount": 3,
+      "deltaPp": 1.92
     }
   ],
   "papers": [

@@ -1,6 +1,7 @@
 {
   "venue": "ACMMM",
   "year": 2025,
+  "compareYear": 2024,
   "title": "ACM MM 2025",
   "totalSubmissions": 5330,
   "subtopicCount": 79,
@@ -156,8 +157,8 @@
           "trackCounts": {
             "Main conference": 47
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 80,
+          "deltaPp": -3.2
         },
         {
           "name": "Medical Diagnosis and Clinical Multimodal Learning",
@@ -166,8 +167,8 @@
           "trackCounts": {
             "Main conference": 38
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 19,
+          "deltaPp": 1.39
         },
         {
           "name": "Image and Video Segmentation",
@@ -216,8 +217,8 @@
           "trackCounts": {
             "Main conference": 17
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 12,
+          "deltaPp": 0.32
         },
         {
           "name": "Time-Series Forecasting and Urban Computing",
@@ -226,8 +227,8 @@
           "trackCounts": {
             "Main conference": 12
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 7,
+          "deltaPp": 0.35
         },
         {
           "name": "Biometric Authentication",
@@ -246,8 +247,8 @@
           "trackCounts": {
             "Main conference": 5
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 4,
+          "deltaPp": 0.05
         },
         {
           "name": "Music Understanding and Audio Recognition",
@@ -266,10 +267,12 @@
           "trackCounts": {
             "Main conference": 3
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 2,
+          "deltaPp": 0.07
         }
-      ]
+      ],
+      "prevCount": 236,
+      "deltaPp": -0.68
     },
     {
       "name": "Embodied and Immersive Multimedia",
@@ -439,8 +442,8 @@
           "trackCounts": {
             "Main conference": 43
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 39,
+          "deltaPp": 0.05
         },
         {
           "name": "Learning with Missing and Imbalanced Modalities",
@@ -449,8 +452,8 @@
           "trackCounts": {
             "Main conference": 18
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 17,
+          "deltaPp": -0.04
         },
         {
           "name": "Multisensor and Multispectral Image Fusion",
@@ -459,8 +462,8 @@
           "trackCounts": {
             "Main conference": 14
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 12,
+          "deltaPp": 0.08
         },
         {
           "name": "Visual Representation and Self-Supervised Learning",
@@ -469,8 +472,8 @@
           "trackCounts": {
             "Main conference": 14
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 27,
+          "deltaPp": -1.23
         },
         {
           "name": "Cross-modal Alignment and Representation Fusion",
@@ -479,8 +482,8 @@
           "trackCounts": {
             "Main conference": 9
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 11,
+          "deltaPp": -0.24
         },
         {
           "name": "Audio-Visual Scene Analysis and Source Separation",
@@ -489,10 +492,12 @@
           "trackCounts": {
             "Main conference": 5
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 8,
+          "deltaPp": -0.3
         }
-      ]
+      ],
+      "prevCount": 114,
+      "deltaPp": -1.67
     },
     {
       "name": "Multimedia Search and Recommendation",
@@ -510,8 +515,8 @@
           "trackCounts": {
             "Main conference": 24
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 15,
+          "deltaPp": 0.62
         },
         {
           "name": "Image–Text and Composed Image Retrieval",
@@ -520,8 +525,8 @@
           "trackCounts": {
             "Main conference": 16
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 24,
+          "deltaPp": -0.81
         },
         {
           "name": "Person Retrieval and Re-identification",
@@ -530,8 +535,8 @@
           "trackCounts": {
             "Main conference": 16
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 13,
+          "deltaPp": 0.15
         },
         {
           "name": "Video and Audio Retrieval and Moment Localization",
@@ -540,8 +545,8 @@
           "trackCounts": {
             "Main conference": 11
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 20,
+          "deltaPp": -0.86
         },
         {
           "name": "Cross-modal Hashing and Binary Retrieval",
@@ -550,8 +555,8 @@
           "trackCounts": {
             "Main conference": 9
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 6,
+          "deltaPp": 0.2
         },
         {
           "name": "Sequential Recommendation, Click-through Rate and User Behavior Prediction",
@@ -560,8 +565,8 @@
           "trackCounts": {
             "Main conference": 3
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": 0.15
         },
         {
           "name": "Cross-view Geo-localization",
@@ -570,10 +575,12 @@
           "trackCounts": {
             "Main conference": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": -0.01
         }
-      ]
+      ],
+      "prevCount": 83,
+      "deltaPp": -0.82
     },
     {
       "name": "Multimedia and Language",
@@ -703,8 +710,8 @@
           "trackCounts": {
             "Main conference": 30
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 39,
+          "deltaPp": -0.99
         },
         {
           "name": "Neural Signal Decoding and Physiological Sensing",
@@ -713,8 +720,8 @@
           "trackCounts": {
             "Main conference": 9
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 6,
+          "deltaPp": 0.2
         },
         {
           "name": "Social Behavior and Mental Health",
@@ -723,10 +730,12 @@
           "trackCounts": {
             "Main conference": 2
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 2,
+          "deltaPp": -0.01
         }
-      ]
+      ],
+      "prevCount": 47,
+      "deltaPp": -0.81
     },
     {
       "name": "Interactions and Quality of Experience",
@@ -744,8 +753,8 @@
           "trackCounts": {
             "Main conference": 14
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 16,
+          "deltaPp": -0.27
         },
         {
           "name": "Gaze, Visual Saliency and Attention Prediction",
@@ -754,8 +763,8 @@
           "trackCounts": {
             "Main conference": 7
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 2,
+          "deltaPp": 0.39
         },
         {
           "name": "Graphical User Interface Agents",
@@ -774,10 +783,12 @@
           "trackCounts": {
             "Main conference": 4
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 2,
+          "deltaPp": 0.15
         }
-      ]
+      ],
+      "prevCount": 23,
+      "deltaPp": 0.4
     },
     {
       "name": "Transport and Delivery",
@@ -795,8 +806,8 @@
           "trackCounts": {
             "Main conference": 15
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 10,
+          "deltaPp": 0.33
         },
         {
           "name": "Learned Image, Video and Point Cloud Coding",
@@ -805,10 +816,12 @@
           "trackCounts": {
             "Main conference": 7
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 10,
+          "deltaPp": -0.31
         }
-      ]
+      ],
+      "prevCount": 20,
+      "deltaPp": 0.02
     },
     {
       "name": "Multimedia Interpretability and Explainability",
@@ -898,8 +911,8 @@
           "trackCounts": {
             "Main conference": 6
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": 0.39
         },
         {
           "name": "Inscription, Ancient Script and Calligraphy Analysis",
@@ -908,8 +921,8 @@
           "trackCounts": {
             "Main conference": 5
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": 0.31
         },
         {
           "name": "Digital Heritage and Computational Art Analysis",
@@ -918,10 +931,12 @@
           "trackCounts": {
             "Main conference": 2
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 3,
+          "deltaPp": -0.1
         }
-      ]
+      ],
+      "prevCount": 5,
+      "deltaPp": 0.61
     },
     {
       "name": "Summarization, Analytics, and Storytelling",
@@ -939,8 +954,8 @@
           "trackCounts": {
             "Main conference": 5
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": 0.31
         },
         {
           "name": "Visual Storytelling and Narrative Generation",
@@ -949,10 +964,12 @@
           "trackCounts": {
             "Main conference": 3
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 3,
+          "deltaPp": -0.02
         }
-      ]
+      ],
+      "prevCount": 4,
+      "deltaPp": 0.29
     },
     {
       "name": "Data Systems Management and Indexing",
@@ -970,8 +987,8 @@
           "trackCounts": {
             "Main conference": 4
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 4,
+          "deltaPp": -0.03
         },
         {
           "name": "Multimedia Indexing and Query Processing",
@@ -983,7 +1000,9 @@
           "prevCount": null,
           "deltaPp": null
         }
-      ]
+      ],
+      "prevCount": 4,
+      "deltaPp": 0.13
     }
   ],
   "papers": [

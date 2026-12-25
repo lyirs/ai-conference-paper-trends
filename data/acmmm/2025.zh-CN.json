@@ -1,6 +1,7 @@
 {
   "venue": "ACMMM",
   "year": 2025,
+  "compareYear": 2024,
   "title": "ACM MM 2025",
   "totalSubmissions": 5330,
   "subtopicCount": 79,
@@ -156,8 +157,8 @@
           "trackCounts": {
             "主会论文": 47
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 80,
+          "deltaPp": -3.2
         },
         {
           "name": "医学影像诊断与临床多模态学习",
@@ -166,8 +167,8 @@
           "trackCounts": {
             "主会论文": 38
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 19,
+          "deltaPp": 1.39
         },
         {
           "name": "图像与视频分割",
@@ -216,8 +217,8 @@
           "trackCounts": {
             "主会论文": 17
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 12,
+          "deltaPp": 0.32
         },
         {
           "name": "时序预测与城市计算",
@@ -226,8 +227,8 @@
           "trackCounts": {
             "主会论文": 12
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 7,
+          "deltaPp": 0.35
         },
         {
           "name": "生物特征身份认证",
@@ -246,8 +247,8 @@
           "trackCounts": {
             "主会论文": 5
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 4,
+          "deltaPp": 0.05
         },
         {
           "name": "音乐理解与音频识别",
@@ -266,10 +267,12 @@
           "trackCounts": {
             "主会论文": 3
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 2,
+          "deltaPp": 0.07
         }
-      ]
+      ],
+      "prevCount": 236,
+      "deltaPp": -0.68
     },
     {
       "name": "具身与沉浸式多媒体",
@@ -439,8 +442,8 @@
           "trackCounts": {
             "主会论文": 43
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 39,
+          "deltaPp": 0.05
         },
         {
           "name": "缺失与不均衡模态学习",
@@ -449,8 +452,8 @@
           "trackCounts": {
             "主会论文": 18
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 17,
+          "deltaPp": -0.04
         },
         {
           "name": "多传感器与多光谱图像融合",
@@ -459,8 +462,8 @@
           "trackCounts": {
             "主会论文": 14
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 12,
+          "deltaPp": 0.08
         },
         {
           "name": "视觉表征与自监督学习",
@@ -469,8 +472,8 @@
           "trackCounts": {
             "主会论文": 14
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 27,
+          "deltaPp": -1.23
         },
         {
           "name": "跨模态对齐与表征融合",
@@ -479,8 +482,8 @@
           "trackCounts": {
             "主会论文": 9
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 11,
+          "deltaPp": -0.24
         },
         {
           "name": "视听场景分析与声源分离",
@@ -489,10 +492,12 @@
           "trackCounts": {
             "主会论文": 5
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 8,
+          "deltaPp": -0.3
         }
-      ]
+      ],
+      "prevCount": 114,
+      "deltaPp": -1.67
     },
     {
       "name": "多媒体检索与推荐",
@@ -510,8 +515,8 @@
           "trackCounts": {
             "主会论文": 24
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 15,
+          "deltaPp": 0.62
         },
         {
           "name": "跨模态图文检索与组合检索",
@@ -520,8 +525,8 @@
           "trackCounts": {
             "主会论文": 16
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 24,
+          "deltaPp": -0.81
         },
         {
           "name": "行人检索与重识别",
@@ -530,8 +535,8 @@
           "trackCounts": {
             "主会论文": 16
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 13,
+          "deltaPp": 0.15
         },
         {
           "name": "视频、音频检索与时刻定位",
@@ -540,8 +545,8 @@
           "trackCounts": {
             "主会论文": 11
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 20,
+          "deltaPp": -0.86
         },
         {
           "name": "跨模态哈希与二值检索",
@@ -550,8 +555,8 @@
           "trackCounts": {
             "主会论文": 9
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 6,
+          "deltaPp": 0.2
         },
         {
           "name": "序列推荐、点击率与用户行为预测",
@@ -560,8 +565,8 @@
           "trackCounts": {
             "主会论文": 3
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": 0.15
         },
         {
           "name": "跨视角地理定位",
@@ -570,10 +575,12 @@
           "trackCounts": {
             "主会论文": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": -0.01
         }
-      ]
+      ],
+      "prevCount": 83,
+      "deltaPp": -0.82
     },
     {
       "name": "多媒体与语言",
@@ -703,8 +710,8 @@
           "trackCounts": {
             "主会论文": 30
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 39,
+          "deltaPp": -0.99
         },
         {
           "name": "脑信号解码与生理感知",
@@ -713,8 +720,8 @@
           "trackCounts": {
             "主会论文": 9
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 6,
+          "deltaPp": 0.2
         },
         {
           "name": "社会行为与心理健康",
@@ -723,10 +730,12 @@
           "trackCounts": {
             "主会论文": 2
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 2,
+          "deltaPp": -0.01
         }
-      ]
+      ],
+      "prevCount": 47,
+      "deltaPp": -0.81
     },
     {
       "name": "交互与体验质量",
@@ -744,8 +753,8 @@
           "trackCounts": {
             "主会论文": 14
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 16,
+          "deltaPp": -0.27
         },
         {
           "name": "视线、视觉显著性与注意预测",
@@ -754,8 +763,8 @@
           "trackCounts": {
             "主会论文": 7
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 2,
+          "deltaPp": 0.39
         },
         {
           "name": "图形界面智能体",
@@ -774,10 +783,12 @@
           "trackCounts": {
             "主会论文": 4
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 2,
+          "deltaPp": 0.15
         }
-      ]
+      ],
+      "prevCount": 23,
+      "deltaPp": 0.4
     },
     {
       "name": "传输与分发",
@@ -795,8 +806,8 @@
           "trackCounts": {
             "主会论文": 15
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 10,
+          "deltaPp": 0.33
         },
         {
           "name": "学习式图像、视频与点云编码",
@@ -805,10 +816,12 @@
           "trackCounts": {
             "主会论文": 7
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 10,
+          "deltaPp": -0.31
         }
-      ]
+      ],
+      "prevCount": 20,
+      "deltaPp": 0.02
     },
     {
       "name": "多媒体可解释性",
@@ -898,8 +911,8 @@
           "trackCounts": {
             "主会论文": 6
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": 0.39
         },
         {
           "name": "铭文、古文字与书法分析",
@@ -908,8 +921,8 @@
           "trackCounts": {
             "主会论文": 5
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": 0.31
         },
         {
           "name": "文化遗产数字化与艺术分析",
@@ -918,10 +931,12 @@
           "trackCounts": {
             "主会论文": 2
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 3,
+          "deltaPp": -0.1
         }
-      ]
+      ],
+      "prevCount": 5,
+      "deltaPp": 0.61
     },
     {
       "name": "摘要、分析与叙事",
@@ -939,8 +954,8 @@
           "trackCounts": {
             "主会论文": 5
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": 0.31
         },
         {
           "name": "视觉叙事与故事生成",
@@ -949,10 +964,12 @@
           "trackCounts": {
             "主会论文": 3
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 3,
+          "deltaPp": -0.02
         }
-      ]
+      ],
+      "prevCount": 4,
+      "deltaPp": 0.29
     },
     {
       "name": "数据系统管理与索引",
@@ -970,8 +987,8 @@
           "trackCounts": {
             "主会论文": 4
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 4,
+          "deltaPp": -0.03
         },
         {
           "name": "多媒体索引与查询系统",
@@ -983,7 +1000,9 @@
           "prevCount": null,
           "deltaPp": null
         }
-      ]
+      ],
+      "prevCount": 4,
+      "deltaPp": 0.13
     }
   ],
   "papers": [

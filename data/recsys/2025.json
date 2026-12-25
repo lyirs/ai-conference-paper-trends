@@ -1,6 +1,7 @@
 {
   "venue": "RecSys",
   "year": 2025,
+  "compareYear": 2024,
   "title": "RecSys 2025",
   "fullPaperSubmissions": 261,
   "subtopicCount": 16,
@@ -27,8 +28,8 @@
         "Main": 48
       },
       "sharePct": 58.54,
-      "prevCount": null,
-      "deltaPp": null,
+      "prevCount": 64,
+      "deltaPp": -7.44,
       "subtopics": [
         {
           "name": "User Preference & Personalization Modeling",
@@ -37,8 +38,8 @@
           "trackCounts": {
             "Main": 13
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 7,
+          "deltaPp": 8.64
         },
         {
           "name": "Generative & Language Model Recommendation",
@@ -47,8 +48,8 @@
           "trackCounts": {
             "Main": 11
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 11,
+          "deltaPp": 2.07
         },
         {
           "name": "Cross-Domain & Cold-Start Recommendation",
@@ -57,8 +58,8 @@
           "trackCounts": {
             "Main": 7
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 7,
+          "deltaPp": 1.32
         },
         {
           "name": "Collaborative Filtering & Graph Recommendation",
@@ -67,8 +68,8 @@
           "trackCounts": {
             "Main": 6
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 8,
+          "deltaPp": -0.93
         },
         {
           "name": "Fairness, Debiasing & Evaluation in Recommendation",
@@ -87,8 +88,8 @@
           "trackCounts": {
             "Main": 3
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 13,
+          "deltaPp": -9.74
         },
         {
           "name": "Candidate Retrieval & Ranking for Recommendation",
@@ -97,8 +98,8 @@
           "trackCounts": {
             "Main": 2
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 13,
+          "deltaPp": -10.96
         },
         {
           "name": "Multimodal Recommendation",
@@ -107,8 +108,8 @@
           "trackCounts": {
             "Main": 2
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 5,
+          "deltaPp": -2.72
         }
       ]
     },
@@ -120,8 +121,8 @@
         "Main": 18
       },
       "sharePct": 21.95,
-      "prevCount": null,
-      "deltaPp": null,
+      "prevCount": 13,
+      "deltaPp": 8.55,
       "subtopics": [
         {
           "name": "User Preference & Personalization Modeling",
@@ -130,8 +131,8 @@
           "trackCounts": {
             "Main": 11
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 4,
+          "deltaPp": 9.29
         },
         {
           "name": "Conversational & Interactive Recommendation",
@@ -140,8 +141,8 @@
           "trackCounts": {
             "Main": 2
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 4,
+          "deltaPp": -1.68
         },
         {
           "name": "Fairness, Debiasing & Evaluation in Recommendation",
@@ -160,8 +161,8 @@
           "trackCounts": {
             "Main": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 2,
+          "deltaPp": -0.84
         },
         {
           "name": "Multimodal Recommendation",
@@ -180,8 +181,8 @@
           "trackCounts": {
             "Main": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": 0.19
         }
       ]
     },
@@ -193,8 +194,8 @@
         "Main": 16
       },
       "sharePct": 19.51,
-      "prevCount": null,
-      "deltaPp": null,
+      "prevCount": 20,
+      "deltaPp": -1.11,
       "subtopics": [
         {
           "name": "Fairness, Debiasing & Evaluation in Recommendation",
@@ -203,8 +204,8 @@
           "trackCounts": {
             "Main": 15
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 19,
+          "deltaPp": -1.29
         },
         {
           "name": "User Preference & Personalization Modeling",

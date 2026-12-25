@@ -1,6 +1,7 @@
 {
   "venue": "ICCV",
   "year": 2025,
+  "compareYear": 2023,
   "title": "ICCV 2025",
   "totalSubmissions": 11239,
   "subtopicCount": 338,
@@ -28,8 +29,8 @@
         "Main": 377
       },
       "sharePct": 13.96,
-      "prevCount": null,
-      "deltaPp": null,
+      "prevCount": 142,
+      "deltaPp": 7.37,
       "subtopics": [
         {
           "name": "Image Synthesis & Editing",
@@ -38,8 +39,8 @@
           "trackCounts": {
             "Main": 188
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 52,
+          "deltaPp": 4.55
         },
         {
           "name": "Video Generation & Editing",
@@ -48,8 +49,8 @@
           "trackCounts": {
             "Main": 95
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 8,
+          "deltaPp": 3.15
         },
         {
           "name": "Image & Video Editing",
@@ -58,8 +59,8 @@
           "trackCounts": {
             "Main": 43
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 15,
+          "deltaPp": 0.9
         },
         {
           "name": "Efficient Inference & Model Serving",
@@ -68,8 +69,8 @@
           "trackCounts": {
             "Main": 15
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 2,
+          "deltaPp": 0.46
         },
         {
           "name": "Diffusion & Flow Matching Training",
@@ -78,8 +79,8 @@
           "trackCounts": {
             "Main": 13
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 2,
+          "deltaPp": 0.39
         },
         {
           "name": "Multimodal Content Understanding & Generation",
@@ -108,8 +109,8 @@
           "trackCounts": {
             "Main": 2
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 3,
+          "deltaPp": -0.07
         },
         {
           "name": "Image Restoration, Enhancement & Computational Imaging",
@@ -118,8 +119,8 @@
           "trackCounts": {
             "Main": 2
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 8,
+          "deltaPp": -0.3
         },
         {
           "name": "Vector Graphics, Fonts & Typography",
@@ -138,8 +139,8 @@
           "trackCounts": {
             "Main": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 6,
+          "deltaPp": -0.24
         },
         {
           "name": "Human Motion Modeling & Human–Object Interaction",
@@ -148,8 +149,8 @@
           "trackCounts": {
             "Main": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": -0.01
         },
         {
           "name": "Multimedia Coding & Streaming",
@@ -158,8 +159,8 @@
           "trackCounts": {
             "Main": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 2,
+          "deltaPp": -0.06
         },
         {
           "name": "Multimodal Captioning & Visual Storytelling",
@@ -231,8 +232,8 @@
         "Main": 299
       },
       "sharePct": 11.07,
-      "prevCount": null,
-      "deltaPp": null,
+      "prevCount": 179,
+      "deltaPp": 2.77,
       "subtopics": [
         {
           "name": "Neural Rendering & Novel View Synthesis",
@@ -241,8 +242,8 @@
           "trackCounts": {
             "Main": 113
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 47,
+          "deltaPp": 2
         },
         {
           "name": "3D & Dynamic Scene Reconstruction",
@@ -251,8 +252,8 @@
           "trackCounts": {
             "Main": 108
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 36,
+          "deltaPp": 2.33
         },
         {
           "name": "Camera Localization, Geometric Matching & SLAM",
@@ -261,8 +262,8 @@
           "trackCounts": {
             "Main": 32
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 11,
+          "deltaPp": 0.67
         },
         {
           "name": "Object Detection & Visual Localization",
@@ -271,8 +272,8 @@
           "trackCounts": {
             "Main": 13
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 25,
+          "deltaPp": -0.68
         },
         {
           "name": "Object Tracking & Motion Estimation",
@@ -281,8 +282,8 @@
           "trackCounts": {
             "Main": 5
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 7,
+          "deltaPp": -0.14
         },
         {
           "name": "Depth Estimation & 3D Perception",
@@ -291,8 +292,8 @@
           "trackCounts": {
             "Main": 3
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 11,
+          "deltaPp": -0.4
         },
         {
           "name": "Image & Video Segmentation",
@@ -301,8 +302,8 @@
           "trackCounts": {
             "Main": 3
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 14,
+          "deltaPp": -0.54
         },
         {
           "name": "Multimedia Coding & Streaming",
@@ -341,8 +342,8 @@
           "trackCounts": {
             "Main": 2
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 2,
+          "deltaPp": -0.02
         },
         {
           "name": "Representation & Self-Supervised Learning",
@@ -361,8 +362,8 @@
           "trackCounts": {
             "Main": 2
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": 0.03
         },
         {
           "name": "World Models & Physical Dynamics Simulation",
@@ -381,8 +382,8 @@
           "trackCounts": {
             "Main": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 2,
+          "deltaPp": -0.06
         },
         {
           "name": "Diffusion & Flow Matching Training",
@@ -411,8 +412,8 @@
           "trackCounts": {
             "Main": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 2,
+          "deltaPp": -0.06
         },
         {
           "name": "Multimodal Knowledge Graphs & Retrieval-Augmented Reasoning",
@@ -431,8 +432,8 @@
           "trackCounts": {
             "Main": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 3,
+          "deltaPp": -0.1
         }
       ]
     },
@@ -993,8 +994,8 @@
         "Main": 106
       },
       "sharePct": 3.92,
-      "prevCount": null,
-      "deltaPp": null,
+      "prevCount": 123,
+      "deltaPp": -1.78,
       "subtopics": [
         {
           "name": "Transfer Learning & Domain Adaptation",
@@ -1003,8 +1004,8 @@
           "trackCounts": {
             "Main": 44
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 49,
+          "deltaPp": -0.64
         },
         {
           "name": "Continual & Incremental Learning",
@@ -1013,8 +1014,8 @@
           "trackCounts": {
             "Main": 28
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 34,
+          "deltaPp": -0.54
         },
         {
           "name": "Parameter-Efficient Fine-Tuning",
@@ -1023,8 +1024,8 @@
           "trackCounts": {
             "Main": 21
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 7,
+          "deltaPp": 0.45
         },
         {
           "name": "Federated & Distributed Learning",
@@ -1033,8 +1034,8 @@
           "trackCounts": {
             "Main": 7
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 2,
+          "deltaPp": 0.17
         },
         {
           "name": "Visual Robustness, Open-Set Recognition & Anomaly Detection",
@@ -1043,8 +1044,8 @@
           "trackCounts": {
             "Main": 3
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 3,
+          "deltaPp": -0.03
         },
         {
           "name": "Cross-Modal Alignment & Fusion",
@@ -1053,8 +1054,8 @@
           "trackCounts": {
             "Main": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": -0.01
         },
         {
           "name": "Model Compression, Quantization & Pruning",
@@ -1063,8 +1064,8 @@
           "trackCounts": {
             "Main": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 2,
+          "deltaPp": -0.06
         },
         {
           "name": "Multimodal Foundation Models",
@@ -1073,8 +1074,8 @@
           "trackCounts": {
             "Main": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": -0.01
         }
       ]
     },
@@ -1086,8 +1087,8 @@
         "Main": 102
       },
       "sharePct": 3.78,
-      "prevCount": null,
-      "deltaPp": null,
+      "prevCount": 81,
+      "deltaPp": 0.02,
       "subtopics": [
         {
           "name": "Image & Video Segmentation",
@@ -1096,8 +1097,8 @@
           "trackCounts": {
             "Main": 73
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 47,
+          "deltaPp": 0.52
         },
         {
           "name": "Referring Expressions & Visual Grounding",
@@ -1106,8 +1107,8 @@
           "trackCounts": {
             "Main": 10
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 3,
+          "deltaPp": 0.23
         },
         {
           "name": "Transfer Learning & Domain Adaptation",
@@ -1116,8 +1117,8 @@
           "trackCounts": {
             "Main": 5
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 5,
+          "deltaPp": -0.05
         },
         {
           "name": "3D & Dynamic Scene Reconstruction",
@@ -1126,8 +1127,8 @@
           "trackCounts": {
             "Main": 3
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 2,
+          "deltaPp": 0.02
         },
         {
           "name": "Cross-Modal Alignment & Fusion",
@@ -1136,8 +1137,8 @@
           "trackCounts": {
             "Main": 2
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 2,
+          "deltaPp": -0.02
         },
         {
           "name": "Audiovisual Scene Analysis & Source Separation",
@@ -1146,8 +1147,8 @@
           "trackCounts": {
             "Main": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": -0.01
         },
         {
           "name": "Continual & Incremental Learning",
@@ -1156,8 +1157,8 @@
           "trackCounts": {
             "Main": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": -0.01
         },
         {
           "name": "Diffusion & Flow Matching Training",
@@ -1196,8 +1197,8 @@
           "trackCounts": {
             "Main": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": -0.01
         },
         {
           "name": "Multimodal Spatial & Temporal Reasoning",
@@ -1342,8 +1343,8 @@
         "Main": 93
       },
       "sharePct": 3.44,
-      "prevCount": null,
-      "deltaPp": null,
+      "prevCount": 31,
+      "deltaPp": 2.01,
       "subtopics": [
         {
           "name": "Video-Language Modeling & Long Video Understanding",
@@ -1352,8 +1353,8 @@
           "trackCounts": {
             "Main": 36
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": 1.29
         },
         {
           "name": "Video Understanding & Action Recognition",
@@ -1362,8 +1363,8 @@
           "trackCounts": {
             "Main": 23
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 21,
+          "deltaPp": -0.12
         },
         {
           "name": "Video Retrieval & Moment Localization",
@@ -1382,8 +1383,8 @@
           "trackCounts": {
             "Main": 4
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 2,
+          "deltaPp": 0.06
         },
         {
           "name": "Image & Video Segmentation",
@@ -1422,8 +1423,8 @@
           "trackCounts": {
             "Main": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 2,
+          "deltaPp": -0.06
         },
         {
           "name": "Image Synthesis & Editing",
@@ -1495,8 +1496,8 @@
         "Main": 89
       },
       "sharePct": 3.3,
-      "prevCount": null,
-      "deltaPp": null,
+      "prevCount": 63,
+      "deltaPp": 0.37,
       "subtopics": [
         {
           "name": "Model Compression, Quantization & Pruning",
@@ -1505,8 +1506,8 @@
           "trackCounts": {
             "Main": 60
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 29,
+          "deltaPp": 0.88
         },
         {
           "name": "Efficient Models & Neural Architectures",
@@ -1515,8 +1516,8 @@
           "trackCounts": {
             "Main": 8
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 10,
+          "deltaPp": -0.17
         },
         {
           "name": "Efficient Inference & Model Serving",
@@ -1535,8 +1536,8 @@
           "trackCounts": {
             "Main": 5
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 4,
+          "deltaPp": 0
         },
         {
           "name": "Datasets, Corpora & Data Governance",
@@ -1545,8 +1546,8 @@
           "trackCounts": {
             "Main": 3
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 2,
+          "deltaPp": 0.02
         },
         {
           "name": "Parameter-Efficient Fine-Tuning",
@@ -1555,8 +1556,8 @@
           "trackCounts": {
             "Main": 3
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 2,
+          "deltaPp": 0.02
         },
         {
           "name": "Federated & Distributed Learning",
@@ -1565,8 +1566,8 @@
           "trackCounts": {
             "Main": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 2,
+          "deltaPp": -0.06
         },
         {
           "name": "Image & Video Segmentation",
@@ -1575,8 +1576,8 @@
           "trackCounts": {
             "Main": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": -0.01
         },
         {
           "name": "Image Synthesis & Editing",
@@ -1585,8 +1586,8 @@
           "trackCounts": {
             "Main": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": -0.01
         },
         {
           "name": "Multi-View Clustering & Graph Representation Learning",
@@ -1791,8 +1792,8 @@
         "Main": 77
       },
       "sharePct": 2.85,
-      "prevCount": null,
-      "deltaPp": null,
+      "prevCount": 53,
+      "deltaPp": 0.39,
       "subtopics": [
         {
           "name": "Model & Agent Security",
@@ -1801,8 +1802,8 @@
           "trackCounts": {
             "Main": 59
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 50,
+          "deltaPp": -0.13
         },
         {
           "name": "Content Authentication, Watermarking & Provenance",
@@ -1811,8 +1812,8 @@
           "trackCounts": {
             "Main": 13
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": 0.43
         },
         {
           "name": "Visual Robustness, Open-Set Recognition & Anomaly Detection",
@@ -1864,8 +1865,8 @@
         "Main": 75
       },
       "sharePct": 2.78,
-      "prevCount": null,
-      "deltaPp": null,
+      "prevCount": 41,
+      "deltaPp": 0.88,
       "subtopics": [
         {
           "name": "Medical Imaging & Computational Pathology",
@@ -1874,8 +1875,8 @@
           "trackCounts": {
             "Main": 65
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 31,
+          "deltaPp": 0.97
         },
         {
           "name": "Physiological Signals & Brain Computing",
@@ -1914,8 +1915,8 @@
           "trackCounts": {
             "Main": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": -0.01
         },
         {
           "name": "Image Synthesis & Editing",
@@ -1947,8 +1948,8 @@
         "Main": 74
       },
       "sharePct": 2.74,
-      "prevCount": null,
-      "deltaPp": null,
+      "prevCount": 40,
+      "deltaPp": 0.88,
       "subtopics": [
         {
           "name": "Image & Video Segmentation",
@@ -1957,8 +1958,8 @@
           "trackCounts": {
             "Main": 31
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 8,
+          "deltaPp": 0.78
         },
         {
           "name": "Multimodal Spatial & Temporal Reasoning",
@@ -1977,8 +1978,8 @@
           "trackCounts": {
             "Main": 17
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 5,
+          "deltaPp": 0.4
         },
         {
           "name": "Referring Expressions & Visual Grounding",
@@ -1987,8 +1988,8 @@
           "trackCounts": {
             "Main": 3
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": 0.06
         },
         {
           "name": "3D Scene & Asset Generation",
@@ -2007,8 +2008,8 @@
           "trackCounts": {
             "Main": 2
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 6,
+          "deltaPp": -0.2
         },
         {
           "name": "Embodied Navigation & Localization",
@@ -2027,8 +2028,8 @@
           "trackCounts": {
             "Main": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": -0.01
         }
       ]
     },
@@ -2040,8 +2041,8 @@
         "Main": 72
       },
       "sharePct": 2.67,
-      "prevCount": null,
-      "deltaPp": null,
+      "prevCount": 27,
+      "deltaPp": 1.41,
       "subtopics": [
         {
           "name": "3D Scene & Asset Generation",
@@ -2050,8 +2051,8 @@
           "trackCounts": {
             "Main": 42
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 2,
+          "deltaPp": 1.46
         },
         {
           "name": "Geometry Processing & Computational Design",
@@ -2070,8 +2071,8 @@
           "trackCounts": {
             "Main": 6
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 3,
+          "deltaPp": 0.08
         },
         {
           "name": "Garment Modeling, Style Synthesis & Virtual Try-On",
@@ -2090,8 +2091,8 @@
           "trackCounts": {
             "Main": 2
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": 0.03
         },
         {
           "name": "Video Generation & Editing",
@@ -2110,8 +2111,8 @@
           "trackCounts": {
             "Main": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": -0.01
         },
         {
           "name": "Human Pose & Biometric Perception",
@@ -2130,8 +2131,8 @@
           "trackCounts": {
             "Main": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": -0.01
         },
         {
           "name": "Multimodal Spatial & Temporal Reasoning",
@@ -2160,8 +2161,8 @@
           "trackCounts": {
             "Main": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": -0.01
         }
       ]
     },
@@ -2173,8 +2174,8 @@
         "Main": 69
       },
       "sharePct": 2.55,
-      "prevCount": null,
-      "deltaPp": null,
+      "prevCount": 69,
+      "deltaPp": -0.65,
       "subtopics": [
         {
           "name": "Depth Estimation & 3D Perception",
@@ -2183,8 +2184,8 @@
           "trackCounts": {
             "Main": 33
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 16,
+          "deltaPp": 0.48
         },
         {
           "name": "Object Detection & Visual Localization",
@@ -2193,8 +2194,8 @@
           "trackCounts": {
             "Main": 12
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 3,
+          "deltaPp": 0.31
         },
         {
           "name": "3D & Dynamic Scene Reconstruction",
@@ -2203,8 +2204,8 @@
           "trackCounts": {
             "Main": 5
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 8,
+          "deltaPp": -0.19
         },
         {
           "name": "Human Pose & Biometric Perception",
@@ -2213,8 +2214,8 @@
           "trackCounts": {
             "Main": 4
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 12,
+          "deltaPp": -0.41
         },
         {
           "name": "Image & Video Segmentation",
@@ -2223,8 +2224,8 @@
           "trackCounts": {
             "Main": 3
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 4,
+          "deltaPp": -0.07
         },
         {
           "name": "3D Scene & Asset Generation",
@@ -2233,8 +2234,8 @@
           "trackCounts": {
             "Main": 2
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 8,
+          "deltaPp": -0.3
         },
         {
           "name": "Garment Modeling, Style Synthesis & Virtual Try-On",
@@ -2273,8 +2274,8 @@
           "trackCounts": {
             "Main": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 4,
+          "deltaPp": -0.15
         },
         {
           "name": "Image Restoration, Enhancement & Computational Imaging",
@@ -2293,8 +2294,8 @@
           "trackCounts": {
             "Main": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 3,
+          "deltaPp": -0.1
         },
         {
           "name": "Object Tracking & Motion Estimation",
@@ -2326,8 +2327,8 @@
         "Main": 61
       },
       "sharePct": 2.26,
-      "prevCount": null,
-      "deltaPp": null,
+      "prevCount": 32,
+      "deltaPp": 0.77,
       "subtopics": [
         {
           "name": "Cross-Modal Alignment & Fusion",
@@ -2336,8 +2337,8 @@
           "trackCounts": {
             "Main": 39
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 8,
+          "deltaPp": 1.07
         },
         {
           "name": "Audiovisual Scene Analysis & Source Separation",
@@ -2346,8 +2347,8 @@
           "trackCounts": {
             "Main": 15
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 2,
+          "deltaPp": 0.46
         },
         {
           "name": "Multimodal Foundation Models",
@@ -2356,8 +2357,8 @@
           "trackCounts": {
             "Main": 4
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 6,
+          "deltaPp": -0.13
         },
         {
           "name": "Federated & Distributed Learning",
@@ -2442,8 +2443,8 @@
         "Main": 47
       },
       "sharePct": 1.74,
-      "prevCount": null,
-      "deltaPp": null,
+      "prevCount": 13,
+      "deltaPp": 1.14,
       "subtopics": [
         {
           "name": "Robot Manipulation & Whole-Body Control",
@@ -2452,8 +2453,8 @@
           "trackCounts": {
             "Main": 40
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 2,
+          "deltaPp": 1.39
         },
         {
           "name": "World Models & Physical Dynamics Simulation",
@@ -2492,8 +2493,8 @@
           "trackCounts": {
             "Main": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 2,
+          "deltaPp": -0.06
         },
         {
           "name": "Video-Language Modeling & Long Video Understanding",
@@ -2525,8 +2526,8 @@
         "Main": 47
       },
       "sharePct": 1.74,
-      "prevCount": null,
-      "deltaPp": null,
+      "prevCount": 15,
+      "deltaPp": 1.04,
       "subtopics": [
         {
           "name": "Embodied Navigation & Localization",
@@ -2535,8 +2536,8 @@
           "trackCounts": {
             "Main": 18
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 11,
+          "deltaPp": 0.16
         },
         {
           "name": "Tool Use & Function Calling",
@@ -2605,8 +2606,8 @@
           "trackCounts": {
             "Main": 2
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 3,
+          "deltaPp": -0.07
         },
         {
           "name": "3D & Dynamic Scene Reconstruction",
@@ -2645,8 +2646,8 @@
           "trackCounts": {
             "Main": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": -0.01
         },
         {
           "name": "Neural Rendering & Novel View Synthesis",
@@ -2668,8 +2669,8 @@
         "Main": 44
       },
       "sharePct": 1.63,
-      "prevCount": null,
-      "deltaPp": null,
+      "prevCount": 80,
+      "deltaPp": -2.08,
       "subtopics": [
         {
           "name": "Representation & Self-Supervised Learning",
@@ -2678,8 +2679,8 @@
           "trackCounts": {
             "Main": 12
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 18,
+          "deltaPp": -0.39
         },
         {
           "name": "Federated & Distributed Learning",
@@ -2688,8 +2689,8 @@
           "trackCounts": {
             "Main": 11
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": 0.36
         },
         {
           "name": "Privacy-Preserving Learning & Machine Unlearning",
@@ -2708,8 +2709,8 @@
           "trackCounts": {
             "Main": 3
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 3,
+          "deltaPp": -0.03
         },
         {
           "name": "Transfer Learning & Domain Adaptation",
@@ -2718,8 +2719,8 @@
           "trackCounts": {
             "Main": 3
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 15,
+          "deltaPp": -0.58
         },
         {
           "name": "Efficient Models & Neural Architectures",
@@ -2728,8 +2729,8 @@
           "trackCounts": {
             "Main": 2
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": 0.03
         },
         {
           "name": "Visual Recognition & Image Classification",
@@ -2748,8 +2749,8 @@
           "trackCounts": {
             "Main": 2
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 10,
+          "deltaPp": -0.39
         },
         {
           "name": "Content Authentication, Watermarking & Provenance",
@@ -2778,8 +2779,8 @@
           "trackCounts": {
             "Main": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": -0.01
         },
         {
           "name": "Interpretability & Mechanistic Analysis",
@@ -2801,8 +2802,8 @@
         "Main": 41
       },
       "sharePct": 1.52,
-      "prevCount": null,
-      "deltaPp": null,
+      "prevCount": 40,
+      "deltaPp": -0.34,
       "subtopics": [
         {
           "name": "Cross-Modal Alignment & Fusion",
@@ -2811,8 +2812,8 @@
           "trackCounts": {
             "Main": 15
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": 0.51
         },
         {
           "name": "Image Restoration, Enhancement & Computational Imaging",
@@ -2821,8 +2822,8 @@
           "trackCounts": {
             "Main": 15
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 21,
+          "deltaPp": -0.42
         },
         {
           "name": "3D & Dynamic Scene Reconstruction",
@@ -2831,8 +2832,8 @@
           "trackCounts": {
             "Main": 3
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 3,
+          "deltaPp": -0.03
         },
         {
           "name": "Object Tracking & Motion Estimation",
@@ -2841,8 +2842,8 @@
           "trackCounts": {
             "Main": 2
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 2,
+          "deltaPp": -0.02
         },
         {
           "name": "Depth Estimation & 3D Perception",
@@ -2861,8 +2862,8 @@
           "trackCounts": {
             "Main": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 2,
+          "deltaPp": -0.06
         },
         {
           "name": "Multimedia Coding & Streaming",
@@ -2871,8 +2872,8 @@
           "trackCounts": {
             "Main": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 3,
+          "deltaPp": -0.1
         },
         {
           "name": "Preference Learning & Value Alignment",
@@ -2914,8 +2915,8 @@
         "Main": 39
       },
       "sharePct": 1.44,
-      "prevCount": null,
-      "deltaPp": null,
+      "prevCount": 43,
+      "deltaPp": -0.55,
       "subtopics": [
         {
           "name": "Content Authentication, Watermarking & Provenance",
@@ -2934,8 +2935,8 @@
           "trackCounts": {
             "Main": 12
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 8,
+          "deltaPp": 0.07
         },
         {
           "name": "Algorithmic Fairness & Societal Impact",
@@ -2944,8 +2945,8 @@
           "trackCounts": {
             "Main": 3
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 2,
+          "deltaPp": 0.02
         },
         {
           "name": "Image Synthesis & Editing",
@@ -2954,8 +2955,8 @@
           "trackCounts": {
             "Main": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 3,
+          "deltaPp": -0.1
         },
         {
           "name": "Parameter-Efficient Fine-Tuning",
@@ -2964,8 +2965,8 @@
           "trackCounts": {
             "Main": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": -0.01
         }
       ]
     },
@@ -2977,8 +2978,8 @@
         "Main": 38
       },
       "sharePct": 1.41,
-      "prevCount": null,
-      "deltaPp": null,
+      "prevCount": 57,
+      "deltaPp": -1.24,
       "subtopics": [
         {
           "name": "Benchmarks & Evaluation Metrics",
@@ -2987,8 +2988,8 @@
           "trackCounts": {
             "Main": 16
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 14,
+          "deltaPp": -0.06
         },
         {
           "name": "Datasets, Corpora & Data Governance",
@@ -3007,8 +3008,8 @@
           "trackCounts": {
             "Main": 3
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 2,
+          "deltaPp": 0.02
         },
         {
           "name": "Multimodal Foundation Models",
@@ -3017,8 +3018,8 @@
           "trackCounts": {
             "Main": 2
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 3,
+          "deltaPp": -0.07
         },
         {
           "name": "Efficient Inference & Model Serving",
@@ -3050,8 +3051,8 @@
         "Main": 34
       },
       "sharePct": 1.26,
-      "prevCount": null,
-      "deltaPp": null,
+      "prevCount": 12,
+      "deltaPp": 0.7,
       "subtopics": [
         {
           "name": "Climate Science & Earth Observation",
@@ -3060,8 +3061,8 @@
           "trackCounts": {
             "Main": 15
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 2,
+          "deltaPp": 0.46
         },
         {
           "name": "Object Detection & Visual Localization",
@@ -3070,8 +3071,8 @@
           "trackCounts": {
             "Main": 8
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 2,
+          "deltaPp": 0.2
         },
         {
           "name": "Cross-Modal Alignment & Fusion",
@@ -3080,8 +3081,8 @@
           "trackCounts": {
             "Main": 2
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 2,
+          "deltaPp": -0.02
         },
         {
           "name": "3D & Dynamic Scene Reconstruction",
@@ -3130,8 +3131,8 @@
           "trackCounts": {
             "Main": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 3,
+          "deltaPp": -0.1
         },
         {
           "name": "Multimodal Content Understanding & Generation",
@@ -3170,8 +3171,8 @@
           "trackCounts": {
             "Main": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": -0.01
         }
       ]
     },
@@ -3326,8 +3327,8 @@
         "Main": 21
       },
       "sharePct": 0.78,
-      "prevCount": null,
-      "deltaPp": null,
+      "prevCount": 40,
+      "deltaPp": -1.08,
       "subtopics": [
         {
           "name": "Representation & Self-Supervised Learning",
@@ -3336,8 +3337,8 @@
           "trackCounts": {
             "Main": 12
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 6,
+          "deltaPp": 0.17
         },
         {
           "name": "Cross-Modal Alignment & Fusion",
@@ -3346,8 +3347,8 @@
           "trackCounts": {
             "Main": 4
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 2,
+          "deltaPp": 0.06
         },
         {
           "name": "Multi-View Clustering & Graph Representation Learning",
@@ -3356,8 +3357,8 @@
           "trackCounts": {
             "Main": 3
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": 0.06
         },
         {
           "name": "Content Authentication, Watermarking & Provenance",
@@ -3389,8 +3390,8 @@
         "Main": 20
       },
       "sharePct": 0.74,
-      "prevCount": null,
-      "deltaPp": null,
+      "prevCount": 48,
+      "deltaPp": -1.49,
       "subtopics": [
         {
           "name": "Efficient Models & Neural Architectures",
@@ -3399,8 +3400,8 @@
           "trackCounts": {
             "Main": 9
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 21,
+          "deltaPp": -0.64
         },
         {
           "name": "Preference Learning & Value Alignment",
@@ -3439,8 +3440,8 @@
           "trackCounts": {
             "Main": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": -0.01
         },
         {
           "name": "Neural Rendering & Novel View Synthesis",
@@ -3459,8 +3460,8 @@
           "trackCounts": {
             "Main": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 2,
+          "deltaPp": -0.06
         },
         {
           "name": "Representation & Self-Supervised Learning",
@@ -3482,8 +3483,8 @@
         "Main": 20
       },
       "sharePct": 0.74,
-      "prevCount": null,
-      "deltaPp": null,
+      "prevCount": 13,
+      "deltaPp": 0.14,
       "subtopics": [
         {
           "name": "Document, Chart & Scene Text Understanding",
@@ -3492,8 +3493,8 @@
           "trackCounts": {
             "Main": 13
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 8,
+          "deltaPp": 0.11
         },
         {
           "name": "Image Synthesis & Editing",
@@ -3502,8 +3503,8 @@
           "trackCounts": {
             "Main": 3
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": 0.06
         },
         {
           "name": "Image & Video Segmentation",
@@ -3522,8 +3523,8 @@
           "trackCounts": {
             "Main": 2
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": 0.03
         }
       ]
     },
@@ -3535,8 +3536,8 @@
         "Main": 17
       },
       "sharePct": 0.63,
-      "prevCount": null,
-      "deltaPp": null,
+      "prevCount": 23,
+      "deltaPp": -0.44,
       "subtopics": [
         {
           "name": "Interpretability & Mechanistic Analysis",
@@ -3545,8 +3546,8 @@
           "trackCounts": {
             "Main": 12
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 11,
+          "deltaPp": -0.07
         },
         {
           "name": "Visual Recognition & Image Classification",
@@ -3555,8 +3556,8 @@
           "trackCounts": {
             "Main": 2
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 2,
+          "deltaPp": -0.02
         },
         {
           "name": "Content Authentication, Watermarking & Provenance",
@@ -3565,8 +3566,8 @@
           "trackCounts": {
             "Main": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": -0.01
         },
         {
           "name": "Human Pose & Biometric Perception",
@@ -3585,8 +3586,8 @@
           "trackCounts": {
             "Main": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": -0.01
         }
       ]
     },
@@ -3598,8 +3599,8 @@
         "Main": 16
       },
       "sharePct": 0.59,
-      "prevCount": null,
-      "deltaPp": null,
+      "prevCount": 10,
+      "deltaPp": 0.13,
       "subtopics": [
         {
           "name": "Human Pose & Biometric Perception",
@@ -3608,8 +3609,8 @@
           "trackCounts": {
             "Main": 10
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 9,
+          "deltaPp": -0.05
         },
         {
           "name": "Privacy-Preserving Learning & Machine Unlearning",
@@ -3618,8 +3619,8 @@
           "trackCounts": {
             "Main": 2
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": 0.03
         },
         {
           "name": "Content Authentication, Watermarking & Provenance",
@@ -3671,8 +3672,8 @@
         "Main": 14
       },
       "sharePct": 0.52,
-      "prevCount": null,
-      "deltaPp": null,
+      "prevCount": 36,
+      "deltaPp": -1.15,
       "subtopics": [
         {
           "name": "Multimedia Coding & Streaming",
@@ -3681,8 +3682,8 @@
           "trackCounts": {
             "Main": 10
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": 0.32
         },
         {
           "name": "Visual Robustness, Open-Set Recognition & Anomaly Detection",
@@ -3691,8 +3692,8 @@
           "trackCounts": {
             "Main": 4
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 3,
+          "deltaPp": 0.01
         }
       ]
     },
@@ -3757,8 +3758,8 @@
         "Main": 3
       },
       "sharePct": 0.11,
-      "prevCount": null,
-      "deltaPp": null,
+      "prevCount": 12,
+      "deltaPp": -0.45,
       "subtopics": [
         {
           "name": "Multi-View Clustering & Graph Representation Learning",
@@ -3767,8 +3768,8 @@
           "trackCounts": {
             "Main": 2
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 2,
+          "deltaPp": -0.02
         },
         {
           "name": "Probabilistic Structure Learning",
@@ -3790,8 +3791,8 @@
         "Main": 3
       },
       "sharePct": 0.11,
-      "prevCount": null,
-      "deltaPp": null,
+      "prevCount": 1,
+      "deltaPp": 0.06,
       "subtopics": [
         {
           "name": "Cross-Modal Alignment & Fusion",
@@ -3833,8 +3834,8 @@
         "Main": 2
       },
       "sharePct": 0.07,
-      "prevCount": null,
-      "deltaPp": null,
+      "prevCount": 12,
+      "deltaPp": -0.48,
       "subtopics": [
         {
           "name": "Representation & Self-Supervised Learning",

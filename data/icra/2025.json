@@ -1,6 +1,7 @@
 {
   "venue": "ICRA",
   "year": 2025,
+  "compareYear": 2024,
   "title": "ICRA 2025",
   "totalSubmissions": 4250,
   "subtopicCount": 156,
@@ -28,8 +29,8 @@
         "Main": 197
       },
       "sharePct": 12.28,
-      "prevCount": null,
-      "deltaPp": null,
+      "prevCount": 254,
+      "deltaPp": -2.15,
       "subtopics": [
         {
           "name": "Robot Manipulation & Whole-Body Control",
@@ -38,8 +39,8 @@
           "trackCounts": {
             "Main": 144
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 177,
+          "deltaPp": -1.08
         },
         {
           "name": "Robot Tactile Sensing & Sensor Fusion",
@@ -48,8 +49,8 @@
           "trackCounts": {
             "Main": 35
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 51,
+          "deltaPp": -0.72
         },
         {
           "name": "Human–Robot Interaction & Embodied Learning",
@@ -58,8 +59,8 @@
           "trackCounts": {
             "Main": 9
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 5,
+          "deltaPp": 0.28
         },
         {
           "name": "Robot Mechanisms & Actuation",
@@ -68,8 +69,8 @@
           "trackCounts": {
             "Main": 6
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 13,
+          "deltaPp": -0.36
         },
         {
           "name": "Human Motion Modeling & Human–Object Interaction",
@@ -78,8 +79,8 @@
           "trackCounts": {
             "Main": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 3,
+          "deltaPp": -0.11
         },
         {
           "name": "Multi-Robot Coordination & Swarms",
@@ -111,8 +112,8 @@
         "Main": 196
       },
       "sharePct": 12.22,
-      "prevCount": null,
-      "deltaPp": null,
+      "prevCount": 222,
+      "deltaPp": -0.39,
       "subtopics": [
         {
           "name": "Visual Recognition & Image Classification",
@@ -121,8 +122,8 @@
           "trackCounts": {
             "Main": 45
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 47,
+          "deltaPp": 0.14
         },
         {
           "name": "Depth Estimation & 3D Perception",
@@ -131,8 +132,8 @@
           "trackCounts": {
             "Main": 39
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 61,
+          "deltaPp": -1.03
         },
         {
           "name": "Object Detection & Visual Localization",
@@ -141,8 +142,8 @@
           "trackCounts": {
             "Main": 33
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 34,
+          "deltaPp": 0.13
         },
         {
           "name": "Image & Video Segmentation",
@@ -151,8 +152,8 @@
           "trackCounts": {
             "Main": 22
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 23,
+          "deltaPp": 0.06
         },
         {
           "name": "Neural Rendering & Novel View Synthesis",
@@ -161,8 +162,8 @@
           "trackCounts": {
             "Main": 13
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 5,
+          "deltaPp": 0.53
         },
         {
           "name": "Autonomous Driving & Mobile Robotics",
@@ -171,8 +172,8 @@
           "trackCounts": {
             "Main": 9
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 9,
+          "deltaPp": 0.05
         },
         {
           "name": "Embodied Navigation & Localization",
@@ -181,8 +182,8 @@
           "trackCounts": {
             "Main": 8
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 6,
+          "deltaPp": 0.16
         },
         {
           "name": "Object Tracking & Motion Estimation",
@@ -191,8 +192,8 @@
           "trackCounts": {
             "Main": 7
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 10,
+          "deltaPp": -0.13
         },
         {
           "name": "3D & Dynamic Scene Reconstruction",
@@ -201,8 +202,8 @@
           "trackCounts": {
             "Main": 5
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 9,
+          "deltaPp": -0.2
         },
         {
           "name": "Camera Localization, Geometric Matching & SLAM",
@@ -211,8 +212,8 @@
           "trackCounts": {
             "Main": 2
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": 0.07
         },
         {
           "name": "Image Restoration, Enhancement & Computational Imaging",
@@ -221,8 +222,8 @@
           "trackCounts": {
             "Main": 2
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 5,
+          "deltaPp": -0.16
         },
         {
           "name": "Multimodal Foundation Models",
@@ -231,8 +232,8 @@
           "trackCounts": {
             "Main": 2
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 2,
+          "deltaPp": 0.01
         },
         {
           "name": "Robot Tactile Sensing & Sensor Fusion",
@@ -241,8 +242,8 @@
           "trackCounts": {
             "Main": 2
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 2,
+          "deltaPp": 0.01
         },
         {
           "name": "Cross-Modal Alignment & Fusion",
@@ -261,8 +262,8 @@
           "trackCounts": {
             "Main": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": 0.01
         },
         {
           "name": "Multimodal Captioning & Visual Storytelling",
@@ -271,8 +272,8 @@
           "trackCounts": {
             "Main": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": 0.01
         },
         {
           "name": "Referring Expressions & Visual Grounding",
@@ -291,8 +292,8 @@
           "trackCounts": {
             "Main": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": 0.01
         },
         {
           "name": "Robot Mechanisms & Actuation",
@@ -324,8 +325,8 @@
         "Main": 166
       },
       "sharePct": 10.35,
-      "prevCount": null,
-      "deltaPp": null,
+      "prevCount": 158,
+      "deltaPp": 1.37,
       "subtopics": [
         {
           "name": "Autonomous Driving & Mobile Robotics",
@@ -334,8 +335,8 @@
           "trackCounts": {
             "Main": 61
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 68,
+          "deltaPp": -0.06
         },
         {
           "name": "Embodied Navigation & Localization",
@@ -344,8 +345,8 @@
           "trackCounts": {
             "Main": 59
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 82,
+          "deltaPp": -0.98
         },
         {
           "name": "Robot Dynamics & Feedback Control",
@@ -354,8 +355,8 @@
           "trackCounts": {
             "Main": 15
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": 0.88
         },
         {
           "name": "Object Detection & Visual Localization",
@@ -424,8 +425,8 @@
           "trackCounts": {
             "Main": 2
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": 0.07
         },
         {
           "name": "Aerial Robotics & Autonomous Flight",
@@ -477,8 +478,8 @@
         "Main": 124
       },
       "sharePct": 7.73,
-      "prevCount": null,
-      "deltaPp": null,
+      "prevCount": 117,
+      "deltaPp": 1.08,
       "subtopics": [
         {
           "name": "Embodied Learning & Vision-Language-Action Models",
@@ -487,8 +488,8 @@
           "trackCounts": {
             "Main": 44
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 44,
+          "deltaPp": 0.24
         },
         {
           "name": "Policy Learning & Value Estimation",
@@ -497,8 +498,8 @@
           "trackCounts": {
             "Main": 30
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 62,
+          "deltaPp": -1.65
         },
         {
           "name": "Inverse Reinforcement Learning & Imitation Learning",
@@ -507,8 +508,8 @@
           "trackCounts": {
             "Main": 26
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 6,
+          "deltaPp": 1.28
         },
         {
           "name": "Embodied Navigation & Localization",
@@ -537,8 +538,8 @@
           "trackCounts": {
             "Main": 3
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": 0.13
         },
         {
           "name": "Legged Robots & Locomotion Control",
@@ -557,8 +558,8 @@
           "trackCounts": {
             "Main": 2
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": 0.07
         },
         {
           "name": "Cross-Modal Alignment & Fusion",
@@ -597,8 +598,8 @@
           "trackCounts": {
             "Main": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": 0.01
         },
         {
           "name": "Visual Robustness, Open-Set Recognition & Anomaly Detection",
@@ -620,8 +621,8 @@
         "Main": 121
       },
       "sharePct": 7.54,
-      "prevCount": null,
-      "deltaPp": null,
+      "prevCount": 96,
+      "deltaPp": 2.09,
       "subtopics": [
         {
           "name": "Robot Motion Planning & Collision Avoidance",
@@ -630,8 +631,8 @@
           "trackCounts": {
             "Main": 99
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 79,
+          "deltaPp": 1.68
         },
         {
           "name": "Embodied Navigation & Localization",
@@ -640,8 +641,8 @@
           "trackCounts": {
             "Main": 7
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 6,
+          "deltaPp": 0.1
         },
         {
           "name": "Autonomous Driving & Mobile Robotics",
@@ -650,8 +651,8 @@
           "trackCounts": {
             "Main": 3
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 6,
+          "deltaPp": -0.15
         },
         {
           "name": "Robot Dynamics & Feedback Control",
@@ -660,8 +661,8 @@
           "trackCounts": {
             "Main": 2
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": 0.07
         },
         {
           "name": "Robot Manipulation & Whole-Body Control",
@@ -670,8 +671,8 @@
           "trackCounts": {
             "Main": 2
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 2,
+          "deltaPp": 0.01
         },
         {
           "name": "Human Motion Modeling & Human–Object Interaction",
@@ -763,8 +764,8 @@
         "Main": 116
       },
       "sharePct": 7.23,
-      "prevCount": null,
-      "deltaPp": null,
+      "prevCount": 156,
+      "deltaPp": -1.63,
       "subtopics": [
         {
           "name": "Embodied Navigation & Localization",
@@ -813,8 +814,8 @@
           "trackCounts": {
             "Main": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 156,
+          "deltaPp": -8.8
         },
         {
           "name": "Referring Expressions & Visual Grounding",
@@ -876,8 +877,8 @@
         "Main": 104
       },
       "sharePct": 6.48,
-      "prevCount": null,
-      "deltaPp": null,
+      "prevCount": 81,
+      "deltaPp": 1.88,
       "subtopics": [
         {
           "name": "Legged Robots & Locomotion Control",
@@ -886,8 +887,8 @@
           "trackCounts": {
             "Main": 95
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 77,
+          "deltaPp": 1.55
         },
         {
           "name": "Robot Tactile Sensing & Sensor Fusion",
@@ -896,8 +897,8 @@
           "trackCounts": {
             "Main": 4
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 2,
+          "deltaPp": 0.14
         },
         {
           "name": "Robot Motion Planning & Collision Avoidance",
@@ -926,8 +927,8 @@
           "trackCounts": {
             "Main": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": 0.01
         },
         {
           "name": "World Models & Physical Dynamics Simulation",
@@ -949,8 +950,8 @@
         "Main": 93
       },
       "sharePct": 5.8,
-      "prevCount": null,
-      "deltaPp": null,
+      "prevCount": 111,
+      "deltaPp": -0.51,
       "subtopics": [
         {
           "name": "Multi-Robot Coordination & Swarms",
@@ -959,8 +960,8 @@
           "trackCounts": {
             "Main": 90
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 106,
+          "deltaPp": -0.41
         },
         {
           "name": "Aerial Robotics & Autonomous Flight",
@@ -1002,8 +1003,8 @@
         "Main": 73
       },
       "sharePct": 4.55,
-      "prevCount": null,
-      "deltaPp": null,
+      "prevCount": 58,
+      "deltaPp": 1.26,
       "subtopics": [
         {
           "name": "Robot Dynamics & Feedback Control",
@@ -1012,8 +1013,8 @@
           "trackCounts": {
             "Main": 20
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 5,
+          "deltaPp": 0.96
         },
         {
           "name": "Autonomous Driving & Mobile Robotics",
@@ -1022,8 +1023,8 @@
           "trackCounts": {
             "Main": 12
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 3,
+          "deltaPp": 0.58
         },
         {
           "name": "Object Detection & Visual Localization",
@@ -1032,8 +1033,8 @@
           "trackCounts": {
             "Main": 8
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 4,
+          "deltaPp": 0.27
         },
         {
           "name": "Embodied Navigation & Localization",
@@ -1042,8 +1043,8 @@
           "trackCounts": {
             "Main": 7
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 14,
+          "deltaPp": -0.36
         },
         {
           "name": "Embodied Learning & Vision-Language-Action Models",
@@ -1062,8 +1063,8 @@
           "trackCounts": {
             "Main": 3
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 2,
+          "deltaPp": 0.07
         },
         {
           "name": "Legged Robots & Locomotion Control",
@@ -1072,8 +1073,8 @@
           "trackCounts": {
             "Main": 3
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 3,
+          "deltaPp": 0.02
         },
         {
           "name": "Robot Manipulation & Whole-Body Control",
@@ -1082,8 +1083,8 @@
           "trackCounts": {
             "Main": 3
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": 0.13
         },
         {
           "name": "3D & Dynamic Scene Reconstruction",
@@ -1092,8 +1093,8 @@
           "trackCounts": {
             "Main": 2
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": 0.07
         },
         {
           "name": "Depth Estimation & 3D Perception",
@@ -1102,8 +1103,8 @@
           "trackCounts": {
             "Main": 2
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": 0.07
         },
         {
           "name": "Robot Mechanisms & Actuation",
@@ -1112,8 +1113,8 @@
           "trackCounts": {
             "Main": 2
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 6,
+          "deltaPp": -0.22
         },
         {
           "name": "Robot Tactile Sensing & Sensor Fusion",
@@ -1122,8 +1123,8 @@
           "trackCounts": {
             "Main": 2
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 5,
+          "deltaPp": -0.16
         },
         {
           "name": "Multi-Robot Coordination & Swarms",
@@ -1132,8 +1133,8 @@
           "trackCounts": {
             "Main": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 3,
+          "deltaPp": -0.11
         },
         {
           "name": "Multimodal Foundation Models",
@@ -1162,8 +1163,8 @@
           "trackCounts": {
             "Main": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": 0.01
         }
       ]
     },
@@ -1175,8 +1176,8 @@
         "Main": 71
       },
       "sharePct": 4.43,
-      "prevCount": null,
-      "deltaPp": null,
+      "prevCount": 90,
+      "deltaPp": -0.69,
       "subtopics": [
         {
           "name": "Aerial Robotics & Autonomous Flight",
@@ -1185,8 +1186,8 @@
           "trackCounts": {
             "Main": 68
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 82,
+          "deltaPp": -0.42
         },
         {
           "name": "Legged Robots & Locomotion Control",
@@ -1195,8 +1196,8 @@
           "trackCounts": {
             "Main": 3
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": 0.13
         }
       ]
     },
@@ -1208,8 +1209,8 @@
         "Main": 67
       },
       "sharePct": 4.18,
-      "prevCount": null,
-      "deltaPp": null,
+      "prevCount": 92,
+      "deltaPp": -1.05,
       "subtopics": [
         {
           "name": "Surgical & Rehabilitation Robotics",
@@ -1218,8 +1219,8 @@
           "trackCounts": {
             "Main": 63
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 91,
+          "deltaPp": -1.24
         },
         {
           "name": "Image & Video Segmentation",
@@ -1271,8 +1272,8 @@
         "Main": 50
       },
       "sharePct": 3.12,
-      "prevCount": null,
-      "deltaPp": null,
+      "prevCount": 54,
+      "deltaPp": 0.05,
       "subtopics": [
         {
           "name": "Human–Robot Interaction & Embodied Learning",
@@ -1281,8 +1282,8 @@
           "trackCounts": {
             "Main": 44
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 48,
+          "deltaPp": 0.02
         },
         {
           "name": "Embodied Navigation & Localization",
@@ -1291,8 +1292,8 @@
           "trackCounts": {
             "Main": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": 0.01
         },
         {
           "name": "Human Motion Modeling & Human–Object Interaction",
@@ -1301,8 +1302,8 @@
           "trackCounts": {
             "Main": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 2,
+          "deltaPp": -0.05
         },
         {
           "name": "Human Pose & Biometric Perception",
@@ -1311,8 +1312,8 @@
           "trackCounts": {
             "Main": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": 0.01
         },
         {
           "name": "Legged Robots & Locomotion Control",
@@ -1354,8 +1355,8 @@
         "Main": 49
       },
       "sharePct": 3.05,
-      "prevCount": null,
-      "deltaPp": null,
+      "prevCount": 72,
+      "deltaPp": -1.04,
       "subtopics": [
         {
           "name": "Robot Mechanisms & Actuation",
@@ -1364,8 +1365,8 @@
           "trackCounts": {
             "Main": 33
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 42,
+          "deltaPp": -0.33
         },
         {
           "name": "Robot Dynamics & Feedback Control",
@@ -1374,8 +1375,8 @@
           "trackCounts": {
             "Main": 14
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 25,
+          "deltaPp": -0.55
         },
         {
           "name": "Robot Manipulation & Whole-Body Control",
@@ -1384,8 +1385,8 @@
           "trackCounts": {
             "Main": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 2,
+          "deltaPp": -0.05
         },
         {
           "name": "Robot Motion Planning & Collision Avoidance",
@@ -1407,8 +1408,8 @@
         "Main": 47
       },
       "sharePct": 2.93,
-      "prevCount": null,
-      "deltaPp": null,
+      "prevCount": 43,
+      "deltaPp": 0.49,
       "subtopics": [
         {
           "name": "Soft, Micro & Bioinspired Robotics",
@@ -1417,8 +1418,8 @@
           "trackCounts": {
             "Main": 41
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 42,
+          "deltaPp": 0.17
         },
         {
           "name": "Robot Tactile Sensing & Sensor Fusion",
@@ -1447,8 +1448,8 @@
           "trackCounts": {
             "Main": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": 0.01
         },
         {
           "name": "Robot Mechanisms & Actuation",
@@ -1480,8 +1481,8 @@
         "Main": 32
       },
       "sharePct": 2,
-      "prevCount": null,
-      "deltaPp": null,
+      "prevCount": 26,
+      "deltaPp": 0.52,
       "subtopics": [
         {
           "name": "Robot Dynamics & Feedback Control",
@@ -1490,8 +1491,8 @@
           "trackCounts": {
             "Main": 32
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 24,
+          "deltaPp": 0.63
         }
       ]
     },
@@ -1503,8 +1504,8 @@
         "Main": 20
       },
       "sharePct": 1.25,
-      "prevCount": null,
-      "deltaPp": null,
+      "prevCount": 23,
+      "deltaPp": -0.06,
       "subtopics": [
         {
           "name": "Human–Robot Interaction & Embodied Learning",
@@ -1513,8 +1514,8 @@
           "trackCounts": {
             "Main": 19
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 20,
+          "deltaPp": 0.05
         },
         {
           "name": "Legged Robots & Locomotion Control",
@@ -1523,8 +1524,8 @@
           "trackCounts": {
             "Main": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": 0.01
         }
       ]
     },
@@ -1536,8 +1537,8 @@
         "Main": 19
       },
       "sharePct": 1.18,
-      "prevCount": null,
-      "deltaPp": null,
+      "prevCount": 35,
+      "deltaPp": -0.8,
       "subtopics": [
         {
           "name": "Robot Dynamics & Feedback Control",
@@ -1546,8 +1547,8 @@
           "trackCounts": {
             "Main": 9
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 15,
+          "deltaPp": -0.29
         },
         {
           "name": "Depth Estimation & 3D Perception",
@@ -1556,8 +1557,8 @@
           "trackCounts": {
             "Main": 4
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 8,
+          "deltaPp": -0.21
         },
         {
           "name": "Object Tracking & Motion Estimation",
@@ -1566,8 +1567,8 @@
           "trackCounts": {
             "Main": 2
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 3,
+          "deltaPp": -0.05
         },
         {
           "name": "Aerial Robotics & Autonomous Flight",
@@ -1596,8 +1597,8 @@
           "trackCounts": {
             "Main": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": 0.01
         },
         {
           "name": "Object Detection & Visual Localization",
@@ -1619,8 +1620,8 @@
         "Main": 15
       },
       "sharePct": 0.94,
-      "prevCount": null,
-      "deltaPp": null,
+      "prevCount": 5,
+      "deltaPp": 0.65,
       "subtopics": [
         {
           "name": "Automated Planning, Search & Scheduling",
@@ -1629,8 +1630,8 @@
           "trackCounts": {
             "Main": 11
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 4,
+          "deltaPp": 0.46
         },
         {
           "name": "Embodied Navigation & Localization",
@@ -1682,8 +1683,8 @@
         "Main": 14
       },
       "sharePct": 0.87,
-      "prevCount": null,
-      "deltaPp": null,
+      "prevCount": 19,
+      "deltaPp": -0.21,
       "subtopics": [
         {
           "name": "Soft, Micro & Bioinspired Robotics",
@@ -1692,8 +1693,8 @@
           "trackCounts": {
             "Main": 10
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 15,
+          "deltaPp": -0.23
         },
         {
           "name": "Multi-Robot Coordination & Swarms",
@@ -1712,8 +1713,8 @@
           "trackCounts": {
             "Main": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": 0.01
         },
         {
           "name": "Surgical & Rehabilitation Robotics",
@@ -1735,8 +1736,8 @@
         "Main": 12
       },
       "sharePct": 0.75,
-      "prevCount": null,
-      "deltaPp": null,
+      "prevCount": 16,
+      "deltaPp": -0.16,
       "subtopics": [
         {
           "name": "Industrial Monitoring & Maintenance",
@@ -1745,8 +1746,8 @@
           "trackCounts": {
             "Main": 7
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 15,
+          "deltaPp": -0.42
         },
         {
           "name": "Multimodal Foundation Models",
@@ -1785,8 +1786,8 @@
           "trackCounts": {
             "Main": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": 0.01
         }
       ]
     },
@@ -1798,8 +1799,8 @@
         "Main": 10
       },
       "sharePct": 0.62,
-      "prevCount": null,
-      "deltaPp": null,
+      "prevCount": 16,
+      "deltaPp": -0.29,
       "subtopics": [
         {
           "name": "Embodied Learning & Vision-Language-Action Models",
@@ -1808,8 +1809,8 @@
           "trackCounts": {
             "Main": 7
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 11,
+          "deltaPp": -0.19
         },
         {
           "name": "Multimodal Foundation Models",
@@ -1818,8 +1819,8 @@
           "trackCounts": {
             "Main": 2
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": 0.07
         },
         {
           "name": "Video Understanding & Action Recognition",
@@ -1841,8 +1842,8 @@
         "Main": 5
       },
       "sharePct": 0.31,
-      "prevCount": null,
-      "deltaPp": null,
+      "prevCount": 8,
+      "deltaPp": -0.14,
       "subtopics": [
         {
           "name": "Robot Mechanisms & Actuation",
@@ -1851,8 +1852,8 @@
           "trackCounts": {
             "Main": 5
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 6,
+          "deltaPp": -0.03
         }
       ]
     },
@@ -1864,8 +1865,8 @@
         "Main": 3
       },
       "sharePct": 0.19,
-      "prevCount": null,
-      "deltaPp": null,
+      "prevCount": 8,
+      "deltaPp": -0.27,
       "subtopics": [
         {
           "name": "Autonomous Driving & Mobile Robotics",
@@ -1874,8 +1875,8 @@
           "trackCounts": {
             "Main": 3
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": 0.13
         }
       ]
     }

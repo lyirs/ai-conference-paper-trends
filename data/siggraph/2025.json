@@ -1,7 +1,7 @@
 {
   "venue": "SIGGRAPH",
   "year": 2025,
-  "compareYear": null,
+  "compareYear": 2024,
   "title": "SIGGRAPH 2025",
   "tracks": [
     "Main"
@@ -41,7 +41,9 @@
           "trackCounts": {
             "Main": 27
           },
-          "totalCount": 27
+          "totalCount": 27,
+          "prevCount": 22,
+          "deltaPp": 0.09
         },
         {
           "name": "3D Asset and Scene Generation",
@@ -49,7 +51,9 @@
           "trackCounts": {
             "Main": 21
           },
-          "totalCount": 21
+          "totalCount": 21,
+          "prevCount": 13,
+          "deltaPp": 1.7
         },
         {
           "name": "Image and Video Editing",
@@ -57,7 +61,9 @@
           "trackCounts": {
             "Main": 12
           },
-          "totalCount": 12
+          "totalCount": 12,
+          "prevCount": 1,
+          "deltaPp": 3.52
         },
         {
           "name": "Garments, Texture and Style Synthesis",
@@ -65,9 +71,13 @@
           "trackCounts": {
             "Main": 7
           },
-          "totalCount": 7
+          "totalCount": 7,
+          "prevCount": 11,
+          "deltaPp": -2.08
         }
-      ]
+      ],
+      "prevCount": 47,
+      "deltaPp": 3.24
     },
     {
       "name": "Reconstruction and View Synthesis",
@@ -84,7 +94,9 @@
           "trackCounts": {
             "Main": 36
           },
-          "totalCount": 36
+          "totalCount": 36,
+          "prevCount": 27,
+          "deltaPp": 1.05
         },
         {
           "name": "Human, Face and Avatar Reconstruction",
@@ -92,7 +104,9 @@
           "trackCounts": {
             "Main": 18
           },
-          "totalCount": 18
+          "totalCount": 18,
+          "prevCount": 11,
+          "deltaPp": 1.52
         },
         {
           "name": "Dynamic Scenes and 4D Reconstruction",
@@ -108,9 +122,13 @@
           "trackCounts": {
             "Main": 3
           },
-          "totalCount": 3
+          "totalCount": 3,
+          "prevCount": 3,
+          "deltaPp": -0.21
         }
-      ]
+      ],
+      "prevCount": 41,
+      "deltaPp": 4.32
     },
     {
       "name": "Geometry Processing and Modeling",
@@ -127,7 +145,9 @@
           "trackCounts": {
             "Main": 19
           },
-          "totalCount": 19
+          "totalCount": 19,
+          "prevCount": 10,
+          "deltaPp": 2.24
         },
         {
           "name": "Shape Analysis and Representations",
@@ -135,7 +155,9 @@
           "trackCounts": {
             "Main": 12
           },
-          "totalCount": 12
+          "totalCount": 12,
+          "prevCount": 14,
+          "deltaPp": -1.63
         },
         {
           "name": "Shape Deformation and Geometric Optimization",
@@ -143,7 +165,9 @@
           "trackCounts": {
             "Main": 8
           },
-          "totalCount": 8
+          "totalCount": 8,
+          "prevCount": 9,
+          "deltaPp": -0.96
         },
         {
           "name": "CAD, Curves and Procedural Design",
@@ -151,9 +175,13 @@
           "trackCounts": {
             "Main": 6
           },
-          "totalCount": 6
+          "totalCount": 6,
+          "prevCount": 3,
+          "deltaPp": 0.77
         }
-      ]
+      ],
+      "prevCount": 36,
+      "deltaPp": 0.42
     },
     {
       "name": "Physical Simulation",
@@ -170,7 +198,9 @@
           "trackCounts": {
             "Main": 14
           },
-          "totalCount": 14
+          "totalCount": 14,
+          "prevCount": 12,
+          "deltaPp": -0.19
         },
         {
           "name": "Fluids, Smoke and Multiphase Flow",
@@ -178,7 +208,9 @@
           "trackCounts": {
             "Main": 13
           },
-          "totalCount": 13
+          "totalCount": 13,
+          "prevCount": 8,
+          "deltaPp": 1.07
         },
         {
           "name": "Differentiable Simulation and Numerical Solvers",
@@ -186,7 +218,9 @@
           "trackCounts": {
             "Main": 8
           },
-          "totalCount": 8
+          "totalCount": 8,
+          "prevCount": 6,
+          "deltaPp": 0.23
         },
         {
           "name": "Collisions, Contact and Friction",
@@ -194,7 +228,9 @@
           "trackCounts": {
             "Main": 6
           },
-          "totalCount": 6
+          "totalCount": 6,
+          "prevCount": 3,
+          "deltaPp": 0.77
         },
         {
           "name": "Terrain, Erosion and Natural Phenomena",
@@ -202,9 +238,13 @@
           "trackCounts": {
             "Main": 1
           },
-          "totalCount": 1
+          "totalCount": 1,
+          "prevCount": 6,
+          "deltaPp": -2.05
         }
-      ]
+      ],
+      "prevCount": 35,
+      "deltaPp": -0.16
     },
     {
       "name": "Rendering, Appearance and Lighting",
@@ -221,7 +261,9 @@
           "trackCounts": {
             "Main": 19
           },
-          "totalCount": 19
+          "totalCount": 19,
+          "prevCount": 15,
+          "deltaPp": 0.26
         },
         {
           "name": "Inverse Rendering and Relighting",
@@ -229,7 +271,9 @@
           "trackCounts": {
             "Main": 11
           },
-          "totalCount": 11
+          "totalCount": 11,
+          "prevCount": 11,
+          "deltaPp": -0.77
         },
         {
           "name": "Real-Time and Neural Rendering",
@@ -237,7 +281,9 @@
           "trackCounts": {
             "Main": 6
           },
-          "totalCount": 6
+          "totalCount": 6,
+          "prevCount": 10,
+          "deltaPp": -2.01
         },
         {
           "name": "Materials, Reflectance and Appearance",
@@ -245,9 +291,13 @@
           "trackCounts": {
             "Main": 2
           },
-          "totalCount": 2
+          "totalCount": 2,
+          "prevCount": 2,
+          "deltaPp": -0.14
         }
-      ]
+      ],
+      "prevCount": 38,
+      "deltaPp": -2.66
     },
     {
       "name": "Animation and Motion",
@@ -264,7 +314,9 @@
           "trackCounts": {
             "Main": 16
           },
-          "totalCount": 16
+          "totalCount": 16,
+          "prevCount": 16,
+          "deltaPp": -1.12
         },
         {
           "name": "Interaction, Grasping and Multi-Character Motion",
@@ -272,7 +324,9 @@
           "trackCounts": {
             "Main": 9
           },
-          "totalCount": 9
+          "totalCount": 9,
+          "prevCount": 2,
+          "deltaPp": 2.15
         },
         {
           "name": "Facial, Hair and Expression Animation",
@@ -280,7 +334,9 @@
           "trackCounts": {
             "Main": 4
           },
-          "totalCount": 4
+          "totalCount": 4,
+          "prevCount": 3,
+          "deltaPp": 0.12
         },
         {
           "name": "Motion Capture, Retargeting and Editing",
@@ -288,9 +344,13 @@
           "trackCounts": {
             "Main": 1
           },
-          "totalCount": 1
+          "totalCount": 1,
+          "prevCount": 4,
+          "deltaPp": -1.26
         }
-      ]
+      ],
+      "prevCount": 25,
+      "deltaPp": -0.12
     },
     {
       "name": "Fabrication, Design Tools and Graphics Systems",
@@ -307,7 +367,9 @@
           "trackCounts": {
             "Main": 8
           },
-          "totalCount": 8
+          "totalCount": 8,
+          "prevCount": 8,
+          "deltaPp": -0.56
         },
         {
           "name": "Graphics Systems, Storage and Parallel Computing",
@@ -325,7 +387,9 @@
           },
           "totalCount": 1
         }
-      ]
+      ],
+      "prevCount": 8,
+      "deltaPp": 0.42
     },
     {
       "name": "Computational Imaging and Displays",
@@ -342,7 +406,9 @@
           "trackCounts": {
             "Main": 4
           },
-          "totalCount": 4
+          "totalCount": 4,
+          "prevCount": 7,
+          "deltaPp": -1.47
         },
         {
           "name": "Displays, Optics and Visual Perception",
@@ -350,7 +416,9 @@
           "trackCounts": {
             "Main": 3
           },
-          "totalCount": 3
+          "totalCount": 3,
+          "prevCount": 8,
+          "deltaPp": -2.19
         },
         {
           "name": "Immersive and Spatial Interaction",
@@ -358,9 +426,13 @@
           "trackCounts": {
             "Main": 3
           },
-          "totalCount": 3
+          "totalCount": 3,
+          "prevCount": 7,
+          "deltaPp": -1.8
         }
-      ]
+      ],
+      "prevCount": 22,
+      "deltaPp": -5.46
     }
   ],
   "papers": [

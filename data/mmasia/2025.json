@@ -1,0 +1,1102 @@
+{
+  "venue": "MMAsia",
+  "year": 2025,
+  "title": "MMAsia 2025",
+  "sourceLinks": [
+    {
+      "label": "ACM main proceedings",
+      "url": "https://dl.acm.org/doi/proceedings/10.1145/3743093",
+      "kind": "paper"
+    },
+    {
+      "label": "Conference handbook",
+      "url": "https://mmasia2025.org/assets/images/program/Program%20eBooklet_251208.pdf",
+      "kind": "other"
+    }
+  ],
+  "acceptanceRates": {},
+  "methodologyNote": "The ACM main proceedings include 159 papers, excluding demos and separate workshop papers. Topics are based on paper titles and available abstracts.",
+  "compareYear": 2024,
+  "subtopicCount": 72,
+  "tracks": [
+    "Main"
+  ],
+  "topics": [
+    {
+      "name": "Multimodal Learning and Understanding",
+      "englishName": "Multimodal Learning and Understanding",
+      "totalCount": 23,
+      "trackCounts": {
+        "Main": 23
+      },
+      "sharePct": 14.47,
+      "prevCount": 18,
+      "deltaPp": 0.62,
+      "subtopics": [
+        {
+          "name": "Multimodal Affect Understanding",
+          "englishName": "Multimodal Affect Understanding",
+          "totalCount": 6,
+          "trackCounts": {
+            "Main": 6
+          },
+          "prevCount": 4,
+          "deltaPp": 0.7
+        },
+        {
+          "name": "Multimodal Captioning & Visual Storytelling",
+          "englishName": "Multimodal Captioning & Visual Storytelling",
+          "totalCount": 4,
+          "trackCounts": {
+            "Main": 4
+          },
+          "prevCount": 2,
+          "deltaPp": 0.98
+        },
+        {
+          "name": "Document, Chart & Scene Text Understanding",
+          "englishName": "Document, Chart & Scene Text Understanding",
+          "totalCount": 2,
+          "trackCounts": {
+            "Main": 2
+          },
+          "prevCount": 2,
+          "deltaPp": -0.28
+        },
+        {
+          "name": "Cross-Modal Alignment & Fusion",
+          "englishName": "Cross-Modal Alignment & Fusion",
+          "totalCount": 1,
+          "trackCounts": {
+            "Main": 1
+          },
+          "prevCount": 0,
+          "deltaPp": 0.63
+        },
+        {
+          "name": "Entity, Relation & Event Extraction",
+          "englishName": "Entity, Relation & Event Extraction",
+          "totalCount": 1,
+          "trackCounts": {
+            "Main": 1
+          },
+          "prevCount": 1,
+          "deltaPp": -0.14
+        },
+        {
+          "name": "Language Modeling & Pretraining",
+          "englishName": "Language Modeling & Pretraining",
+          "totalCount": 1,
+          "trackCounts": {
+            "Main": 1
+          },
+          "prevCount": 0,
+          "deltaPp": 0.63
+        },
+        {
+          "name": "Long Context & Language Model Memory",
+          "englishName": "Long Context & Language Model Memory",
+          "totalCount": 1,
+          "trackCounts": {
+            "Main": 1
+          },
+          "prevCount": 0,
+          "deltaPp": 0.63
+        },
+        {
+          "name": "Long-Horizon Planning & Autonomous Execution",
+          "englishName": "Long-Horizon Planning & Autonomous Execution",
+          "totalCount": 1,
+          "trackCounts": {
+            "Main": 1
+          },
+          "prevCount": 0,
+          "deltaPp": 0.63
+        },
+        {
+          "name": "Multimodal Foundation Models",
+          "englishName": "Multimodal Foundation Models",
+          "totalCount": 1,
+          "trackCounts": {
+            "Main": 1
+          },
+          "prevCount": 0,
+          "deltaPp": 0.63
+        },
+        {
+          "name": "Multimodal Spatial & Temporal Reasoning",
+          "englishName": "Multimodal Spatial & Temporal Reasoning",
+          "totalCount": 1,
+          "trackCounts": {
+            "Main": 1
+          },
+          "prevCount": 1,
+          "deltaPp": -0.14
+        },
+        {
+          "name": "Sentiment, Stance & Argument Analysis",
+          "englishName": "Sentiment, Stance & Argument Analysis",
+          "totalCount": 1,
+          "trackCounts": {
+            "Main": 1
+          },
+          "prevCount": 0,
+          "deltaPp": 0.63
+        },
+        {
+          "name": "Sign Language Processing & Multimodal Translation",
+          "englishName": "Sign Language Processing & Multimodal Translation",
+          "totalCount": 1,
+          "trackCounts": {
+            "Main": 1
+          },
+          "prevCount": 0,
+          "deltaPp": 0.63
+        },
+        {
+          "name": "Summarization, Writing & Text Generation",
+          "englishName": "Summarization, Writing & Text Generation",
+          "totalCount": 1,
+          "trackCounts": {
+            "Main": 1
+          },
+          "prevCount": 1,
+          "deltaPp": -0.14
+        },
+        {
+          "name": "Vision-Language & Multimodal Understanding",
+          "englishName": "Vision-Language & Multimodal Understanding",
+          "totalCount": 1,
+          "trackCounts": {
+            "Main": 1
+          },
+          "prevCount": 2,
+          "deltaPp": -0.91
+        }
+      ]
+    },
+    {
+      "name": "Machine Learning and Efficient Computing",
+      "englishName": "Machine Learning and Efficient Computing",
+      "totalCount": 20,
+      "trackCounts": {
+        "Main": 20
+      },
+      "sharePct": 12.58,
+      "prevCount": 17,
+      "deltaPp": -0.5,
+      "subtopics": [
+        {
+          "name": "Federated & Distributed Learning",
+          "englishName": "Federated & Distributed Learning",
+          "totalCount": 7,
+          "trackCounts": {
+            "Main": 7
+          },
+          "prevCount": 1,
+          "deltaPp": 3.63
+        },
+        {
+          "name": "Classification, Clustering & Feature Learning",
+          "englishName": "Classification, Clustering & Feature Learning",
+          "totalCount": 2,
+          "trackCounts": {
+            "Main": 2
+          },
+          "prevCount": 1,
+          "deltaPp": 0.49
+        },
+        {
+          "name": "Continual & Incremental Learning",
+          "englishName": "Continual & Incremental Learning",
+          "totalCount": 2,
+          "trackCounts": {
+            "Main": 2
+          },
+          "prevCount": 2,
+          "deltaPp": -0.28
+        },
+        {
+          "name": "Multi-View Clustering & Graph Representation Learning",
+          "englishName": "Multi-View Clustering & Graph Representation Learning",
+          "totalCount": 2,
+          "trackCounts": {
+            "Main": 2
+          },
+          "prevCount": 2,
+          "deltaPp": -0.28
+        },
+        {
+          "name": "Anomaly Detection & Attribution",
+          "englishName": "Anomaly Detection & Attribution",
+          "totalCount": 1,
+          "trackCounts": {
+            "Main": 1
+          },
+          "prevCount": 0,
+          "deltaPp": 0.63
+        },
+        {
+          "name": "Datasets, Corpora & Data Governance",
+          "englishName": "Datasets, Corpora & Data Governance",
+          "totalCount": 1,
+          "trackCounts": {
+            "Main": 1
+          },
+          "prevCount": 0,
+          "deltaPp": 0.63
+        },
+        {
+          "name": "Learned Optimizers",
+          "englishName": "Learned Optimizers",
+          "totalCount": 1,
+          "trackCounts": {
+            "Main": 1
+          },
+          "prevCount": 0,
+          "deltaPp": 0.63
+        },
+        {
+          "name": "Mixture-of-Experts Models & Sparse Routing",
+          "englishName": "Mixture-of-Experts Models & Sparse Routing",
+          "totalCount": 1,
+          "trackCounts": {
+            "Main": 1
+          },
+          "prevCount": 0,
+          "deltaPp": 0.63
+        },
+        {
+          "name": "Online Learning, Active Learning & Bandits",
+          "englishName": "Online Learning, Active Learning & Bandits",
+          "totalCount": 1,
+          "trackCounts": {
+            "Main": 1
+          },
+          "prevCount": 1,
+          "deltaPp": -0.14
+        },
+        {
+          "name": "Representation & Self-Supervised Learning",
+          "englishName": "Representation & Self-Supervised Learning",
+          "totalCount": 1,
+          "trackCounts": {
+            "Main": 1
+          },
+          "prevCount": 1,
+          "deltaPp": -0.14
+        },
+        {
+          "name": "Transfer Learning & Domain Adaptation",
+          "englishName": "Transfer Learning & Domain Adaptation",
+          "totalCount": 1,
+          "trackCounts": {
+            "Main": 1
+          },
+          "prevCount": 3,
+          "deltaPp": -1.68
+        }
+      ]
+    },
+    {
+      "name": "Multimedia Security and Content Integrity",
+      "englishName": "Multimedia Security and Content Integrity",
+      "totalCount": 15,
+      "trackCounts": {
+        "Main": 15
+      },
+      "sharePct": 9.43,
+      "prevCount": 6,
+      "deltaPp": 4.82,
+      "subtopics": [
+        {
+          "name": "Content Authentication, Watermarking & Provenance",
+          "englishName": "Content Authentication, Watermarking & Provenance",
+          "totalCount": 8,
+          "trackCounts": {
+            "Main": 8
+          },
+          "prevCount": 5,
+          "deltaPp": 1.19
+        },
+        {
+          "name": "Model & Agent Security",
+          "englishName": "Model & Agent Security",
+          "totalCount": 4,
+          "trackCounts": {
+            "Main": 4
+          },
+          "prevCount": 0,
+          "deltaPp": 2.52
+        },
+        {
+          "name": "Factuality & Hallucination",
+          "englishName": "Factuality & Hallucination",
+          "totalCount": 1,
+          "trackCounts": {
+            "Main": 1
+          },
+          "prevCount": 0,
+          "deltaPp": 0.63
+        },
+        {
+          "name": "Platform Security & Harmful Content Moderation",
+          "englishName": "Platform Security & Harmful Content Moderation",
+          "totalCount": 1,
+          "trackCounts": {
+            "Main": 1
+          },
+          "prevCount": 0,
+          "deltaPp": 0.63
+        },
+        {
+          "name": "Privacy-Preserving Learning & Machine Unlearning",
+          "englishName": "Privacy-Preserving Learning & Machine Unlearning",
+          "totalCount": 1,
+          "trackCounts": {
+            "Main": 1
+          },
+          "prevCount": 1,
+          "deltaPp": -0.14
+        }
+      ]
+    },
+    {
+      "name": "Multimedia Retrieval and Recommendation",
+      "englishName": "Multimedia Retrieval and Recommendation",
+      "totalCount": 13,
+      "trackCounts": {
+        "Main": 13
+      },
+      "sharePct": 8.18,
+      "prevCount": 5,
+      "deltaPp": 4.33,
+      "subtopics": [
+        {
+          "name": "Cross-Modal & Multimedia Retrieval",
+          "englishName": "Cross-Modal & Multimedia Retrieval",
+          "totalCount": 4,
+          "trackCounts": {
+            "Main": 4
+          },
+          "prevCount": 2,
+          "deltaPp": 0.98
+        },
+        {
+          "name": "Multimodal Recommendation",
+          "englishName": "Multimodal Recommendation",
+          "totalCount": 3,
+          "trackCounts": {
+            "Main": 3
+          },
+          "prevCount": 1,
+          "deltaPp": 1.12
+        },
+        {
+          "name": "Composed Image Retrieval",
+          "englishName": "Composed Image Retrieval",
+          "totalCount": 2,
+          "trackCounts": {
+            "Main": 2
+          },
+          "prevCount": 0,
+          "deltaPp": 1.26
+        },
+        {
+          "name": "Conversational & Interactive Recommendation",
+          "englishName": "Conversational & Interactive Recommendation",
+          "totalCount": 1,
+          "trackCounts": {
+            "Main": 1
+          },
+          "prevCount": 0,
+          "deltaPp": 0.63
+        },
+        {
+          "name": "Retrieval-Augmented Generation & Evidence Retrieval",
+          "englishName": "Retrieval-Augmented Generation & Evidence Retrieval",
+          "totalCount": 1,
+          "trackCounts": {
+            "Main": 1
+          },
+          "prevCount": 0,
+          "deltaPp": 0.63
+        },
+        {
+          "name": "Sequential & Session-Based Recommendation",
+          "englishName": "Sequential & Session-Based Recommendation",
+          "totalCount": 1,
+          "trackCounts": {
+            "Main": 1
+          },
+          "prevCount": 0,
+          "deltaPp": 0.63
+        },
+        {
+          "name": "Visual Document Retrieval & Multimodal Question Answering",
+          "englishName": "Visual Document Retrieval & Multimodal Question Answering",
+          "totalCount": 1,
+          "trackCounts": {
+            "Main": 1
+          },
+          "prevCount": 0,
+          "deltaPp": 0.63
+        }
+      ]
+    },
+    {
+      "name": "Visual Recognition, Detection and Segmentation",
+      "englishName": "Visual Recognition, Detection and Segmentation",
+      "totalCount": 12,
+      "trackCounts": {
+        "Main": 12
+      },
+      "sharePct": 7.55,
+      "prevCount": 18,
+      "deltaPp": -6.3,
+      "subtopics": [
+        {
+          "name": "Image & Video Segmentation",
+          "englishName": "Image & Video Segmentation",
+          "totalCount": 6,
+          "trackCounts": {
+            "Main": 6
+          },
+          "prevCount": 9,
+          "deltaPp": -3.15
+        },
+        {
+          "name": "Object Detection & Visual Localization",
+          "englishName": "Object Detection & Visual Localization",
+          "totalCount": 4,
+          "trackCounts": {
+            "Main": 4
+          },
+          "prevCount": 7,
+          "deltaPp": -2.87
+        },
+        {
+          "name": "Visual Recognition & Image Classification",
+          "englishName": "Visual Recognition & Image Classification",
+          "totalCount": 1,
+          "trackCounts": {
+            "Main": 1
+          },
+          "prevCount": 1,
+          "deltaPp": -0.14
+        },
+        {
+          "name": "Visual Robustness, Open-Set Recognition & Anomaly Detection",
+          "englishName": "Visual Robustness, Open-Set Recognition & Anomaly Detection",
+          "totalCount": 1,
+          "trackCounts": {
+            "Main": 1
+          },
+          "prevCount": 0,
+          "deltaPp": 0.63
+        }
+      ]
+    },
+    {
+      "name": "Speech, Audio and Music",
+      "englishName": "Speech, Audio and Music",
+      "totalCount": 11,
+      "trackCounts": {
+        "Main": 11
+      },
+      "sharePct": 6.92,
+      "prevCount": 8,
+      "deltaPp": 0.76,
+      "subtopics": [
+        {
+          "name": "Speech Synthesis, Conversion & Enhancement",
+          "englishName": "Speech Synthesis, Conversion & Enhancement",
+          "totalCount": 5,
+          "trackCounts": {
+            "Main": 5
+          },
+          "prevCount": 1,
+          "deltaPp": 2.38
+        },
+        {
+          "name": "Speech Recognition & Spoken Language Understanding",
+          "englishName": "Speech Recognition & Spoken Language Understanding",
+          "totalCount": 4,
+          "trackCounts": {
+            "Main": 4
+          },
+          "prevCount": 1,
+          "deltaPp": 1.75
+        },
+        {
+          "name": "Audiovisual Scene Analysis & Source Separation",
+          "englishName": "Audiovisual Scene Analysis & Source Separation",
+          "totalCount": 1,
+          "trackCounts": {
+            "Main": 1
+          },
+          "prevCount": 1,
+          "deltaPp": -0.14
+        },
+        {
+          "name": "Music & Sound Generation",
+          "englishName": "Music & Sound Generation",
+          "totalCount": 1,
+          "trackCounts": {
+            "Main": 1
+          },
+          "prevCount": 3,
+          "deltaPp": -1.68
+        }
+      ]
+    },
+    {
+      "name": "3D Vision and Neural Rendering",
+      "englishName": "3D Vision and Neural Rendering",
+      "totalCount": 10,
+      "trackCounts": {
+        "Main": 10
+      },
+      "sharePct": 6.29,
+      "prevCount": 8,
+      "deltaPp": 0.14,
+      "subtopics": [
+        {
+          "name": "Neural Rendering & Novel View Synthesis",
+          "englishName": "Neural Rendering & Novel View Synthesis",
+          "totalCount": 4,
+          "trackCounts": {
+            "Main": 4
+          },
+          "prevCount": 3,
+          "deltaPp": 0.21
+        },
+        {
+          "name": "Camera Localization, Geometric Matching & SLAM",
+          "englishName": "Camera Localization, Geometric Matching & SLAM",
+          "totalCount": 2,
+          "trackCounts": {
+            "Main": 2
+          },
+          "prevCount": 1,
+          "deltaPp": 0.49
+        },
+        {
+          "name": "3D & Dynamic Scene Reconstruction",
+          "englishName": "3D & Dynamic Scene Reconstruction",
+          "totalCount": 1,
+          "trackCounts": {
+            "Main": 1
+          },
+          "prevCount": 1,
+          "deltaPp": -0.14
+        },
+        {
+          "name": "Depth Estimation & 3D Perception",
+          "englishName": "Depth Estimation & 3D Perception",
+          "totalCount": 1,
+          "trackCounts": {
+            "Main": 1
+          },
+          "prevCount": 2,
+          "deltaPp": -0.91
+        },
+        {
+          "name": "Geometry Processing & Computational Design",
+          "englishName": "Geometry Processing & Computational Design",
+          "totalCount": 1,
+          "trackCounts": {
+            "Main": 1
+          },
+          "prevCount": 0,
+          "deltaPp": 0.63
+        },
+        {
+          "name": "Light Transport, Materials & Inverse Rendering",
+          "englishName": "Light Transport, Materials & Inverse Rendering",
+          "totalCount": 1,
+          "trackCounts": {
+            "Main": 1
+          },
+          "prevCount": 0,
+          "deltaPp": 0.63
+        }
+      ]
+    },
+    {
+      "name": "Generative Models and Content Synthesis",
+      "englishName": "Generative Models and Content Synthesis",
+      "totalCount": 10,
+      "trackCounts": {
+        "Main": 10
+      },
+      "sharePct": 6.29,
+      "prevCount": 9,
+      "deltaPp": -0.63,
+      "subtopics": [
+        {
+          "name": "Image Synthesis & Editing",
+          "englishName": "Image Synthesis & Editing",
+          "totalCount": 4,
+          "trackCounts": {
+            "Main": 4
+          },
+          "prevCount": 2,
+          "deltaPp": 0.98
+        },
+        {
+          "name": "Diffusion & Score-Based Models",
+          "englishName": "Diffusion & Score-Based Models",
+          "totalCount": 3,
+          "trackCounts": {
+            "Main": 3
+          },
+          "prevCount": 1,
+          "deltaPp": 1.12
+        },
+        {
+          "name": "Video Generation & Editing",
+          "englishName": "Video Generation & Editing",
+          "totalCount": 3,
+          "trackCounts": {
+            "Main": 3
+          },
+          "prevCount": 5,
+          "deltaPp": -1.96
+        }
+      ]
+    },
+    {
+      "name": "Image Restoration and Enhancement",
+      "englishName": "Image Restoration and Enhancement",
+      "totalCount": 8,
+      "trackCounts": {
+        "Main": 8
+      },
+      "sharePct": 5.03,
+      "prevCount": 11,
+      "deltaPp": -3.43,
+      "subtopics": [
+        {
+          "name": "Image Restoration, Enhancement & Computational Imaging",
+          "englishName": "Image Restoration, Enhancement & Computational Imaging",
+          "totalCount": 8,
+          "trackCounts": {
+            "Main": 8
+          },
+          "prevCount": 11,
+          "deltaPp": -3.43
+        }
+      ]
+    },
+    {
+      "name": "Medical Imaging and Health Computing",
+      "englishName": "Medical Imaging and Health Computing",
+      "totalCount": 8,
+      "trackCounts": {
+        "Main": 8
+      },
+      "sharePct": 5.03,
+      "prevCount": 6,
+      "deltaPp": 0.42,
+      "subtopics": [
+        {
+          "name": "Medical Imaging & Computational Pathology",
+          "englishName": "Medical Imaging & Computational Pathology",
+          "totalCount": 3,
+          "trackCounts": {
+            "Main": 3
+          },
+          "prevCount": 3,
+          "deltaPp": -0.42
+        },
+        {
+          "name": "Physiological Signals & Brain Computing",
+          "englishName": "Physiological Signals & Brain Computing",
+          "totalCount": 3,
+          "trackCounts": {
+            "Main": 3
+          },
+          "prevCount": 1,
+          "deltaPp": 1.12
+        },
+        {
+          "name": "Clinical Modeling & Healthcare Decision Support",
+          "englishName": "Clinical Modeling & Healthcare Decision Support",
+          "totalCount": 1,
+          "trackCounts": {
+            "Main": 1
+          },
+          "prevCount": 2,
+          "deltaPp": -0.91
+        },
+        {
+          "name": "Mental Health & Digital Wellbeing",
+          "englishName": "Mental Health & Digital Wellbeing",
+          "totalCount": 1,
+          "trackCounts": {
+            "Main": 1
+          },
+          "prevCount": 0,
+          "deltaPp": 0.63
+        }
+      ]
+    },
+    {
+      "name": "Human Perception and Biometrics",
+      "englishName": "Human Perception and Biometrics",
+      "totalCount": 7,
+      "trackCounts": {
+        "Main": 7
+      },
+      "sharePct": 4.4,
+      "prevCount": 9,
+      "deltaPp": -2.52,
+      "subtopics": [
+        {
+          "name": "Human Pose & Biometric Perception",
+          "englishName": "Human Pose & Biometric Perception",
+          "totalCount": 6,
+          "trackCounts": {
+            "Main": 6
+          },
+          "prevCount": 4,
+          "deltaPp": 0.7
+        },
+        {
+          "name": "Human Motion Modeling & Human–Object Interaction",
+          "englishName": "Human Motion Modeling & Human–Object Interaction",
+          "totalCount": 1,
+          "trackCounts": {
+            "Main": 1
+          },
+          "prevCount": 5,
+          "deltaPp": -3.22
+        }
+      ]
+    },
+    {
+      "name": "Human–Computer Interaction and Multimedia Applications",
+      "englishName": "Human–Computer Interaction and Multimedia Applications",
+      "totalCount": 7,
+      "trackCounts": {
+        "Main": 7
+      },
+      "sharePct": 4.4,
+      "prevCount": 3,
+      "deltaPp": 2.09,
+      "subtopics": [
+        {
+          "name": "Autonomous Driving & Mobile Robotics",
+          "englishName": "Autonomous Driving & Mobile Robotics",
+          "totalCount": 2,
+          "trackCounts": {
+            "Main": 2
+          },
+          "prevCount": 1,
+          "deltaPp": 0.49
+        },
+        {
+          "name": "Creativity, Writing & Visualization Tools",
+          "englishName": "Creativity, Writing & Visualization Tools",
+          "totalCount": 1,
+          "trackCounts": {
+            "Main": 1
+          },
+          "prevCount": 0,
+          "deltaPp": 0.63
+        },
+        {
+          "name": "Embodied Navigation & Localization",
+          "englishName": "Embodied Navigation & Localization",
+          "totalCount": 1,
+          "trackCounts": {
+            "Main": 1
+          },
+          "prevCount": 0,
+          "deltaPp": 0.63
+        },
+        {
+          "name": "Extended Reality & Spatial Interaction",
+          "englishName": "Extended Reality & Spatial Interaction",
+          "totalCount": 1,
+          "trackCounts": {
+            "Main": 1
+          },
+          "prevCount": 0,
+          "deltaPp": 0.63
+        },
+        {
+          "name": "Radar Sensing & Array Signal Processing",
+          "englishName": "Radar Sensing & Array Signal Processing",
+          "totalCount": 1,
+          "trackCounts": {
+            "Main": 1
+          },
+          "prevCount": 0,
+          "deltaPp": 0.63
+        },
+        {
+          "name": "Transportation & Urban Computing",
+          "englishName": "Transportation & Urban Computing",
+          "totalCount": 1,
+          "trackCounts": {
+            "Main": 1
+          },
+          "prevCount": 0,
+          "deltaPp": 0.63
+        }
+      ]
+    },
+    {
+      "name": "Multimedia Coding and Transmission",
+      "englishName": "Multimedia Coding and Transmission",
+      "totalCount": 6,
+      "trackCounts": {
+        "Main": 6
+      },
+      "sharePct": 3.77,
+      "prevCount": 4,
+      "deltaPp": 0.7,
+      "subtopics": [
+        {
+          "name": "Multimedia Coding & Streaming",
+          "englishName": "Multimedia Coding & Streaming",
+          "totalCount": 6,
+          "trackCounts": {
+            "Main": 6
+          },
+          "prevCount": 4,
+          "deltaPp": 0.7
+        }
+      ]
+    },
+    {
+      "name": "Video Understanding and Motion Analysis",
+      "englishName": "Video Understanding and Motion Analysis",
+      "totalCount": 6,
+      "trackCounts": {
+        "Main": 6
+      },
+      "sharePct": 3.77,
+      "prevCount": 8,
+      "deltaPp": -2.38,
+      "subtopics": [
+        {
+          "name": "Video Understanding & Action Recognition",
+          "englishName": "Video Understanding & Action Recognition",
+          "totalCount": 5,
+          "trackCounts": {
+            "Main": 5
+          },
+          "prevCount": 7,
+          "deltaPp": -2.24
+        },
+        {
+          "name": "Object Tracking & Motion Estimation",
+          "englishName": "Object Tracking & Motion Estimation",
+          "totalCount": 1,
+          "trackCounts": {
+            "Main": 1
+          },
+          "prevCount": 1,
+          "deltaPp": -0.14
+        }
+      ]
+    },
+    {
+      "name": "Computer Graphics and Digital Content Creation",
+      "englishName": "Computer Graphics and Digital Content Creation",
+      "totalCount": 3,
+      "trackCounts": {
+        "Main": 3
+      },
+      "sharePct": 1.89,
+      "prevCount": 0,
+      "deltaPp": 1.89,
+      "subtopics": [
+        {
+          "name": "Digital Humans & Character Animation",
+          "englishName": "Digital Humans & Character Animation",
+          "totalCount": 2,
+          "trackCounts": {
+            "Main": 2
+          },
+          "prevCount": 0,
+          "deltaPp": 1.26
+        },
+        {
+          "name": "Vector Graphics, Fonts & Typography",
+          "englishName": "Vector Graphics, Fonts & Typography",
+          "totalCount": 1,
+          "trackCounts": {
+            "Main": 1
+          },
+          "prevCount": 0,
+          "deltaPp": 0.63
+        }
+      ]
+    }
+  ],
+  "papers": [
+    {"track":"Main","topicName":"Visual Recognition, Detection and Segmentation","subtopicName":"Object Detection & Visual Localization","anthologyId":"10.1145/3743093.3770925","title":"Contracted Gram Tensor Distillation for Object Detection","authors":"Takumi Karasawa, Nakamasa Inoue, Rei Kawakami","url":"https://doi.org/10.1145/3743093.3770925","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3770925","institutions":[{"name":"Institute of Science Tokyo","nameZh":"东京科学大学","rorId":"05dqf9946","authorIndexes":[0,1,2]}]}},
+    {"track":"Main","topicName":"Multimodal Learning and Understanding","subtopicName":"Long Context & Language Model Memory","anthologyId":"10.1145/3743093.3770926","title":"ReSSFormer: A Recursive Sparse Structured Transformer for Scalable and Long-Context Reasoning","authors":"Haochen You, Baojing Liu","url":"https://doi.org/10.1145/3743093.3770926","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3770926","institutions":[{"name":"Columbia University","nameZh":"哥伦比亚大学","rorId":"00hj8s172","authorIndexes":[0]},{"name":"Hebei Institute of Communications","nameZh":"河北传媒学院","rorId":"03pyfvg53","authorIndexes":[1]}]}},
+    {"track":"Main","topicName":"Medical Imaging and Health Computing","subtopicName":"Medical Imaging & Computational Pathology","anthologyId":"10.1145/3743093.3770927","title":"Rethinking Misalignment in Virtual Staining: A Preliminary Study on Using STN-Guided Supervision at Training Time to Improve H&E-to-IHC Translation","authors":"Iman Yi Liao, Mustafa Mahir Suliman Fadlelbari, Mahmoud Khattab, Amr Ahmed, Jia Wern Pan","url":"https://doi.org/10.1145/3743093.3770927","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3770927","institutions":[{"name":"University of Nottingham Malaysia, Semenyih, Malaysia","authorIndexes":[0,1]},{"name":"University of Southampton Malaysia","rorId":"04vxw9c34","authorIndexes":[2]},{"name":"Edge Hill University","rorId":"028ndzd53","authorIndexes":[3]},{"name":"Cancer Research Malaysia, Subang Jaya, Malaysia","authorIndexes":[4]}]}},
+    {"track":"Main","topicName":"Machine Learning and Efficient Computing","subtopicName":"Multi-View Clustering & Graph Representation Learning","anthologyId":"10.1145/3743093.3770928","title":"Breaking Distributional Assumptions in Multi-view Learning: Test-Time Adaptive Fusion via Conformalized Evidence Representation","authors":"Shijie Ding, Xiaodong Yue, Yufei Chen, Jie Shi, Dongqi Xia","url":"https://doi.org/10.1145/3743093.3770928","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3770928","institutions":[{"name":"Shanghai University","nameZh":"上海大学","rorId":"006teas31","authorIndexes":[0,1,3,4]},{"name":"Tongji University","nameZh":"同济大学","rorId":"03rc6as71","authorIndexes":[2]}]}},
+    {"track":"Main","topicName":"Machine Learning and Efficient Computing","subtopicName":"Online Learning, Active Learning & Bandits","anthologyId":"10.1145/3743093.3770929","title":"Dual-View Gradient Probes: Disentangling Uncertainty for Deep Active Learning","authors":"Dongqi Xia, Xiaodong Yue, Yufei Chen, Jie Shi, Shijie Ding","url":"https://doi.org/10.1145/3743093.3770929","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3770929","institutions":[{"name":"Shanghai University","nameZh":"上海大学","rorId":"006teas31","authorIndexes":[0,1,3,4]},{"name":"Tongji University","nameZh":"同济大学","rorId":"03rc6as71","authorIndexes":[2]}]}},
+    {"track":"Main","topicName":"Machine Learning and Efficient Computing","subtopicName":"Federated & Distributed Learning","anthologyId":"10.1145/3743093.3770930","title":"A Unified Framework for the Convergence and Weight Pruning in Federated Learning","authors":"Mengchen Fan, Tianyun Zhang, Baocheng Geng","url":"https://doi.org/10.1145/3743093.3770930","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3770930","institutions":[{"name":"University of Alabama at Birmingham","rorId":"008s83205","authorIndexes":[0,2]},{"name":"Cleveland State University","rorId":"002tx1f22","authorIndexes":[1]}]}},
+    {"track":"Main","topicName":"Visual Recognition, Detection and Segmentation","subtopicName":"Object Detection & Visual Localization","anthologyId":"10.1145/3743093.3770931","title":"Edge-Computing Thermal Object Detection with Homography-Augmented Data for Night Navigation","authors":"Jia-Hong Lin, Hsin-Jung Cheng, Chih-Tsung Shen","url":"https://doi.org/10.1145/3743093.3770931","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3770931","institutions":[{"name":"Industrial Technology Research Institute","nameZh":"工業技術硏究院","rorId":"05szzwt63","authorIndexes":[0,1,2]}]}},
+    {"track":"Main","topicName":"Multimedia Retrieval and Recommendation","subtopicName":"Cross-Modal & Multimedia Retrieval","anthologyId":"10.1145/3743093.3770932","title":"DCN: Decoupled-Coupled Network for Text-based Person Search","authors":"Zhiyuan Qi, Rong Quan, Liangxu Su, Yizhen Jia, Wentong Li, Yichao Yan, Jie Qin","url":"https://doi.org/10.1145/3743093.3770932","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3770932","institutions":[{"name":"Nanjing University of Aeronautics and Astronautics","nameZh":"南京航空航天大学","rorId":"01scyh794","authorIndexes":[0,1,2,3,4,6]},{"name":"Shanghai Jiao Tong University","nameZh":"上海交通大学","rorId":"0220qvk04","authorIndexes":[5]}]}},
+    {"track":"Main","topicName":"Multimedia Security and Content Integrity","subtopicName":"Factuality & Hallucination","anthologyId":"10.1145/3743093.3770933","title":"Mitigating Hallucinations in Large Vision-Language Models via Dual Contrastive Decoding","authors":"Jiulong Wu, Yucheng Shen, Haixin Sun, Min Cao","url":"https://doi.org/10.1145/3743093.3770933","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3770933","institutions":[{"name":"Soochow University","nameZh":"苏州大学","rorId":"05t8y2r12","authorIndexes":[0,1,2,3]}]}},
+    {"track":"Main","topicName":"Human Perception and Biometrics","subtopicName":"Human Motion Modeling & Human–Object Interaction","anthologyId":"10.1145/3743093.3770934","title":"Wandering and feeling the Scenes: Body-Aware Diffusion for 3D Human Motion Generation","authors":"Chong Zhang, Jingyu Gong, Shaohui Lin, Yang Li, Zhizhong Zhang","url":"https://doi.org/10.1145/3743093.3770934","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3770934","institutions":[{"name":"East China Normal University","nameZh":"华东师范大学","rorId":"02n96ep67","authorIndexes":[0,1,2,3,4]}]}},
+    {"track":"Main","topicName":"Human–Computer Interaction and Multimedia Applications","subtopicName":"Embodied Navigation & Localization","anthologyId":"10.1145/3743093.3770935","title":"WP-CMA: Waypoint Prediction for Cross-modal Alignment of Vision-and-Language Navigation in Continuous Environments","authors":"Siyang Fu, Yifei Wu, Ting Yu","url":"https://doi.org/10.1145/3743093.3770935","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3770935","institutions":[{"name":"Hangzhou Normal University","nameZh":"杭州师范大学","rorId":"014v1mr15","authorIndexes":[0,2]},{"name":"SHANGRAO NORMAL COLLEGE, Shangrao, JiangXi, China","authorIndexes":[1]}]}},
+    {"track":"Main","topicName":"Human–Computer Interaction and Multimedia Applications","subtopicName":"Autonomous Driving & Mobile Robotics","anthologyId":"10.1145/3743093.3770936","title":"DriveEval-Agent: A Closed-Loop Framework Combining Zero-Shot Benchmarking and Full Fine-Tuning for Multimodal Autonomous Driving","authors":"Jingwen Zhao, junwei Hu, yichu Liu","url":"https://doi.org/10.1145/3743093.3770936","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3770936","institutions":[{"name":"Sun Yat-sen University","nameZh":"中山大学","rorId":"0064kty71","authorIndexes":[0]},{"name":"South China Normal University","nameZh":"华南师范大学","rorId":"01kq0pv72","authorIndexes":[1]},{"name":"Desay SV Automotive Co., Ltd Huizhou, China, Huizhou, Guangdong, China","authorIndexes":[2]}]}},
+    {"track":"Main","topicName":"Computer Graphics and Digital Content Creation","subtopicName":"Vector Graphics, Fonts & Typography","anthologyId":"10.1145/3743093.3770937","title":"TOVect: Topology-Optimized Vectorization for Intangible Cultural Heritage Thangka Element Line Art","authors":"Anshu Hu, Yifei Sun, Jiachen Li, Yanchun Ma, Qing Xie, Yongjian Liu","url":"https://doi.org/10.1145/3743093.3770937","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3770937","institutions":[{"name":"Wuhan University of Technology","nameZh":"武汉理工大学","rorId":"03fe7t173","authorIndexes":[0,2,4,5]},{"name":"Chomo Yarlung Tibet co., Ltd, Lhasa, China","authorIndexes":[1]},{"name":"Wuhan Vocational College of Software and Engineering","nameZh":"武汉软件工程职业学院","rorId":"02xqe4797","authorIndexes":[3]}]}},
+    {"track":"Main","topicName":"Multimedia Security and Content Integrity","subtopicName":"Model & Agent Security","anthologyId":"10.1145/3743093.3770938","title":"When Hallucinated Concepts Cross Modals: Unveiling Backdoor Vulnerability in Multi-modal In-context Learning","authors":"Guanyu Hou, Jiaming He, Yitong Qiao, Jiachen Li, Qiyang Song, Ji Guo, Zihan Wang, Wenbo Jiang","url":"https://doi.org/10.1145/3743093.3770938","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3770938","institutions":[{"name":"University of Manchester","nameZh":"曼彻斯特大学","rorId":"027m9bs27","authorIndexes":[0]},{"name":"University of Electronic Science and Technology of China","nameZh":"电子科技大学","rorId":"04qr3zq92","authorIndexes":[1,5,6,7]},{"name":"Sun Yat-sen University","nameZh":"中山大学","rorId":"0064kty71","authorIndexes":[2]},{"name":"Wuhan University of Technology","nameZh":"武汉理工大学","rorId":"03fe7t173","authorIndexes":[3]},{"name":"Chinese Academy of Sciences","nameZh":"中国科学院","rorId":"034t30j35","authorIndexes":[4]}]}},
+    {"track":"Main","topicName":"Multimedia Security and Content Integrity","subtopicName":"Model & Agent Security","anthologyId":"10.1145/3743093.3770939","title":"You Are Out of My Focus: A Defocus-Blur Backdoor Attack against Deep Learning Models","authors":"Tao Wang, Hongwei Li, Wenbo Jiang, Jiaming He, Zihan Wang, Rui Zhang, Ji Guo, Jiachen Li","url":"https://doi.org/10.1145/3743093.3770939","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3770939","institutions":[{"name":"University of Electronic Science and Technology of China","nameZh":"电子科技大学","rorId":"04qr3zq92","authorIndexes":[0,1,2,3,4,5,6]},{"name":"Wuhan University of Technology","nameZh":"武汉理工大学","rorId":"03fe7t173","authorIndexes":[7]}]}},
+    {"track":"Main","topicName":"Machine Learning and Efficient Computing","subtopicName":"Federated & Distributed Learning","anthologyId":"10.1145/3743093.3770940","title":"Unveiling Byzantine-robust with Varied Batch Sizes across Different Clients in Federated Learning","authors":"Yunxuan Li, Yuxin Wei, Xinjian Huang, Bo Du","url":"https://doi.org/10.1145/3743093.3770940","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3770940","institutions":[{"name":"Nanjing University of Science and Technology","nameZh":"南京理工大学","rorId":"00xp9wg62","authorIndexes":[0,1,2]},{"name":"Wuhan University","nameZh":"武汉大学","rorId":"033vjfk17","authorIndexes":[3]}]}},
+    {"track":"Main","topicName":"Multimedia Retrieval and Recommendation","subtopicName":"Conversational & Interactive Recommendation","anthologyId":"10.1145/3743093.3770941","title":"Sequence-augmented Conversational Recommendation System Based on Diffusion Models for Personalized Cultural Exploration","authors":"Lun Tan, Jun Gong, Jiakui Shen, Yunqi Mi, Guoshuai Zhao, Jialie Shen, Xueming Qian","url":"https://doi.org/10.1145/3743093.3770941","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3770941","institutions":[{"name":"Xi'an Jiaotong University","nameZh":"西安交通大学","rorId":"017zhmm22","authorIndexes":[0,1,2,3,4,6]},{"name":"City St George's, University of London","rorId":"047ybhc09","authorIndexes":[5]}]}},
+    {"track":"Main","topicName":"Multimedia Retrieval and Recommendation","subtopicName":"Sequential & Session-Based Recommendation","anthologyId":"10.1145/3743093.3770943","title":"Multi-Task Learning with Adaptive Fusion for Point-of-Interest Recommendation","authors":"Bosong Yang, Chengxu Liu, Boyang Yan, Zimo Zhu","url":"https://doi.org/10.1145/3743093.3770943","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3770943","institutions":[{"name":"Xi'an Jiaotong University","nameZh":"西安交通大学","rorId":"017zhmm22","authorIndexes":[0,1,2,3]}]}},
+    {"track":"Main","topicName":"Multimodal Learning and Understanding","subtopicName":"Sentiment, Stance & Argument Analysis","anthologyId":"10.1145/3743093.3770944","title":"Dynamic Text-guided Multi-task Transformer for Multi-modal Sentiment Analysis","authors":"Weile Huang, Weihong Cai, Zhanting She","url":"https://doi.org/10.1145/3743093.3770944","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3770944","institutions":[{"name":"Shantou University","nameZh":"汕头大学","rorId":"01a099706","authorIndexes":[0,1,2]}]}},
+    {"track":"Main","topicName":"Multimedia Retrieval and Recommendation","subtopicName":"Cross-Modal & Multimedia Retrieval","anthologyId":"10.1145/3743093.3770945","title":"Robust Dual Embedding Contrastive Learning for Text-to-Image Person Re-identification with Noisy Correspondence","authors":"Jingjie Zhang, Lingli Tang, Jiachen Li, Jinyu Xu, Yanchun Ma, Qing Xie","url":"https://doi.org/10.1145/3743093.3770945","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3770945","institutions":[{"name":"Wuhan University of Technology","nameZh":"武汉理工大学","rorId":"03fe7t173","authorIndexes":[0,1,2,3,5]},{"name":"Wuhan Vocational College of Software and Engineering","nameZh":"武汉软件工程职业学院","rorId":"02xqe4797","authorIndexes":[4]}]}},
+    {"track":"Main","topicName":"Generative Models and Content Synthesis","subtopicName":"Image Synthesis & Editing","anthologyId":"10.1145/3743093.3770946","title":"Dual-Space Adaptive Fusion for Self-supervised Text-guided Image Editing","authors":"Qingyang Liu, Haonan Zhao, Li Niu","url":"https://doi.org/10.1145/3743093.3770946","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3770946","institutions":[{"name":"Shanghai Jiao Tong University","nameZh":"上海交通大学","rorId":"0220qvk04","authorIndexes":[0,1,2]}]}},
+    {"track":"Main","topicName":"Machine Learning and Efficient Computing","subtopicName":"Federated & Distributed Learning","anthologyId":"10.1145/3743093.3770947","title":"Federated Deep Incomplete Multi-View Clustering with Heterogeneity-Matching and Attention-Based Imputation","authors":"Lang Qin, Xiaorui Jiang, Yu Gao, Yong Liao","url":"https://doi.org/10.1145/3743093.3770947","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3770947","institutions":[{"name":"University of Science and Technology of China","nameZh":"中国科学技术大学","rorId":"04c4dkn09","authorIndexes":[0,1,2,3]}]}},
+    {"track":"Main","topicName":"Generative Models and Content Synthesis","subtopicName":"Video Generation & Editing","anthologyId":"10.1145/3743093.3770948","title":"MoCA: Identity-Preserving Text-to-Video Generation via Mixture of Cross Attention","authors":"Qi Xie, Yongjia Ma, Donglin Di, Xuehao Gao, Xun Yang","url":"https://doi.org/10.1145/3743093.3770948","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3770948","institutions":[{"name":"University of Science and Technology of China","nameZh":"中国科学技术大学","rorId":"04c4dkn09","authorIndexes":[0,4]},{"name":"Li Auto, Beijing, China","authorIndexes":[1,2]},{"name":"Northwestern Polytechnical University","nameZh":"西北工业大学","rorId":"01y0j0j86","authorIndexes":[3]}]}},
+    {"track":"Main","topicName":"Machine Learning and Efficient Computing","subtopicName":"Mixture-of-Experts Models & Sparse Routing","anthologyId":"10.1145/3743093.3770949","title":"Mixture of Group Experts for Learning Invariant Representations","authors":"Lei Kang, Jia Li, Mi Tian, Hua Huang","url":"https://doi.org/10.1145/3743093.3770949","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3770949","institutions":[{"name":"Beijing Normal University","nameZh":"北京师范大学","rorId":"022k4wk35","authorIndexes":[0,1,3]},{"name":"TAL Education Group, Beijing, China","authorIndexes":[2]}]}},
+    {"track":"Main","topicName":"Multimodal Learning and Understanding","subtopicName":"Multimodal Captioning & Visual Storytelling","anthologyId":"10.1145/3743093.3770950","title":"Q-Adapter: Visual Query Adapter for Extracting Textually-related Features in Video Captioning","authors":"Junan Chen, Trung Thanh Nguyen, Takahiro Komamizu, Ichiro Ide","url":"https://doi.org/10.1145/3743093.3770950","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3770950","institutions":[{"name":"Nagoya University","nameZh":"名古屋大学","rorId":"04chrp450","authorIndexes":[0,1,2,3]}]}},
+    {"track":"Main","topicName":"Multimedia Coding and Transmission","subtopicName":"Multimedia Coding & Streaming","anthologyId":"10.1145/3743093.3770951","title":"Multi-Scale Attention Prediction and Multi-Path Fusion Attention For Compressed Video Quality Enhancement","authors":"Chi Cheng, Bingyu Wu, Haojun Ai, Xinyue Yang, Pengfei Lv, Feng Zhang","url":"https://doi.org/10.1145/3743093.3770951","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3770951","institutions":[{"name":"Wuhan University","nameZh":"武汉大学","rorId":"033vjfk17","authorIndexes":[0,2,3,4,5]},{"name":"Tufts University","rorId":"05wvpxv85","authorIndexes":[1]}]}},
+    {"track":"Main","topicName":"Machine Learning and Efficient Computing","subtopicName":"Continual & Incremental Learning","anthologyId":"10.1145/3743093.3770952","title":"ChronoSelect: Robust Learning with Noisy Labels via Dynamics Temporal Memory","authors":"Jianchao Wang, Qingfeng Li, PengCheng Zheng, Xiaorong Pu, Yazhou Ren","url":"https://doi.org/10.1145/3743093.3770952","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3770952","institutions":[{"name":"University of Electronic Science and Technology of China","nameZh":"电子科技大学","rorId":"04qr3zq92","authorIndexes":[0,1,2,3,4]}]}},
+    {"track":"Main","topicName":"Human Perception and Biometrics","subtopicName":"Human Pose & Biometric Perception","anthologyId":"10.1145/3743093.3770953","title":"Cloth-Changing Person Re-identification with Human Keypoint Prediction","authors":"Nian Wang, Yuhai Zhou, Jin Zheng","url":"https://doi.org/10.1145/3743093.3770953","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3770953","institutions":[{"name":"Beihang University","nameZh":"北京航空航天大学","rorId":"00wk2mp56","authorIndexes":[0,1,2]},{"name":"State Key Laboratory of Virtual Reality Technology and Systems","nameZh":"虚拟现实技术与系统国家重点实验室","rorId":"0009eea46","authorIndexes":[2]}]}},
+    {"track":"Main","topicName":"3D Vision and Neural Rendering","subtopicName":"Camera Localization, Geometric Matching & SLAM","anthologyId":"10.1145/3743093.3770954","title":"SuPACape: Graph-based Category-Agnostic Pose Estimation with Super-Category and Pose Adaptivity","authors":"Yi-Hsuan Lu, Wei-Ta Chu","url":"https://doi.org/10.1145/3743093.3770954","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3770954","institutions":[{"name":"National Cheng Kung University","nameZh":"國立成功大學","rorId":"01b8kcc49","authorIndexes":[0,1]}]}},
+    {"track":"Main","topicName":"Generative Models and Content Synthesis","subtopicName":"Diffusion & Score-Based Models","anthologyId":"10.1145/3743093.3770955","title":"GAOT: Generating Articulated Objects Through Text-Guided Diffusion Models","authors":"Hao Sun, Lei Fan, Donglin Di, Shaohui Liu","url":"https://doi.org/10.1145/3743093.3770955","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3770955","institutions":[{"name":"Harbin Institute of Technology","nameZh":"哈尔滨工业大学","rorId":"01yqg2h08","authorIndexes":[0,3]},{"name":"University of New South Wales","nameZh":"新南威尔士大学","authorIndexes":[1]},{"name":"Li Auto, Beijing, China","authorIndexes":[2]}]}},
+    {"track":"Main","topicName":"Multimodal Learning and Understanding","subtopicName":"Multimodal Captioning & Visual Storytelling","anthologyId":"10.1145/3743093.3770956","title":"OPCap:Object-aware Prompting Captioning","authors":"Feiyang Huang, Yang Cao, Jingyue Zhong","url":"https://doi.org/10.1145/3743093.3770956","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3770956","institutions":[{"name":"South China Normal University","nameZh":"华南师范大学","rorId":"01kq0pv72","authorIndexes":[0,1,2]}]}},
+    {"track":"Main","topicName":"Multimedia Coding and Transmission","subtopicName":"Multimedia Coding & Streaming","anthologyId":"10.1145/3743093.3770957","title":"Joint Optimization for Image Compression and Deblurring via Blur-Aware Guidance","authors":"Zunian Wan, Jiancheng Zhao, Yepeng Ding, Jinfeng Guan, Lingfeng Zhang, Takefumi Ogawa","url":"https://doi.org/10.1145/3743093.3770957","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3770957","institutions":[{"name":"The University of Tokyo","nameZh":"东京大学","rorId":"057zh3y96","authorIndexes":[0,1,3,4,5]},{"name":"Hiroshima University","rorId":"03t78wx29","authorIndexes":[2]}]}},
+    {"track":"Main","topicName":"Multimedia Retrieval and Recommendation","subtopicName":"Composed Image Retrieval","anthologyId":"10.1145/3743093.3770958","title":"Test-time Filtering Boosts Training-free Zero-shot Composed Image Retrieval","authors":"Haoyue Chong, Lunbo Li, Haofeng Zhang","url":"https://doi.org/10.1145/3743093.3770958","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3770958","institutions":[{"name":"Nanjing University of Science and Technology","nameZh":"南京理工大学","rorId":"00xp9wg62","authorIndexes":[0,1,2]}]}},
+    {"track":"Main","topicName":"Visual Recognition, Detection and Segmentation","subtopicName":"Visual Recognition & Image Classification","anthologyId":"10.1145/3743093.3770959","title":"Learn Concepts from Multi-Scale Visual Information for Compositional Zero-Shot Learning","authors":"Guanyu Wang, Zhijie Tan, Xu Chu, Xinrong Chen, Tong Mo, Weiping Li","url":"https://doi.org/10.1145/3743093.3770959","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3770959","institutions":[{"name":"Peking University","nameZh":"北京大学","rorId":"02v51f717","authorIndexes":[0,1,2,3,4,5]}]}},
+    {"track":"Main","topicName":"Multimedia Retrieval and Recommendation","subtopicName":"Composed Image Retrieval","anthologyId":"10.1145/3743093.3770960","title":"Leveraging Pseudo-triplet and Flexible Prompt for Zero-shot Composed Image Retrieval","authors":"Haoyue Chong, Lunbo Li, Haofeng Zhang","url":"https://doi.org/10.1145/3743093.3770960","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3770960","institutions":[{"name":"Nanjing University of Science and Technology","nameZh":"南京理工大学","rorId":"00xp9wg62","authorIndexes":[0,1,2]}]}},
+    {"track":"Main","topicName":"Generative Models and Content Synthesis","subtopicName":"Image Synthesis & Editing","anthologyId":"10.1145/3743093.3770961","title":"An Interactive Drawing Assistant Harmonizing User Control and Creative Freedom in Image Generation","authors":"Jingyi Chen, Zixin Zhang","url":"https://doi.org/10.1145/3743093.3770961","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3770961","institutions":[{"name":"Durham University","nameZh":"杜伦大学","rorId":"01v29qb04","authorIndexes":[0]},{"name":"Shanghai Jiao Tong University","nameZh":"上海交通大学","rorId":"0220qvk04","authorIndexes":[1]}]}},
+    {"track":"Main","topicName":"Medical Imaging and Health Computing","subtopicName":"Medical Imaging & Computational Pathology","anthologyId":"10.1145/3743093.3770962","title":"Extending Pretrained Diffusion Models for Medical Image-Label Generation","authors":"Yuenan Sun, Li Chen, Zhida Feng","url":"https://doi.org/10.1145/3743093.3770962","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3770962","institutions":[{"name":"Wuhan University of Science and Technology","nameZh":"武汉科技大学","rorId":"00e4hrk88","authorIndexes":[0,1,2]}]}},
+    {"track":"Main","topicName":"Video Understanding and Motion Analysis","subtopicName":"Video Understanding & Action Recognition","anthologyId":"10.1145/3743093.3770963","title":"IFFN: Irrelevant Frames Filtering Network for Online Action Detection","authors":"Ming-Xuan Lin, Hong-Bo Zhang, Bo-Sheng Zheng, Jing-Hua Liu, Zhenzhen Sun, Qing Lei","url":"https://doi.org/10.1145/3743093.3770963","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3770963","institutions":[{"name":"Huaqiao University","nameZh":"华侨大学","rorId":"03frdh605","authorIndexes":[0,1,2,3,4,5]}]}},
+    {"track":"Main","topicName":"Image Restoration and Enhancement","subtopicName":"Image Restoration, Enhancement & Computational Imaging","anthologyId":"10.1145/3743093.3770964","title":"CSSA-Fusion: Channel Selective and Spatial Alignment Infrared-Visible Image Fusion","authors":"Zhen Li, Zhi Zeng, Zhongrui Xiao, Ming Wen, Zhiyuan Zhang, Yibin Tian","url":"https://doi.org/10.1145/3743093.3770964","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3770964","institutions":[{"name":"Chongqing Normal University","nameZh":"重庆师范大学","rorId":"01dcw5w74","authorIndexes":[0,1,2]},{"name":"Shenzhen University","nameZh":"深圳大学","rorId":"01vy4gh70","authorIndexes":[3,5]},{"name":"Singapore Management University","nameZh":"新加坡管理大学","rorId":"050qmg959","authorIndexes":[4]}]}},
+    {"track":"Main","topicName":"Medical Imaging and Health Computing","subtopicName":"Mental Health & Digital Wellbeing","anthologyId":"10.1145/3743093.3770965","title":"Personality-Enhanced Multimodal Depression Detection in the Elderly","authors":"Honghong Wang","url":"https://doi.org/10.1145/3743093.3770965","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3770965","institutions":[{"name":"Research Center, Beijing Fosafer Information Technology Co., Ltd., Beijing, Beijing, China","authorIndexes":[0]}]}},
+    {"track":"Main","topicName":"Image Restoration and Enhancement","subtopicName":"Image Restoration, Enhancement & Computational Imaging","anthologyId":"10.1145/3743093.3770966","title":"MS²G-Net: A Multi-Scale and Multi-Structural Guided Network for Information-Preserving Restoration of Ancient Murals","authors":"Shengping Xiong, Ying Yu","url":"https://doi.org/10.1145/3743093.3770966","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3770966","institutions":[{"name":"Yunnan University","nameZh":"云南大学","rorId":"0040axw97","authorIndexes":[0,1]}]}},
+    {"track":"Main","topicName":"Multimedia Security and Content Integrity","subtopicName":"Content Authentication, Watermarking & Provenance","anthologyId":"10.1145/3743093.3770967","title":"Time Step Generating: A Universal Synthesized Deepfake Image Detector","authors":"Ziyue Zeng, Yupei Guo, Haoyuan Liu, Dingjie Peng, Hiroshi Watanabe","url":"https://doi.org/10.1145/3743093.3770967","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3770967","institutions":[{"name":"Waseda University","nameZh":"早稻田大学","rorId":"00ntfnx83","authorIndexes":[0,2,3,4]},{"name":"Tokyo University of Science","nameZh":"东京理科大学","rorId":"05sj3n476","authorIndexes":[1]}]}},
+    {"track":"Main","topicName":"3D Vision and Neural Rendering","subtopicName":"3D & Dynamic Scene Reconstruction","anthologyId":"10.1145/3743093.3770968","title":"In-Sensor Real-Time 3D Surface Reconstruction via Parallel Morphological Computing Using Linear Laser","authors":"Zheng Hu, Shuhuan Hao, Jiajian Zheng, Huixin Zhong, Yanan Liu","url":"https://doi.org/10.1145/3743093.3770968","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3770968","institutions":[{"name":"Shanghai University","nameZh":"上海大学","rorId":"006teas31","authorIndexes":[0,1,2,4]},{"name":"Xi’an Jiaotong-Liverpool University","nameZh":"西交利物浦大学","rorId":"03zmrmn05","authorIndexes":[3]}]}},
+    {"track":"Main","topicName":"Machine Learning and Efficient Computing","subtopicName":"Federated & Distributed Learning","anthologyId":"10.1145/3743093.3770969","title":"One-shot Multimodal Federated Learning via Diverse Synthetic Feature Optimization","authors":"Fan Qi, Ziqi Zhao, Zixin Zhang, Huaiwen Zhang","url":"https://doi.org/10.1145/3743093.3770969","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3770969","institutions":[{"name":"Tianjin University of Technology","nameZh":"天津理工大学","rorId":"00zbe0w13","authorIndexes":[0,1,2]},{"name":"Inner Mongolia University","nameZh":"内蒙古大学","rorId":"0106qb496","authorIndexes":[3]}]}},
+    {"track":"Main","topicName":"Multimedia Retrieval and Recommendation","subtopicName":"Multimodal Recommendation","anthologyId":"10.1145/3743093.3770970","title":"Behavior Conditional Diffusion Model for Multi-Modal Recommendation","authors":"Mengfan Kong, Chonghao Chen, Zhiqiang Pan, Fei Cai, Aimin Luo","url":"https://doi.org/10.1145/3743093.3770970","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3770970","institutions":[{"name":"National University of Defense Technology","nameZh":"国防科技大学","rorId":"05d2yfz11","authorIndexes":[0,1,2,3,4]}]}},
+    {"track":"Main","topicName":"Machine Learning and Efficient Computing","subtopicName":"Federated & Distributed Learning","anthologyId":"10.1145/3743093.3770971","title":"FedART: Enhancing Replay in Federated Incremental Learning","authors":"Zijiang Tan, Haodi Wang, Libin Jiao, Rongfang Bie","url":"https://doi.org/10.1145/3743093.3770971","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3770971","institutions":[{"name":"Beijing Normal University","nameZh":"北京师范大学","rorId":"022k4wk35","authorIndexes":[0,3]},{"name":"City University of Hong Kong","nameZh":"香港城市大学","rorId":"03q8dnn23","authorIndexes":[1]},{"name":"China University of Mining and Technology - Beijing","nameZh":"中国矿业大学（北京）","rorId":"003ncxf91","authorIndexes":[2]}]}},
+    {"track":"Main","topicName":"Medical Imaging and Health Computing","subtopicName":"Clinical Modeling & Healthcare Decision Support","anthologyId":"10.1145/3743093.3770973","title":"An Evaluation of Open Source Data Anonymisation Tools for Medical Data","authors":"Anjali Pullattukunnel, Ibraheem Al-Dhamari, Jan Jurjens","url":"https://doi.org/10.1145/3743093.3770973","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3770973","institutions":[{"name":"University of Koblenz","rorId":"0433e6t24","authorIndexes":[0,1,2]},{"name":"Fraunhofer ISST, Dortmund, Germany","authorIndexes":[2]}]}},
+    {"track":"Main","topicName":"Visual Recognition, Detection and Segmentation","subtopicName":"Image & Video Segmentation","anthologyId":"10.1145/3743093.3770974","title":"SAAB: Enhancing Action Segmentation via Spatial Attention Pooling and Action-Background Classifier","authors":"Zhenhui Lou, Xia Zhang, Fengjie Li, Jiangtao Ye, Xiaoping Jiang, Zhenbo Cheng","url":"https://doi.org/10.1145/3743093.3770974","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3770974","institutions":[{"name":"Zhejiang University of Technology","nameZh":"浙江工业大学","rorId":"02djqfd08","authorIndexes":[0,1,2,3,4,5]}]}},
+    {"track":"Main","topicName":"3D Vision and Neural Rendering","subtopicName":"Neural Rendering & Novel View Synthesis","anthologyId":"10.1145/3743093.3770975","title":"OF-NeRF: A Subjective Benchmark of Perceptual Quality Assessment for Outward-Facing NeRF Scenes with Multiple Distortions and Diverse Viewing Trajectories","authors":"Qian Wang, Zongju Peng, Wenhui Zou, Fen Chen, Kai Xu, Youshuang Zhao","url":"https://doi.org/10.1145/3743093.3770975","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3770975","institutions":[{"name":"Chongqing University of Technology","nameZh":"重庆理工大学","rorId":"04vgbd477","authorIndexes":[0,1,3,4,5]},{"name":"Ningbo University","nameZh":"宁波大学","rorId":"03et85d35","authorIndexes":[2]}]}},
+    {"track":"Main","topicName":"Speech, Audio and Music","subtopicName":"Audiovisual Scene Analysis & Source Separation","anthologyId":"10.1145/3743093.3770976","title":"SeeingSounds: Learning Audio-to-Visual Alignment via Text","authors":"Simone Carnemolla, Matteo Pennisi, Chiara Maria Russo, Simone Palazzo, Daniela Giordano, Concetto Spampinato","url":"https://doi.org/10.1145/3743093.3770976","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3770976","institutions":[{"name":"University of Catania","rorId":"03a64bh57","authorIndexes":[0,1,2,3,4,5]}]}},
+    {"track":"Main","topicName":"Multimodal Learning and Understanding","subtopicName":"Multimodal Spatial & Temporal Reasoning","anthologyId":"10.1145/3743093.3770977","title":"Omnidirectional Spatial Modeling from Correlated Panoramas","authors":"Xinshen Zhang, Tongxi Fu, Zheng Xu","url":"https://doi.org/10.1145/3743093.3770977","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3770977","institutions":[{"name":"Department of Electrical and Electronic Engineering, The Hong Kong Polytechnic University(PolyU), Hong Kong, Hong Kong","authorIndexes":[0]},{"name":"Zhejiang Sci-Tech University","nameZh":"浙江理工大学","rorId":"03893we55","authorIndexes":[1]},{"name":"The Hong Kong University of Science and Technology (Guangzhou)","nameZh":"香港科技大学（广州）","rorId":"050h0vm43","authorIndexes":[2]}]}},
+    {"track":"Main","topicName":"Video Understanding and Motion Analysis","subtopicName":"Video Understanding & Action Recognition","anthologyId":"10.1145/3743093.3770978","title":"CPR-CLIP: Cross-modal Consistent and Prompt-diverse Regularized CLIP for Action Recognition","authors":"Hao Song, Yangjun Ou, Chen Wang","url":"https://doi.org/10.1145/3743093.3770978","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3770978","institutions":[{"name":"Wuhan Textile University","nameZh":"武汉纺织大学","rorId":"02jgsf398","authorIndexes":[0,1,2]}]}},
+    {"track":"Main","topicName":"Visual Recognition, Detection and Segmentation","subtopicName":"Image & Video Segmentation","anthologyId":"10.1145/3743093.3770979","title":"Learning Content-enhanced Tokens for Domain Generalized Semantic Segmentation","authors":"Shishun Tian, Ziqi Yang, Wenbin Zou, Yuanhao Gong, Guanghui Yue, Ting Su","url":"https://doi.org/10.1145/3743093.3770979","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3770979","institutions":[{"name":"Shenzhen University","nameZh":"深圳大学","rorId":"01vy4gh70","authorIndexes":[0,1,2,4]},{"name":"Changchun Institute of Optics, Fine Mechanics and Physics","nameZh":"中国科学院长春光学精密机械与物理研究所","rorId":"012rct222","authorIndexes":[3]},{"name":"Chinese Academy of Sciences","nameZh":"中国科学院","rorId":"034t30j35","authorIndexes":[3]},{"name":"Shenzhen MSU-BIT University","nameZh":"深圳北理莫斯科大学","rorId":"02q963474","authorIndexes":[5]}]}},
+    {"track":"Main","topicName":"Visual Recognition, Detection and Segmentation","subtopicName":"Image & Video Segmentation","anthologyId":"10.1145/3743093.3770980","title":"CCANet : A Cognition-Inspired Framework for Few-Shot Segmentation from Category-Agnostic to Category-Aware","authors":"Long Zhou, Ronggui Wang, Lixia Xue, Juan Yang","url":"https://doi.org/10.1145/3743093.3770980","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3770980","institutions":[{"name":"Hefei University of Technology","nameZh":"合肥工业大学","rorId":"02czkny70","authorIndexes":[0,1,2,3]}]}},
+    {"track":"Main","topicName":"Generative Models and Content Synthesis","subtopicName":"Video Generation & Editing","anthologyId":"10.1145/3743093.3770981","title":"UniCP: A Unified Caching and Pruning Framework for Efficient Video Generation","authors":"Wenzhang Sun, Qirui Hou, Donglin Di, Jiahui Yang, Yongjia Ma, Jianxun Cui","url":"https://doi.org/10.1145/3743093.3770981","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3770981","institutions":[{"name":"Li Auto, Beijing, China","authorIndexes":[0,2,4]},{"name":"Harbin Institute of Technology","nameZh":"哈尔滨工业大学","rorId":"01yqg2h08","authorIndexes":[1,3,5]},{"name":"Chongqing Research Institute of HIT, Chongqing, China","authorIndexes":[1,3,5]}]}},
+    {"track":"Main","topicName":"Machine Learning and Efficient Computing","subtopicName":"Datasets, Corpora & Data Governance","anthologyId":"10.1145/3743093.3770982","title":"A new dataset and method for comprehensive evaluation of visual design elements in educational slides","authors":"Xinning Du, Qiwen Liang, Jianping Ren, Ming Fang, Shuhua Liu","url":"https://doi.org/10.1145/3743093.3770982","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3770982","institutions":[{"name":"Northeast Normal University","nameZh":"东北师范大学","rorId":"02rkvz144","authorIndexes":[0,1,2,3,4]}]}},
+    {"track":"Main","topicName":"Multimodal Learning and Understanding","subtopicName":"Multimodal Affect Understanding","anthologyId":"10.1145/3743093.3770983","title":"Multimodal Hyperbolic Embedding and Hyperbolic Hypergraph Fusion for Emotion Recognition in Conversation","authors":"Yao Zheng, Guowei Chen, Wenchao Song, Yanchao Liu, Pengzhou Zhang","url":"https://doi.org/10.1145/3743093.3770983","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3770983","institutions":[{"name":"Communication University of China","nameZh":"中国传媒大学","rorId":"04facbs33","authorIndexes":[0,1,2,3,4]}]}},
+    {"track":"Main","topicName":"Visual Recognition, Detection and Segmentation","subtopicName":"Image & Video Segmentation","anthologyId":"10.1145/3743093.3770984","title":"APGNet: Adaptive Prior-Guided for Underwater Camouflaged Object Detection","authors":"Xinxin Huang, Han Sun, Junmin Cai, Ningzhong Liu, Huiyu Zhou","url":"https://doi.org/10.1145/3743093.3770984","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3770984","institutions":[{"name":"Nanjing University of Aeronautics and Astronautics","nameZh":"南京航空航天大学","rorId":"01scyh794","authorIndexes":[0,1,2,3]},{"name":"University of Leicester","nameZh":"莱斯特大学","rorId":"04h699437","authorIndexes":[4]}]}},
+    {"track":"Main","topicName":"Computer Graphics and Digital Content Creation","subtopicName":"Digital Humans & Character Animation","anthologyId":"10.1145/3743093.3770985","title":"CharCom: Composable Identity Control for Multi-Character Story Illustration","authors":"Zhongsheng Wang, Ming Lin, Zhedong Lin, Yaser Shakib, Qian Liu, Jiamou Liu","url":"https://doi.org/10.1145/3743093.3770985","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3770985","institutions":[{"name":"University of Auckland","nameZh":"奥克兰大学","rorId":"03b94tp07","authorIndexes":[0,1,2,4,5]},{"name":"Wuhan University of Communication","nameZh":"武汉传媒学院","rorId":"03j2g8d90","authorIndexes":[0]},{"name":"Bedaia.ai, Auckland, New Zealand","authorIndexes":[3]}]}},
+    {"track":"Main","topicName":"Multimodal Learning and Understanding","subtopicName":"Multimodal Captioning & Visual Storytelling","anthologyId":"10.1145/3743093.3770987","title":"DualCap: Enhancing Lightweight Image Captioning via Dual Retrieval with Similar Scenes Visual Prompts","authors":"Binbin Li, Guimiao Yang, Zisen Qi, Haiping Wang, Yu Ding","url":"https://doi.org/10.1145/3743093.3770987","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3770987","institutions":[{"name":"Institute of Information Engineering, Chinese Academy of Sciences","nameZh":"中国科学院信息工程研究所","authorIndexes":[0,1,2,3,4]},{"name":"University of Chinese Academy of Sciences","nameZh":"中国科学院大学","rorId":"05qbk4x57","authorIndexes":[0,1]}]}},
+    {"track":"Main","topicName":"Image Restoration and Enhancement","subtopicName":"Image Restoration, Enhancement & Computational Imaging","anthologyId":"10.1145/3743093.3770988","title":"Single Image Dehazing Network Based on Depth-Guided Sparse Attention","authors":"Xiaolong Kou, Ru Yi, Jie Xing, Youchen Wang","url":"https://doi.org/10.1145/3743093.3770988","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3770988","institutions":[{"name":"Inner Mongolia University","nameZh":"内蒙古大学","rorId":"0106qb496","authorIndexes":[0,1,2,3]}]}},
+    {"track":"Main","topicName":"Machine Learning and Efficient Computing","subtopicName":"Transfer Learning & Domain Adaptation","anthologyId":"10.1145/3743093.3770989","title":"Pseudo-Partial Label Helps: A Simple Way to Mitigate Pseudo-Label Noise in Source-Free Domain Adaptation","authors":"Yiran Zhang, Qianqian Xu, Yangbangyan Jiang, Qingming Huang","url":"https://doi.org/10.1145/3743093.3770989","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3770989","institutions":[{"name":"University of Chinese Academy of Sciences","nameZh":"中国科学院大学","rorId":"05qbk4x57","authorIndexes":[0,2,3]},{"name":"Institute of Computing Technology, Chinese Academy of Sciences","nameZh":"中国科学院计算技术研究所","authorIndexes":[1,3]}]}},
+    {"track":"Main","topicName":"Multimodal Learning and Understanding","subtopicName":"Multimodal Affect Understanding","anthologyId":"10.1145/3743093.3770990","title":"Joint Fine-grained Disentanglement and Modal-agnostic Fusion Multi-task Framework for Multimodal Sentiment Analysis","authors":"Yao Zheng, Chi Zhang, Yujun Wen, Xin Qi, Pengzhou Zhang","url":"https://doi.org/10.1145/3743093.3770990","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3770990","institutions":[{"name":"Communication University of China","nameZh":"中国传媒大学","rorId":"04facbs33","authorIndexes":[0,1,2,3,4]}]}},
+    {"track":"Main","topicName":"Multimedia Security and Content Integrity","subtopicName":"Content Authentication, Watermarking & Provenance","anthologyId":"10.1145/3743093.3770991","title":"FALU: A Proactive Deepfake Detection Scheme Based on Average Hashing and Mamba-Like Linear Attention U-Net","authors":"Jian Li, Wei Han, Bin Ma, Xiaolong Li, Zhenxing Qian","url":"https://doi.org/10.1145/3743093.3770991","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3770991","institutions":[{"name":"Qilu University of Technology (Shandong Academy of Sciences)","nameZh":"齐鲁工业大学（山东省科学院）","authorIndexes":[0,1,2]},{"name":"Beijing Jiaotong University","nameZh":"北京交通大学","rorId":"01yj56c84","authorIndexes":[3]},{"name":"School of Computer Science Fudan University, ShangHai, China","authorIndexes":[4]}]}},
+    {"track":"Main","topicName":"Machine Learning and Efficient Computing","subtopicName":"Classification, Clustering & Feature Learning","anthologyId":"10.1145/3743093.3770992","title":"Ora-NSC: A Novel Semi-supervised Approach for Oracle Bone Fragment Classification with Imbalanced Classes","authors":"Yunyue Hu, Weijie Gao, Yijing Si, Yue Zhang, Jie Liu","url":"https://doi.org/10.1145/3743093.3770992","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3770992","institutions":[{"name":"Henan Normal University","nameZh":"河南师范大学","rorId":"00s13br28","authorIndexes":[0,1,2,3,4]}]}},
+    {"track":"Main","topicName":"Multimodal Learning and Understanding","subtopicName":"Vision-Language & Multimodal Understanding","anthologyId":"10.1145/3743093.3770993","title":"Can Multimodal Large Language Models Understand Human Values in Videos?","authors":"Yuchen Wang, Hao Qiu, He Chang, Junbin Xiao, Zhulin Tao, Libiao Jin","url":"https://doi.org/10.1145/3743093.3770993","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3770993","institutions":[{"name":"Communication University of China","nameZh":"中国传媒大学","rorId":"04facbs33","authorIndexes":[0,1,2,4,5]},{"name":"National University of Singapore","nameZh":"新加坡国立大学","rorId":"01tgyzw49","authorIndexes":[3]}]}},
+    {"track":"Main","topicName":"Medical Imaging and Health Computing","subtopicName":"Physiological Signals & Brain Computing","anthologyId":"10.1145/3743093.3770995","title":"Inter-Patient Arrhythmia Classification via Cloud-Edge-End Multimedia Architecture","authors":"Jia Luo, Yi Cheng, Cheng Xie","url":"https://doi.org/10.1145/3743093.3770995","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3770995","institutions":[{"name":"Yunnan University","nameZh":"云南大学","rorId":"0040axw97","authorIndexes":[0,1,2]}]}},
+    {"track":"Main","topicName":"Human–Computer Interaction and Multimedia Applications","subtopicName":"Radar Sensing & Array Signal Processing","anthologyId":"10.1145/3743093.3770996","title":"MM-HRIViT: Early Behavior Prediction for HRI using mmWave Radar and a Vision Transformer","authors":"Xiaohang Zhang, Chunhong Yue, Yajun Zhang","url":"https://doi.org/10.1145/3743093.3770996","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3770996","institutions":[{"name":"Xinjiang University","nameZh":"新疆大学","rorId":"059gw8r13","authorIndexes":[0,1,2]}]}},
+    {"track":"Main","topicName":"Machine Learning and Efficient Computing","subtopicName":"Anomaly Detection & Attribution","anthologyId":"10.1145/3743093.3770997","title":"CARD: Control-Driven Autoregressive Reconstruction with Decoupled Learning for Multi-Class Anomaly Detection","authors":"Yifan Wang, Mingqing Wang, Boyi Sun, Qianfan Zhao, Lu Zhang, Zhiyong Liu, Xu Yang, Suiwu Zheng","url":"https://doi.org/10.1145/3743093.3770997","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3770997","institutions":[{"name":"Institution of Automation, Chinese Academy of Science, Beijing, China","authorIndexes":[0,2,4,5,6,7]},{"name":"School of Artificial Intelligence, University of Chinese Academy of Science, Beijing, China","authorIndexes":[0,2]},{"name":"Tsinghua Shenzhen International Graduate School","nameZh":"清华大学深圳国际研究生院","rorId":"01vceef04","authorIndexes":[1]},{"name":"Tsinghua University","nameZh":"清华大学","rorId":"03cve4549","authorIndexes":[1]},{"name":"Research and Development, Hangzhou Xingwuzhong Robot Co., Ltd, Hangzhou, China","authorIndexes":[3]}]}},
+    {"track":"Main","topicName":"Multimedia Security and Content Integrity","subtopicName":"Content Authentication, Watermarking & Provenance","anthologyId":"10.1145/3743093.3770998","title":"TriDet-MLLM: Triple-Feature Fusion Prompt Learning for AI-Generated Image Detection","authors":"Yichen Liu, Jinqi Zhang, Yuchen Zhou, Rongsheng Li, Yanxia Wu, Qiao Tian, Shang Feng","url":"https://doi.org/10.1145/3743093.3770998","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3770998","institutions":[{"name":"Harbin Engineering University","nameZh":"哈尔滨工程大学","rorId":"03x80pn82","authorIndexes":[0,1,2,3,4,5,6]}]}},
+    {"track":"Main","topicName":"Generative Models and Content Synthesis","subtopicName":"Diffusion & Score-Based Models","anthologyId":"10.1145/3743093.3770999","title":"Unifying Generative Self-Supervised Paradigms with Diffusion Models","authors":"Luping Zhou, Xiaoyu Yue","url":"https://doi.org/10.1145/3743093.3770999","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3770999","institutions":[{"name":"The University of Sydney","nameZh":"悉尼大学","rorId":"0384j8v12","authorIndexes":[0,1]}]}},
+    {"track":"Main","topicName":"Multimedia Security and Content Integrity","subtopicName":"Model & Agent Security","anthologyId":"10.1145/3743093.3771000","title":"AS-UAP:Attention-Shift Universal Adversarial Perturbation on Transformer-based Models","authors":"Xiaoyu Zhang, Bowei Wu, Shujun Xie, Qiang Xu, Shuai Pang, Dehua Zhou","url":"https://doi.org/10.1145/3743093.3771000","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3771000","institutions":[{"name":"Jinan University","nameZh":"暨南大学","rorId":"02xe5ns62","authorIndexes":[0,1,2,3,4,5]},{"name":"Key Laboratory of Industrial Internet of Things and Networked Control, Ministry of Education of China, Chongqing, China","authorIndexes":[1]}]}},
+    {"track":"Main","topicName":"Speech, Audio and Music","subtopicName":"Speech Synthesis, Conversion & Enhancement","anthologyId":"10.1145/3743093.3771001","title":"HyperEnhancerNet: Lightweight Speech Enhancement with Learnable Time-Frequency Resampling","authors":"Yihan Zhang, Jialiang Wang","url":"https://doi.org/10.1145/3743093.3771001","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3771001","institutions":[{"name":"National Key Laboratory of Advanced Vehicle Integration and Control, China FAW, Changchun, Jilin, China","authorIndexes":[0,1]}]}},
+    {"track":"Main","topicName":"Speech, Audio and Music","subtopicName":"Speech Recognition & Spoken Language Understanding","anthologyId":"10.1145/3743093.3771002","title":"Phoneme-Controlled LLM with Self-Supervised Speech Prompts for Mispronunciation Detection","authors":"Zhengping Song, Zaokere Kadeer, Mulati Kahaer, XuDong Pang, Yinfeng Yu, Aishan Wumaier","url":"https://doi.org/10.1145/3743093.3771002","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3771002","institutions":[{"name":"Xinjiang University","nameZh":"新疆大学","rorId":"059gw8r13","authorIndexes":[0,1,2,3,4,5]}]}},
+    {"track":"Main","topicName":"Multimedia Security and Content Integrity","subtopicName":"Content Authentication, Watermarking & Provenance","anthologyId":"10.1145/3743093.3771003","title":"Frequency-Enhanced Multi-Modal Consistency Learning for Audio-Visual Deepfake Detection","authors":"Xinyu Zheng, Dongdong Zhang, Chengyu Sun","url":"https://doi.org/10.1145/3743093.3771003","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3771003","institutions":[{"name":"Tongji University","nameZh":"同济大学","rorId":"03rc6as71","authorIndexes":[0,1,2]}]}},
+    {"track":"Main","topicName":"Multimedia Security and Content Integrity","subtopicName":"Privacy-Preserving Learning & Machine Unlearning","anthologyId":"10.1145/3743093.3771004","title":"BALANCE: A Fairness-Aware Framework for Privacy-Preserving Synthetic Clinical Text Generation","authors":"Yi Tang, Dengpan Ye","url":"https://doi.org/10.1145/3743093.3771004","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3771004","institutions":[{"name":"Wuhan University","nameZh":"武汉大学","rorId":"033vjfk17","authorIndexes":[0,1]}]}},
+    {"track":"Main","topicName":"Multimodal Learning and Understanding","subtopicName":"Cross-Modal Alignment & Fusion","anthologyId":"10.1145/3743093.3771005","title":"Spatial Momentum Networks: Physics-Guided Efficient Attention Fusion Method","authors":"Mengmeng Yu, Xiang Fu, Huizheng Yu, Caiyun Fan","url":"https://doi.org/10.1145/3743093.3771005","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3771005","institutions":[{"name":"Shanghai University of International Business and Economics","nameZh":"上海对外经贸大学","rorId":"031t68441","authorIndexes":[0,1,2,3]}]}},
+    {"track":"Main","topicName":"Visual Recognition, Detection and Segmentation","subtopicName":"Visual Robustness, Open-Set Recognition & Anomaly Detection","anthologyId":"10.1145/3743093.3771006","title":"DS-IB Net: Ultra-Lightweight Weakly-Supervised Video Anomaly Detection through Synergistic Dual Streams and Information Bottleneck","authors":"Tao Zhu, Qi Yu, Heran Song, Yuheng Cheng, Shiyu Li, Yue Liu, Xinyi Tu, Kaiwen Luo","url":"https://doi.org/10.1145/3743093.3771006","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3771006","institutions":[{"name":"Jiangxi University of Finance and Economics","nameZh":"江西财经大学","rorId":"03efmyj29","authorIndexes":[0,2,3,4,5,6,7]},{"name":"Jiangxi Science and Technology Normal University","nameZh":"江西科技师范大学","rorId":"04r1zkp10","authorIndexes":[1]}]}},
+    {"track":"Main","topicName":"Visual Recognition, Detection and Segmentation","subtopicName":"Object Detection & Visual Localization","anthologyId":"10.1145/3743093.3771007","title":"Fourier-based Dual-level Perturbation for Single Domain Generalized Object Detection","authors":"Yongbing Zhang, Lirong Yan, Xiaofen Tang","url":"https://doi.org/10.1145/3743093.3771007","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3771007","institutions":[{"name":"Ningxia University","nameZh":"宁夏大学","rorId":"04j7b2v61","authorIndexes":[0,1,2]}]}},
+    {"track":"Main","topicName":"Multimodal Learning and Understanding","subtopicName":"Multimodal Affect Understanding","anthologyId":"10.1145/3743093.3771008","title":"MCIHN: A Hybrid Network Model Based on Multi-path Cross-modal Interaction for Multimodal Emotion Recognition","authors":"Haoyang Zhang, Zhou Yang, Ke Sun, Yucai Pang, Guoliang Xu","url":"https://doi.org/10.1145/3743093.3771008","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3771008","institutions":[{"name":"Chongqing University of Posts and Telecommunications","nameZh":"重庆邮电大学","rorId":"03dgaqz26","authorIndexes":[0,3,4]},{"name":"Xi'an Jiaotong University","nameZh":"西安交通大学","rorId":"017zhmm22","authorIndexes":[1]},{"name":"University of New South Wales","nameZh":"新南威尔士大学","authorIndexes":[2]}]}},
+    {"track":"Main","topicName":"3D Vision and Neural Rendering","subtopicName":"Geometry Processing & Computational Design","anthologyId":"10.1145/3743093.3771009","title":"NamingCAD: A Naming Method for Unique Identification toward CAD Modeling Learning","authors":"Yuxin Liu, Fazhi He, Rubin Fan, Zhihao Zong","url":"https://doi.org/10.1145/3743093.3771009","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3771009","institutions":[{"name":"Wuhan University","nameZh":"武汉大学","rorId":"033vjfk17","authorIndexes":[0,1,2,3]}]}},
+    {"track":"Main","topicName":"Multimodal Learning and Understanding","subtopicName":"Multimodal Captioning & Visual Storytelling","anthologyId":"10.1145/3743093.3771010","title":"Intrinsic Feature Rectification: Mitigating RAG Dependency by Addressing Information Loss in Image Captioning","authors":"Hao Wu, Zhihang Zhong, Xiao Sun","url":"https://doi.org/10.1145/3743093.3771010","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3771010","institutions":[{"name":"University of Science and Technology of China","nameZh":"中国科学技术大学","rorId":"04c4dkn09","authorIndexes":[0]},{"name":"Shanghai Artificial Intelligence Laboratory","nameZh":"上海人工智能实验室","rorId":"03wkvpx79","authorIndexes":[0,1,2]}]}},
+    {"track":"Main","topicName":"Multimedia Retrieval and Recommendation","subtopicName":"Multimodal Recommendation","anthologyId":"10.1145/3743093.3771011","title":"SILLM4Rec: Self-Improving with Chain of Thought Enhanced Preference Optimization for Multimodal Recommendation","authors":"Yuhao Wu, Fang Quan, Maoqi Liu, Xiaowen Huang, Jitao Sang","url":"https://doi.org/10.1145/3743093.3771011","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3771011","institutions":[{"name":"Beijing University of Posts and Telecommunications","nameZh":"北京邮电大学","rorId":"04w9fbh59","authorIndexes":[0,1,2]},{"name":"Beijing Jiaotong University","nameZh":"北京交通大学","rorId":"01yj56c84","authorIndexes":[3,4]}]}},
+    {"track":"Main","topicName":"Speech, Audio and Music","subtopicName":"Speech Synthesis, Conversion & Enhancement","anthologyId":"10.1145/3743093.3771012","title":"A Visual Speech Language Model for Visual Text-to-Speech Task","authors":"Yuyue Wang, Xin Cheng, Yihan Wu, Xihua Wang, Jinchuan Tian, Ruihua Song","url":"https://doi.org/10.1145/3743093.3771012","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3771012","institutions":[{"name":"Renmin University of China","nameZh":"中国人民大学","rorId":"041pakw92","authorIndexes":[0,1,2,3,5]},{"name":"Carnegie Mellon University","nameZh":"卡内基梅隆大学","rorId":"05x2bcf33","authorIndexes":[4]}]}},
+    {"track":"Main","topicName":"Generative Models and Content Synthesis","subtopicName":"Image Synthesis & Editing","anthologyId":"10.1145/3743093.3771013","title":"EliGen: Entity-Level Controlled Image Generation with Regional Attention","authors":"Hong Zhang, Zhongjie Duan, Xingjun Wang, Yingda Chen, Yu Zhang","url":"https://doi.org/10.1145/3743093.3771013","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3771013","institutions":[{"name":"Zhejiang University","nameZh":"浙江大学","rorId":"00a2xv884","authorIndexes":[0,4]},{"name":"Alibaba Group","nameZh":"阿里巴巴集团","rorId":"00k642b80","authorIndexes":[1,2,3]}]}},
+    {"track":"Main","topicName":"Multimodal Learning and Understanding","subtopicName":"Entity, Relation & Event Extraction","anthologyId":"10.1145/3743093.3771014","title":"A Multi-Agent Framework for Fine-Grained Multimodal Named Entity Recognition through Check and Reasoning","authors":"Heng-yang Lu, Xintong Liu, Xingda Shang, Wei Fang, Xiao-jun Wu","url":"https://doi.org/10.1145/3743093.3771014","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3771014","institutions":[{"name":"Jiangnan University","nameZh":"江南大学","rorId":"04mkzax54","authorIndexes":[0,1,2,3,4]}]}},
+    {"track":"Main","topicName":"Multimedia Retrieval and Recommendation","subtopicName":"Cross-Modal & Multimedia Retrieval","anthologyId":"10.1145/3743093.3771015","title":"STCGen:Sketch-based Text-to-Clothing Image Generation with Contour and Style Consistency","authors":"Fei Fang, Heng Jiang, Jiawen Yan, Chunxia Xiao, Ruhan He, Jia Chen, Mingfu Xiong, Tao Peng, Xinrong Hu","url":"https://doi.org/10.1145/3743093.3771015","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3771015","institutions":[{"name":"Wuhan Textile University","nameZh":"武汉纺织大学","rorId":"02jgsf398","authorIndexes":[0,1,2,4,5,6,7,8]},{"name":"Hubei Provincial Engineering Research Center for Intelligent Textile and Fashion, wuhan, China","authorIndexes":[0,1,2,4,5,6]},{"name":"Wuhan University","nameZh":"武汉大学","rorId":"033vjfk17","authorIndexes":[3]}]}},
+    {"track":"Main","topicName":"Multimedia Retrieval and Recommendation","subtopicName":"Multimodal Recommendation","anthologyId":"10.1145/3743093.3771016","title":"Multi-modal Recommendation with Joint Content and Interaction Augmentation","authors":"Jiajie Deng, Haokun Wen, Xiao Han, Xuemeng Song, Xiangyu Zhao","url":"https://doi.org/10.1145/3743093.3771016","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3771016","institutions":[{"name":"City University of Hong Kong","nameZh":"香港城市大学","rorId":"03q8dnn23","authorIndexes":[0,1,4]},{"name":"Harbin Institute of Technology, Shenzhen","nameZh":"哈尔滨工业大学（深圳）","authorIndexes":[1]},{"name":"Zhejiang University of Technology","nameZh":"浙江工业大学","rorId":"02djqfd08","authorIndexes":[2]},{"name":"Southern University of Science and Technology","nameZh":"南方科技大学","rorId":"049tv2d57","authorIndexes":[3]}]}},
+    {"track":"Main","topicName":"Image Restoration and Enhancement","subtopicName":"Image Restoration, Enhancement & Computational Imaging","anthologyId":"10.1145/3743093.3771017","title":"Distortion-Aware Network for Zero-Reference Retinal Image Enhancement","authors":"Tianwei Zhou, Yuhang Feng, Shaoping Zhang, Linling Li, Guanghui Yue, Shishun Tian, Tianfu Wang","url":"https://doi.org/10.1145/3743093.3771017","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3771017","institutions":[{"name":"Shenzhen University","nameZh":"深圳大学","rorId":"01vy4gh70","authorIndexes":[0,1,2,4,5,6]},{"name":"Shenzhen Maternity and Child Healthcare Hospital","nameZh":"深圳市妇幼保健院","rorId":"01me2d674","authorIndexes":[3]}]}},
+    {"track":"Main","topicName":"Speech, Audio and Music","subtopicName":"Speech Recognition & Spoken Language Understanding","anthologyId":"10.1145/3743093.3771018","title":"Zero-Shot Speech Recognition from Text-Only Data through Synthesized Spectrogram Refinement Using Style Truncation and Contextual Alignment Loss","authors":"Yuan Li, Yonghe Wang, Zhenjie Gao, Feilong Bao","url":"https://doi.org/10.1145/3743093.3771018","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3771018","institutions":[{"name":"Inner Mongolia University","nameZh":"内蒙古大学","rorId":"0106qb496","authorIndexes":[0,1,2,3]},{"name":"National & Local Joint Engineering Research Center of Intelligent Information Processing Technology for Mongolian, Huhhot, China","authorIndexes":[0,1,2,3]},{"name":"Inner Mongolia Key Laboratory of Multilingual Artificial Intelligence Technology, Huhhot, China","authorIndexes":[0,1,2,3]}]}},
+    {"track":"Main","topicName":"Medical Imaging and Health Computing","subtopicName":"Physiological Signals & Brain Computing","anthologyId":"10.1145/3743093.3771019","title":"NeuroSwift: A Lightweight Cross-Subject Framework for fMRI Visual Reconstruction of Complex Scenes","authors":"Shiyi Zhang, Dong Liang, Yihang Zhou","url":"https://doi.org/10.1145/3743093.3771019","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3771019","institutions":[{"name":"Southern University of Science and Technology","nameZh":"南方科技大学","rorId":"049tv2d57","authorIndexes":[0]},{"name":"Shenzhen Institutes of Advanced Technology, Chinese Academy of Sciences","nameZh":"中国科学院深圳先进技术研究院","authorIndexes":[1,2]}]}},
+    {"track":"Main","topicName":"Multimedia Retrieval and Recommendation","subtopicName":"Visual Document Retrieval & Multimodal Question Answering","anthologyId":"10.1145/3743093.3771020","title":"AVIR: Adaptive Visual In-Document Retrieval for Efficient Multi-Page Document Question Answering","authors":"Zongmin Li, Yachuan Li, Lei Kang, Dimosthenis Karatzas, Wenkang Ma","url":"https://doi.org/10.1145/3743093.3771020","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3771020","institutions":[{"name":"China University of Petroleum, East China","nameZh":"中国石油大学","rorId":"05gbn2817","authorIndexes":[0,1,4]},{"name":"Shandong Xiehe University","nameZh":"山东协和学院","rorId":"01bx4e159","authorIndexes":[0]},{"name":"Autonomous University of Barcelona","nameZh":"巴塞罗那自治大学","rorId":"052g8jq94","authorIndexes":[1,2,3]}]}},
+    {"track":"Main","topicName":"Multimedia Security and Content Integrity","subtopicName":"Content Authentication, Watermarking & Provenance","anthologyId":"10.1145/3743093.3771021","title":"Dynamic Routing between Multimodal Capsules for Deepfake Image Editing Detection","authors":"Tuan Nguyen, Naseem Khan, Issa Khalil","url":"https://doi.org/10.1145/3743093.3771021","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3771021","institutions":[{"name":"Hamad bin Khalifa University","rorId":"03eyq4y97","authorIndexes":[0,1,2]}]}},
+    {"track":"Main","topicName":"Multimodal Learning and Understanding","subtopicName":"Summarization, Writing & Text Generation","anthologyId":"10.1145/3743093.3771022","title":"You Can Generate It Again: Data-to-Text Generation with Verification and Correction Prompting","authors":"Xuan Ren, Zeyu Zhang, Lingqiao Liu","url":"https://doi.org/10.1145/3743093.3771022","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3771022","institutions":[{"name":"University of Adelaide","nameZh":"阿德莱德大学","authorIndexes":[0,2]},{"name":"Australian National University","nameZh":"澳大利亚国立大学","rorId":"019wvm592","authorIndexes":[1]}]}},
+    {"track":"Main","topicName":"3D Vision and Neural Rendering","subtopicName":"Neural Rendering & Novel View Synthesis","anthologyId":"10.1145/3743093.3771023","title":"Automated Fine-Scale Change Detection Using 3D Gaussian Splatting and VLMs","authors":"Satoshi Date, Shojiro Tsutsui, Israel Mendonça, Masayoshi Aritsugi","url":"https://doi.org/10.1145/3743093.3771023","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3771023","institutions":[{"name":"Mitsui Sumitomo Insurance Co., Ltd., Tokyo, Japan","authorIndexes":[0,1]},{"name":"Kumamoto University","rorId":"02cgss904","authorIndexes":[2,3]}]}},
+    {"track":"Main","topicName":"Image Restoration and Enhancement","subtopicName":"Image Restoration, Enhancement & Computational Imaging","anthologyId":"10.1145/3743093.3771024","title":"Guiding Image Super-Resolution with Adaptive Residual Scaling","authors":"Hao Zhang, Jiajun Lu, Li He, Xiang Li","url":"https://doi.org/10.1145/3743093.3771024","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3771024","institutions":[{"name":"China University of Geosciences","nameZh":"中国地质大学","rorId":"04gcegc37","authorIndexes":[0,3]},{"name":"CSSC MARINE TECHNOLOGY CO., LTD., Beijing, China","authorIndexes":[1]},{"name":"Wuhan Digital Engineering Institute, Wuhan, China","authorIndexes":[2]}]}},
+    {"track":"Main","topicName":"3D Vision and Neural Rendering","subtopicName":"Camera Localization, Geometric Matching & SLAM","anthologyId":"10.1145/3743093.3771025","title":"PMCMatcher: A Parallel Multi-Scale Cascaded Transformer-Based Network for Multimodal Feature Matching","authors":"Yun Liao, Jiayi Lyu, Junhui Liu, Nan Chen, Zongxiao Hu, Qing Duan","url":"https://doi.org/10.1145/3743093.3771025","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3771025","institutions":[{"name":"Yunnan University","nameZh":"云南大学","rorId":"0040axw97","authorIndexes":[0,1,2,3,4,5]}]}},
+    {"track":"Main","topicName":"Machine Learning and Efficient Computing","subtopicName":"Multi-View Clustering & Graph Representation Learning","anthologyId":"10.1145/3743093.3771026","title":"Fusion-Augmented Deep Multi-view Clustering via Contrastive View Expansion","authors":"Zhongyi Ma, Xiaorui Jiang, Yong Liao","url":"https://doi.org/10.1145/3743093.3771026","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3771026","institutions":[{"name":"University of Science and Technology of China","nameZh":"中国科学技术大学","rorId":"04c4dkn09","authorIndexes":[0,1,2]}]}},
+    {"track":"Main","topicName":"3D Vision and Neural Rendering","subtopicName":"Depth Estimation & 3D Perception","anthologyId":"10.1145/3743093.3771027","title":"What Really Matters for Learning-based LiDAR-Camera Calibration","authors":"Shujuan Huang, Chunyu Lin, Yao Zhao","url":"https://doi.org/10.1145/3743093.3771027","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3771027","institutions":[{"name":"Beijing Jiaotong Unviersity, Beijing, China","authorIndexes":[0,1,2]}]}},
+    {"track":"Main","topicName":"Speech, Audio and Music","subtopicName":"Speech Synthesis, Conversion & Enhancement","anthologyId":"10.1145/3743093.3771028","title":"ECTSpeech: Enhancing Efficient Speech Synthesis via Easy Consistency Tuning","authors":"tao zhu, Yinfeng Yu, Liejun Wang, Fuchun Sun, Wendong Zheng","url":"https://doi.org/10.1145/3743093.3771028","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3771028","institutions":[{"name":"Xinjiang University","nameZh":"新疆大学","rorId":"059gw8r13","authorIndexes":[0]},{"name":"Joint International Research Laboratory of Silk Road Multilingual Cognitive Computing, Urumqi, China","authorIndexes":[0,1,2]},{"name":"School of Computer Science and Technology, Xinjinag University, Urumqi, China","authorIndexes":[1,2]},{"name":"Tsinghua University","nameZh":"清华大学","rorId":"03cve4549","authorIndexes":[3]},{"name":"Tianjin University of Technology","nameZh":"天津理工大学","rorId":"00zbe0w13","authorIndexes":[4]}]}},
+    {"track":"Main","topicName":"Multimedia Coding and Transmission","subtopicName":"Multimedia Coding & Streaming","anthologyId":"10.1145/3743093.3771029","title":"Leveraging Cross-Directional Dependency in Realtime Interactive Streaming","authors":"Sen Lin, Andre Chen, Kevin Zhikai Chen, Aleksandar Kuzmanovic","url":"https://doi.org/10.1145/3743093.3771029","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3771029","institutions":[{"name":"Northwestern University","rorId":"000e0be47","nameZh":"西北大学（美国）","authorIndexes":[0,1,2,3]}]}},
+    {"track":"Main","topicName":"Multimedia Security and Content Integrity","subtopicName":"Content Authentication, Watermarking & Provenance","anthologyId":"10.1145/3743093.3771030","title":"SynSpeech: A Dataset and Benchmark for Fake Speech Detection","authors":"Qifeng Qiu, Yutian Li, Lap-Kei Lee, Fu Lee Wang, Zhenguo Yang","url":"https://doi.org/10.1145/3743093.3771030","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3771030","institutions":[{"name":"Guangdong University of Technology","nameZh":"广东工业大学","rorId":"04azbjn80","authorIndexes":[0,1,4]},{"name":"Hong Kong Metropolitan University","nameZh":"香港都會大學","rorId":"0349bsm71","authorIndexes":[2,3]}]}},
+    {"track":"Main","topicName":"Multimodal Learning and Understanding","subtopicName":"Document, Chart & Scene Text Understanding","anthologyId":"10.1145/3743093.3771031","title":"SELECT: Detecting Label Errors in Real-world Scene Text Data","authors":"Wenjun Liu, Qian Wu, Yifeng Hu, Yuke Li","url":"https://doi.org/10.1145/3743093.3771031","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3771031","institutions":[{"name":"Yidun AI Lab, NetEase, Hangzhou, Zhejiang, China","authorIndexes":[0,1,2,3]}]}},
+    {"track":"Main","topicName":"Multimodal Learning and Understanding","subtopicName":"Multimodal Foundation Models","anthologyId":"10.1145/3743093.3771032","title":"EmoSEM: Segment and Explain Emotion Stimuli in Visual Art","authors":"Jing Zhang, Dan Guo, Zhangbin Li, Meng Wang","url":"https://doi.org/10.1145/3743093.3771032","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3771032","institutions":[{"name":"Hefei University of Technology","nameZh":"合肥工业大学","rorId":"02czkny70","authorIndexes":[0,1,2,3]},{"name":"Institute of Artificial Intelligence, Hefei Comprehensive National Science Center","nameZh":"合肥综合性国家科学中心人工智能研究院","authorIndexes":[1]}]}},
+    {"track":"Main","topicName":"Machine Learning and Efficient Computing","subtopicName":"Representation & Self-Supervised Learning","anthologyId":"10.1145/3743093.3771033","title":"MCTG: A Multimodal Self-Supervised Contrastive Learning Framework Based on CTG","authors":"Jiayu Wu, Huijin Wang, Ziduo Yang, Jiadong Wu","url":"https://doi.org/10.1145/3743093.3771033","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3771033","institutions":[{"name":"Jinan University","nameZh":"暨南大学","rorId":"02xe5ns62","authorIndexes":[0,1,2,3]}]}},
+    {"track":"Main","topicName":"Multimodal Learning and Understanding","subtopicName":"Sign Language Processing & Multimodal Translation","anthologyId":"10.1145/3743093.3771034","title":"Gloss-Free Sign Language Translation With Optical-Flow Guided Two-Stream Network","authors":"Peidong Liu, Lianyu Hu, Tongkai Shi, Fanhua Shang, Jichao Feng, Wei Feng, Liang Wan","url":"https://doi.org/10.1145/3743093.3771034","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3771034","institutions":[{"name":"Tianjin University","nameZh":"天津大学","rorId":"012tb2g32","authorIndexes":[0,1,2,3,4,5,6]}]}},
+    {"track":"Main","topicName":"3D Vision and Neural Rendering","subtopicName":"Neural Rendering & Novel View Synthesis","anthologyId":"10.1145/3743093.3771035","title":"DSGV: Efficient Video Representation and Compression through Dynamic-Static 2D Gaussian Splatting","authors":"Zhihang Luo","url":"https://doi.org/10.1145/3743093.3771035","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3771035","institutions":[{"name":"Tongji University","nameZh":"同济大学","rorId":"03rc6as71","authorIndexes":[0]}]}},
+    {"track":"Main","topicName":"Human Perception and Biometrics","subtopicName":"Human Pose & Biometric Perception","anthologyId":"10.1145/3743093.3771036","title":"KeyRegionPose: Region-Aware Feature Interaction and Multi-Scale Token Pruning for Efficient Human Pose Estimation","authors":"Xuanchen Wang, Heng Wang, Dongnan Liu, Weidong Cai","url":"https://doi.org/10.1145/3743093.3771036","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3771036","institutions":[{"name":"The University of Sydney","nameZh":"悉尼大学","rorId":"0384j8v12","authorIndexes":[0,1,2,3]}]}},
+    {"track":"Main","topicName":"Multimedia Retrieval and Recommendation","subtopicName":"Cross-Modal & Multimedia Retrieval","anthologyId":"10.1145/3743093.3771037","title":"SAFE-AKT: Kazakh Image-Text Retrieval via Semantic-Agnostic Feature Enhancement and Adaptive Knowledge Transfer","authors":"Ping Hu, Zhiqun Cao, Changle Yin, Minqiang Xu, Jingjing He, Lumei Zhou","url":"https://doi.org/10.1145/3743093.3771037","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3771037","institutions":[{"name":"Xinjiang University","nameZh":"新疆大学","rorId":"059gw8r13","authorIndexes":[0,1,2,5]},{"name":"iFLYTEK","nameZh":"科大讯飞","authorIndexes":[3]},{"name":"University of Science and Technology","rorId":"05bj7sh33","authorIndexes":[3]},{"name":"The Document and Information Center, Xinjiang Institute of Ecology and Geography Chinese Academy of Science, Urumqi, China","authorIndexes":[4]}]}},
+    {"track":"Main","topicName":"Speech, Audio and Music","subtopicName":"Speech Synthesis, Conversion & Enhancement","anthologyId":"10.1145/3743093.3771038","title":"FabasedVC: Enhancing Voice Conversion with Text Modality Fusion and Phoneme-Level SSL Features","authors":"Wenyu Wang, Zhetao Hu, Yiquan Zhou, Jiacheng Xu, Zhiyu Wu, Chen Li, Shihao Li","url":"https://doi.org/10.1145/3743093.3771038","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3771038","institutions":[{"name":"Xi'an Jiaotong University","nameZh":"西安交通大学","rorId":"017zhmm22","authorIndexes":[0,1,2,5]},{"name":"SYKI-SPEECH Team, Xi'an, China","authorIndexes":[0,1,2]},{"name":"AI Platform Department, bilibili, Shanghai, China","authorIndexes":[2]},{"name":"East China Normal University","nameZh":"华东师范大学","rorId":"02n96ep67","authorIndexes":[3]},{"name":"Fudan University","nameZh":"复旦大学","rorId":"013q1eq08","authorIndexes":[4]},{"name":"Division of Music and Audio, Union Wheatland Culture and Media Ltd., Chengdu, China","authorIndexes":[6]}]}},
+    {"track":"Main","topicName":"Human–Computer Interaction and Multimedia Applications","subtopicName":"Transportation & Urban Computing","anthologyId":"10.1145/3743093.3771039","title":"MFNet: A Deep Learning Method for Urban Perception Evaluation Using Street View Images","authors":"Jing Jin, Yingying Liu, Dongming Sun, Su Li, Xun Zhang","url":"https://doi.org/10.1145/3743093.3771039","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3771039","institutions":[{"name":"Beijing Technology and Business University","nameZh":"北京工商大学","rorId":"013e0zm98","authorIndexes":[0,1,3,4]},{"name":"Changchun University of Chinese Medicine","rorId":"035cyhw15","authorIndexes":[2]}]}},
+    {"track":"Main","topicName":"Multimodal Learning and Understanding","subtopicName":"Multimodal Affect Understanding","anthologyId":"10.1145/3743093.3771040","title":"CDFN: Credibility-Driven Fusion Network for Multimodal Sentiment Analysis","authors":"Chengyu Liu, Chengguang Liu, Xiqing Wei","url":"https://doi.org/10.1145/3743093.3771040","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3771040","institutions":[{"name":"Shanghai Dianji University","nameZh":"上海电机学院","rorId":"055fene14","authorIndexes":[0,2]},{"name":"Nanjing University of Information Science and Technology","nameZh":"南京信息工程大学","rorId":"02y0rxk19","authorIndexes":[1]}]}},
+    {"track":"Main","topicName":"Multimodal Learning and Understanding","subtopicName":"Multimodal Affect Understanding","anthologyId":"10.1145/3743093.3771041","title":"From Feature Alignment to Multimodal Fusion: A Two-Stage Primary Modality-Guided Approach for MSA","authors":"Guoyu Ma, Xiaoqiang Ren, Yan Jiang, Hongjiao Guan, Bing Xu","url":"https://doi.org/10.1145/3743093.3771041","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3771041","institutions":[{"name":"Qilu University of Technology (Shandong Academy of Sciences)","nameZh":"齐鲁工业大学（山东省科学院）","authorIndexes":[0,1,2,3]},{"name":"Shandong Provincial Key Laboratory of Computing Power Internet and Service Computing, Shandong Fundamental Research Center for Computer Science, Jinan, China","authorIndexes":[0,1,2,3]},{"name":"Harbin Institute of Technology","nameZh":"哈尔滨工业大学","rorId":"01yqg2h08","authorIndexes":[4]}]}},
+    {"track":"Main","topicName":"Generative Models and Content Synthesis","subtopicName":"Video Generation & Editing","anthologyId":"10.1145/3743093.3771042","title":"DreamSwap: Motion-Preserving Personalized Video Subject Swapping with Video Diffusion Models","authors":"Cong Luo, Xingxi Yin, Yan Gong, Yin Zhang","url":"https://doi.org/10.1145/3743093.3771042","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3771042","institutions":[{"name":"Zhejiang University","nameZh":"浙江大学","rorId":"00a2xv884","authorIndexes":[0,1,2,3]}]}},
+    {"track":"Main","topicName":"Video Understanding and Motion Analysis","subtopicName":"Video Understanding & Action Recognition","anthologyId":"10.1145/3743093.3771043","title":"VidCog: Empowering LLM with Long Video Understanding via Human-like Temporal Cognitive Loop","authors":"Yupeng Wu, Xiaoshan Yang, Changsheng Xu","url":"https://doi.org/10.1145/3743093.3771043","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3771043","institutions":[{"name":"Institute of Automation, Chinese Academy of Sciences","nameZh":"中国科学院自动化研究所","authorIndexes":[0,1,2]},{"name":"University of Chinese Academy of Sciences","nameZh":"中国科学院大学","rorId":"05qbk4x57","authorIndexes":[0,1,2]},{"name":"Peng Cheng Laboratory","nameZh":"鹏城实验室","rorId":"03qdqbt06","authorIndexes":[1,2]}]}},
+    {"track":"Main","topicName":"Multimodal Learning and Understanding","subtopicName":"Long-Horizon Planning & Autonomous Execution","anthologyId":"10.1145/3743093.3771044","title":"Towards Inclusive Gendered Embodiment: Designing AI Agents Based on Sociological Gender Theories","authors":"Debasmita Mukherjee, Kimia Poozesh","url":"https://doi.org/10.1145/3743093.3771044","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3771044","institutions":[{"name":"University of New Brunswick","rorId":"05nkf0n29","authorIndexes":[0]},{"name":"Ferdowsi University, Mashhad, Iran","authorIndexes":[1]}]}},
+    {"track":"Main","topicName":"Machine Learning and Efficient Computing","subtopicName":"Learned Optimizers","anthologyId":"10.1145/3743093.3771045","title":"Gradient Shaping Beyond Clipping: A Functional Perspective on Update Magnitude Control","authors":"Haochen You, Baojing Liu","url":"https://doi.org/10.1145/3743093.3771045","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3771045","institutions":[{"name":"Columbia University","nameZh":"哥伦比亚大学","rorId":"00hj8s172","authorIndexes":[0]},{"name":"Hebei Institute of Communications","nameZh":"河北传媒学院","rorId":"03pyfvg53","authorIndexes":[1]}]}},
+    {"track":"Main","topicName":"Speech, Audio and Music","subtopicName":"Speech Recognition & Spoken Language Understanding","anthologyId":"10.1145/3743093.3771046","title":"Speech Emotion Recognition via Multi-Level Acoustic Modeling and Cross-Modal Temporal Fusion","authors":"Xuan Zhang, Peng Zhang, Jianqiang Zhang, Wei Zhao, Fuqiang Wang, Xiaoming Wu","url":"https://doi.org/10.1145/3743093.3771046","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3771046","institutions":[{"name":"Qilu University of Technology (Shandong Academy of Sciences)","nameZh":"齐鲁工业大学（山东省科学院）","authorIndexes":[0,1,2,3,4,5]},{"name":"Shandong Provincial Key Laboratory of Industrial Network and Information System Security, Shandong Fundamental Research Center for Computer Science, Jinan, Shandong, China","authorIndexes":[0,1,2]}]}},
+    {"track":"Main","topicName":"Video Understanding and Motion Analysis","subtopicName":"Object Tracking & Motion Estimation","anthologyId":"10.1145/3743093.3771047","title":"InstructTrack: Language-Guided Multi-Object Tracking with Semantic-Aware Association","authors":"Zishun Zhou, Shuai Wang, Hao Sheng, Dazhi Yang, Sentan Li, Da Yang, Zhenglong Cui","url":"https://doi.org/10.1145/3743093.3771047","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3771047","institutions":[{"name":"State Key Laboratory of Virtual Reality Technology and Systems","nameZh":"虚拟现实技术与系统国家重点实验室","rorId":"0009eea46","authorIndexes":[0,2]},{"name":"Beihang University","nameZh":"北京航空航天大学","rorId":"00wk2mp56","authorIndexes":[0,1,2,3,4,5,6]},{"name":"Macao Polytechnic University","nameZh":"澳門理工大學","rorId":"02sf5td35","authorIndexes":[2]}]}},
+    {"track":"Main","topicName":"Multimedia Security and Content Integrity","subtopicName":"Content Authentication, Watermarking & Provenance","anthologyId":"10.1145/3743093.3771048","title":"Adaptive Inter-Modality Attention for Enhanced Cross-Domain Deepfake Detection Transferability","authors":"Naseem Khan, Tuan Nguyen, Issa Khalil","url":"https://doi.org/10.1145/3743093.3771048","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3771048","institutions":[{"name":"Hamad bin Khalifa University","rorId":"03eyq4y97","authorIndexes":[0]},{"name":"Qatar Computing Research Institute, Doha, Qatar","authorIndexes":[1,2]}]}},
+    {"track":"Main","topicName":"Computer Graphics and Digital Content Creation","subtopicName":"Digital Humans & Character Animation","anthologyId":"10.1145/3743093.3771049","title":"Sketch-1-to-3: One Single Sketch to 3D Detailed Face Reconstruction","authors":"Liting Wen, Zimo Yang, Xianlin Zhang, Chi Ding, Mingdao Wang, Xueming Li","url":"https://doi.org/10.1145/3743093.3771049","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3771049","institutions":[{"name":"Carnegie Mellon University","nameZh":"卡内基梅隆大学","rorId":"05x2bcf33","authorIndexes":[0]},{"name":"Nanyang Technological University","nameZh":"南洋理工大学","rorId":"02e7b5302","authorIndexes":[1]},{"name":"Beijing University of Posts and Telecommunications","nameZh":"北京邮电大学","rorId":"04w9fbh59","authorIndexes":[2,3,5]},{"name":"Tsinghua University","nameZh":"清华大学","rorId":"03cve4549","authorIndexes":[4]}]}},
+    {"track":"Main","topicName":"Human Perception and Biometrics","subtopicName":"Human Pose & Biometric Perception","anthologyId":"10.1145/3743093.3771050","title":"AL-SSFGait: A Dual-Branch Framework with Aligned Silhouette-Skeleton for Gait Recognition","authors":"Jianlou Lou, Guiping Zhang, Jianxun Lou","url":"https://doi.org/10.1145/3743093.3771050","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3771050","institutions":[{"name":"Northeast Electric Power University","nameZh":"东北电力大学","rorId":"00zqaxa34","authorIndexes":[0,1,2]}]}},
+    {"track":"Main","topicName":"Visual Recognition, Detection and Segmentation","subtopicName":"Object Detection & Visual Localization","anthologyId":"10.1145/3743093.3771051","title":"Enhancing Low-Light Object Detection with Zero-Shot Dual-Branch Illumination-Invariant Network","authors":"Chengpeng Li, Aiwen Jiang, Jiatian Miao","url":"https://doi.org/10.1145/3743093.3771051","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3771051","institutions":[{"name":"Jiangxi Normal University","nameZh":"江西师范大学","rorId":"05nkgk822","authorIndexes":[0,1,2]}]}},
+    {"track":"Main","topicName":"Image Restoration and Enhancement","subtopicName":"Image Restoration, Enhancement & Computational Imaging","anthologyId":"10.1145/3743093.3771052","title":"Towards Better Detection in the Rain: A Task-Driven Deraining Framework with Semantic Guidance","authors":"Ya-Han Chang, Shih-Hsuan Yang","url":"https://doi.org/10.1145/3743093.3771052","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3771052","institutions":[{"name":"National Taipei University of Technology","nameZh":"國立臺北科技大學","rorId":"00cn92c09","authorIndexes":[0,1]}]}},
+    {"track":"Main","topicName":"Multimedia Security and Content Integrity","subtopicName":"Platform Security & Harmful Content Moderation","anthologyId":"10.1145/3743093.3771053","title":"DERM: Dynamic Evidence Reliability Modeling for Multimodal Rumor Detection","authors":"Zhuangzhuang Pan, Yan Xia, Vimala Balakrishnan, Muhammad Zaiamri Zainal Abidin, Siti Soraya Abdul Rahman","url":"https://doi.org/10.1145/3743093.3771053","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3771053","institutions":[{"name":"Universiti Malaya, Kuala Lumpur, Malaysia","authorIndexes":[0,1,3,4]},{"name":"Suzhou University of Technology","nameZh":"苏州工学院","rorId":"05g6ben79","authorIndexes":[1]},{"name":"Universiti Malaya, Kuala Lumpur, Malaysia and Korea University, Seoul, Republic of Korea","authorIndexes":[2]}]}},
+    {"track":"Main","topicName":"Multimedia Coding and Transmission","subtopicName":"Multimedia Coding & Streaming","anthologyId":"10.1145/3743093.3771054","title":"Dual-Branch Feature Modeling and Multi-Directional Motion Perception for Video Compression","authors":"Zhi Liu, Yangbing Wang, Yuan Li, Hongyuan Jing, Mengmeng Zhang","url":"https://doi.org/10.1145/3743093.3771054","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3771054","institutions":[{"name":"North China University of Technology","nameZh":"北方工业大学","rorId":"01nky7652","authorIndexes":[0,1,2]},{"name":"Beijing Union University","nameZh":"北京联合大学","rorId":"01hg31662","authorIndexes":[3,4]}]}},
+    {"track":"Main","topicName":"Multimodal Learning and Understanding","subtopicName":"Language Modeling & Pretraining","anthologyId":"10.1145/3743093.3771055","title":"Stance-Driven Multimodal Controlled Statement Generation: New Task and Dataset","authors":"Bingqian Wang, Quan Fang, Xiaoxiao Ma","url":"https://doi.org/10.1145/3743093.3771055","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3771055","institutions":[{"name":"Beijing University of Posts and Telecommunications","nameZh":"北京邮电大学","rorId":"04w9fbh59","authorIndexes":[0,1,2]}]}},
+    {"track":"Main","topicName":"Multimodal Learning and Understanding","subtopicName":"Multimodal Affect Understanding","anthologyId":"10.1145/3743093.3771056","title":"Multimodal Sentiment Analysis with Contrastive Constraint Propagation","authors":"Guoping Wang, Ming Zhang","url":"https://doi.org/10.1145/3743093.3771056","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3771056","institutions":[{"name":"Wuhan Institute of Technology","nameZh":"武汉工程大学","rorId":"04jcykh16","authorIndexes":[0,1]}]}},
+    {"track":"Main","topicName":"Image Restoration and Enhancement","subtopicName":"Image Restoration, Enhancement & Computational Imaging","anthologyId":"10.1145/3743093.3771057","title":"Hybrid Mamba-Transformer Model for Lightweight Image Super-Resolution","authors":"Szuchi Lu, Shih-Hsuan Yang","url":"https://doi.org/10.1145/3743093.3771057","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3771057","institutions":[{"name":"National Taipei University of Technology","nameZh":"國立臺北科技大學","rorId":"00cn92c09","authorIndexes":[0,1]}]}},
+    {"track":"Main","topicName":"Generative Models and Content Synthesis","subtopicName":"Image Synthesis & Editing","anthologyId":"10.1145/3743093.3771058","title":"Bi-affine Semantic Fusion Generative Adversarial Networks for Text-to-Image Synthesis","authors":"Zhiqiang Zhang, Wenxin Yu, Xin Cheng, Yunan Zhang","url":"https://doi.org/10.1145/3743093.3771058","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3771058","institutions":[{"name":"Southwest University of Science and Technology","nameZh":"西南科技大学","rorId":"04d996474","authorIndexes":[0,1,2,3]}]}},
+    {"track":"Main","topicName":"Visual Recognition, Detection and Segmentation","subtopicName":"Image & Video Segmentation","anthologyId":"10.1145/3743093.3771059","title":"Amodal-KAN: The First Look at Kolmogorov-Arnold Network for Amodal Instance Segmentation","authors":"Ce Zheng, Qiong Wang, Cong Bai","url":"https://doi.org/10.1145/3743093.3771059","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3771059","institutions":[{"name":"Zhejiang University of Technology","nameZh":"浙江工业大学","rorId":"02djqfd08","authorIndexes":[0,1,2]}]}},
+    {"track":"Main","topicName":"Medical Imaging and Health Computing","subtopicName":"Medical Imaging & Computational Pathology","anthologyId":"10.1145/3743093.3771060","title":"DRF-Net: An Asymmetric Lightweight Network with a Dynamic Routing Fusion Bridge for Medical Image Segmentation","authors":"Wei Sun, Yanmin Niu","url":"https://doi.org/10.1145/3743093.3771060","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3771060","institutions":[{"name":"Chongqing Normal University","nameZh":"重庆师范大学","rorId":"01dcw5w74","authorIndexes":[0,1]}]}},
+    {"track":"Main","topicName":"Machine Learning and Efficient Computing","subtopicName":"Classification, Clustering & Feature Learning","anthologyId":"10.1145/3743093.3771061","title":"A Unified Ensemble Clustering Framework via Higher-Order Graph Diffusion and Feedback-Based Refinement","authors":"Faria Chowdhury Mumu, Kife I. Bin Iqbal, Liang Du","url":"https://doi.org/10.1145/3743093.3771061","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3771061","institutions":[{"name":"Agami Education Foundation, Dhaka, Bangladesh","authorIndexes":[0]},{"name":"Shanxi University","nameZh":"山西大学","rorId":"03y3e3s17","authorIndexes":[1,2]}]}},
+    {"track":"Main","topicName":"Multimedia Retrieval and Recommendation","subtopicName":"Retrieval-Augmented Generation & Evidence Retrieval","anthologyId":"10.1145/3743093.3771062","title":"Global Question-Aware Multimodal Retrieval-Augmented Generation for Multimedia Multi-Hop Question Answering","authors":"Zhixiao Shen, Jianfei Yu, Wenya Wang, Rui Xia","url":"https://doi.org/10.1145/3743093.3771062","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3771062","institutions":[{"name":"Nanjing University of Science and Technology","nameZh":"南京理工大学","rorId":"00xp9wg62","authorIndexes":[0,1]},{"name":"University of Chinese Academy of Sciences","nameZh":"中国科学院大学","rorId":"05qbk4x57","authorIndexes":[1,3]},{"name":"Nanyang Technological University","nameZh":"南洋理工大学","rorId":"02e7b5302","authorIndexes":[2]},{"name":"Nanjing University","nameZh":"南京大学","rorId":"01rxvg760","authorIndexes":[3]}]}},
+    {"track":"Main","topicName":"Image Restoration and Enhancement","subtopicName":"Image Restoration, Enhancement & Computational Imaging","anthologyId":"10.1145/3743093.3771063","title":"Adaptive Image Acquisition Algorithms for Resource-Constrained Single-Photon Cameras","authors":"Yeganeh Jalalpour, Wu-chi Feng","url":"https://doi.org/10.1145/3743093.3771063","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3771063","institutions":[{"name":"Portland State University","rorId":"00yn2fy02","authorIndexes":[0,1]}]}},
+    {"track":"Main","topicName":"Human Perception and Biometrics","subtopicName":"Human Pose & Biometric Perception","anthologyId":"10.1145/3743093.3771064","title":"IDiffPose: Equilibrium Substitution for Lightweight Diffusion-Graph-Based Pose Estimation","authors":"Nugroho Wicaksono, Lailil Muflikhah, Novanto Yudistira","url":"https://doi.org/10.1145/3743093.3771064","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3771064","institutions":[{"name":"Brawijaya University, Malang, East Java, Indonesia","authorIndexes":[0,1,2]}]}},
+    {"track":"Main","topicName":"Multimedia Security and Content Integrity","subtopicName":"Model & Agent Security","anthologyId":"10.1145/3743093.3771065","title":"Position-Enhanced Gradient Attack (PEGA) on Medical Language Models","authors":"Nuo Xu, Christopher Stanley, John Gounley, Heidi Hanson, Chang Ge, Caiwen Ding","url":"https://doi.org/10.1145/3743093.3771065","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3771065","institutions":[{"name":"University of Minnesota Twin Cities","nameZh":"明尼苏达大学双城分校","authorIndexes":[0,4,5]},{"name":"Advanced Computing for Health Sciences, Oak Ridge National Laboratory, Oak Ridge, TN, USA","authorIndexes":[1,2,3]}]}},
+    {"track":"Main","topicName":"Video Understanding and Motion Analysis","subtopicName":"Video Understanding & Action Recognition","anthologyId":"10.1145/3743093.3771066","title":"Time-IC: Empowering MLLM with Interleaved Context for Temporal-Sensitive Video Understanding","authors":"Henghao Zhao, Peng Huang, Rui Yan, Zechao Li","url":"https://doi.org/10.1145/3743093.3771066","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3771066","institutions":[{"name":"Nanjing University of Science and Technology","nameZh":"南京理工大学","rorId":"00xp9wg62","authorIndexes":[0,1,2,3]}]}},
+    {"track":"Main","topicName":"Machine Learning and Efficient Computing","subtopicName":"Federated & Distributed Learning","anthologyId":"10.1145/3743093.3771067","title":"Task-Aware Federated Multi-Task Learning","authors":"Lei Li, Haochen Yang, Jiacheng Guo, Hongkai Yu, Minghai Qin, Tianyun Zhang","url":"https://doi.org/10.1145/3743093.3771067","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3771067","institutions":[{"name":"Cleveland State University","rorId":"002tx1f22","authorIndexes":[0,1,2,3,4,5]},{"name":"Western Digital Corporation, San Jose, California, USA","authorIndexes":[4]}]}},
+    {"track":"Main","topicName":"Machine Learning and Efficient Computing","subtopicName":"Continual & Incremental Learning","anthologyId":"10.1145/3743093.3771068","title":"Uni-IL: Unified Incremental Learning of Vision-Language Models via Mixture of Attribute-Guided Experts","authors":"Fanyu Meng, Yufeng Zhan, Jie Zhang, Zhiyuan Wang, Yuanqing Xia","url":"https://doi.org/10.1145/3743093.3771068","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3771068","institutions":[{"name":"Beijing Institute of Technology","nameZh":"北京理工大学","rorId":"01skt4w74","authorIndexes":[0,1,3,4]},{"name":"Hong Kong University of Science and Technology","nameZh":"香港科技大学","rorId":"00q4vv597","authorIndexes":[2]},{"name":"Zhongyuan University of Technology","nameZh":"中原工学院","rorId":"0360zcg91","authorIndexes":[4]}]}},
+    {"track":"Main","topicName":"Generative Models and Content Synthesis","subtopicName":"Diffusion & Score-Based Models","anthologyId":"10.1145/3743093.3771070","title":"How Much To Guide: Revisiting Adaptive Guidance in Classifier-Free Guidance Text-to-Vision Diffusion Models","authors":"Huixuan Zhang, Xiaojun Wan","url":"https://doi.org/10.1145/3743093.3771070","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3771070","institutions":[{"name":"Peking University","nameZh":"北京大学","rorId":"02v51f717","authorIndexes":[0,1]}]}},
+    {"track":"Main","topicName":"Human–Computer Interaction and Multimedia Applications","subtopicName":"Autonomous Driving & Mobile Robotics","anthologyId":"10.1145/3743093.3771071","title":"DynaPlane-Lane: Dynamic Multi-Plane Geometry Learning for Robust Monocular 3D Lane Detection","authors":"Chunying Song, Huafeng Liu, Tao Chen, Qiong Wang","url":"https://doi.org/10.1145/3743093.3771071","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3771071","institutions":[{"name":"Nanjing University of Science and Technology","nameZh":"南京理工大学","rorId":"00xp9wg62","authorIndexes":[0,1,2,3]}]}},
+    {"track":"Main","topicName":"Machine Learning and Efficient Computing","subtopicName":"Federated & Distributed Learning","anthologyId":"10.1145/3743093.3771072","title":"FCLHet: Spatiotemporal Knowledge Continual Learning for Federated Heterogeneous Models","authors":"Jinke Zhou, Guanyu Gao","url":"https://doi.org/10.1145/3743093.3771072","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3771072","institutions":[{"name":"Nanjing University of Science and Technology","nameZh":"南京理工大学","rorId":"00xp9wg62","authorIndexes":[0,1]}]}},
+    {"track":"Main","topicName":"Multimedia Security and Content Integrity","subtopicName":"Content Authentication, Watermarking & Provenance","anthologyId":"10.1145/3743093.3771073","title":"PENFORMER: Identifying Signature Truth with Log Normal Aided Multimodal Transformer","authors":"Anurag Pandey, Aditya Nigam, Arnav Bhavsar, Divya Acharya, Basu Verma","url":"https://doi.org/10.1145/3743093.3771073","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3771073","institutions":[{"name":"IIT, Mandi, India","authorIndexes":[0,1,2]},{"name":"Simula Research, Oslo, Norway","authorIndexes":[3]},{"name":"HCLTech, Noida, India","authorIndexes":[4]}]}},
+    {"track":"Main","topicName":"Speech, Audio and Music","subtopicName":"Speech Synthesis, Conversion & Enhancement","anthologyId":"10.1145/3743093.3771074","title":"Guiding Task Choice in Japanese Voice Interfaces through Vocalization Cost: Click-based vs. Voice-based Selection","authors":"Ryunosuke Shigematsu, Ryuto Oishi, Yuki Nakagawa, Satoshi Nakamura, Takeshi Torii, Hideyuki Takao","url":"https://doi.org/10.1145/3743093.3771074","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3771074","institutions":[{"name":"Meiji University","rorId":"02rqvrp93","authorIndexes":[0,1,2,3]},{"name":"SUBARU CORPORATION, Mitaka, Japan","authorIndexes":[4,5]}]}},
+    {"track":"Main","topicName":"Multimodal Learning and Understanding","subtopicName":"Document, Chart & Scene Text Understanding","anthologyId":"10.1145/3743093.3771075","title":"Don't Break the Melody: Encouraging Accurate Handwriting Practice with Sound Feedback","authors":"Reo Hatogai, Sayuri Matsuda, Kento Watanabe, Satoshi Nakamura, Akiyuki Kake","url":"https://doi.org/10.1145/3743093.3771075","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3771075","institutions":[{"name":"Meiji University","rorId":"02rqvrp93","authorIndexes":[0,1,2,3]},{"name":"Wacom Co., Ltd., Kazo-shi, Saitama, Japan","authorIndexes":[4]}]}},
+    {"track":"Main","topicName":"Human Perception and Biometrics","subtopicName":"Human Pose & Biometric Perception","anthologyId":"10.1145/3743093.3771076","title":"A Robust 3D CNN with Pyramidal Attention for Spatiotemporal Gait Recognition","authors":"Jianyu Chen, Qian Zhou, Qin Zou, Chao Liang, Zengmin Xu, Gang Wu, Zhongyuan Wang","url":"https://doi.org/10.1145/3743093.3771076","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3771076","institutions":[{"name":"Wuhan University","nameZh":"武汉大学","rorId":"033vjfk17","authorIndexes":[0,1,2,3,6]},{"name":"Guilin University of Electronic Technology","nameZh":"桂林电子科技大学","rorId":"05arjae42","authorIndexes":[4]},{"name":"Tarim University","nameZh":"塔里木大学","rorId":"05202v862","authorIndexes":[5]}]}},
+    {"track":"Main","topicName":"3D Vision and Neural Rendering","subtopicName":"Neural Rendering & Novel View Synthesis","anthologyId":"10.1145/3743093.3771077","title":"Diffusion-Driven 3D Gaussian Splatting for Occlusion-Free Egocentric Scene Reconstruction","authors":"Roucheng Lai, Haijing Liu, Hefeng Wu","url":"https://doi.org/10.1145/3743093.3771077","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3771077","institutions":[{"name":"Sun Yat-sen University","nameZh":"中山大学","rorId":"0064kty71","authorIndexes":[0,1,2]}]}},
+    {"track":"Main","topicName":"Visual Recognition, Detection and Segmentation","subtopicName":"Image & Video Segmentation","anthologyId":"10.1145/3743093.3771078","title":"Prefix-Guided Adaptation of Pretrained Segmenter for RGB-D Indoor Panoptic Segmentation","authors":"Yibin Wang, Yuanyang Wang, Tuowei Qu, Jiaxuan Zhu, Yu Fang","url":"https://doi.org/10.1145/3743093.3771078","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3771078","institutions":[{"name":"Tongji University","nameZh":"同济大学","rorId":"03rc6as71","authorIndexes":[0,1,2,3,4]}]}},
+    {"track":"Main","topicName":"3D Vision and Neural Rendering","subtopicName":"Light Transport, Materials & Inverse Rendering","anthologyId":"10.1145/3743093.3771080","title":"Multi-contrastive Regularization for Single Image Portrait Relighting","authors":"Quanxing Peng, Jipeng Zhang, Wengang Cheng","url":"https://doi.org/10.1145/3743093.3771080","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3771080","institutions":[{"name":"North China Electric Power University","nameZh":"华北电力大学","rorId":"04qr5t414","authorIndexes":[0,1,2]},{"name":"Engineering Research Center of Intelligent Computing for Complex Energy Systems, MoE, Beijing, China","authorIndexes":[0,1,2]}]}},
+    {"track":"Main","topicName":"Multimedia Coding and Transmission","subtopicName":"Multimedia Coding & Streaming","anthologyId":"10.1145/3743093.3771081","title":"Hint-Guided Video Frame Interpolation for Video Compression","authors":"Pan Tan, Wu-chi Feng","url":"https://doi.org/10.1145/3743093.3771081","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3771081","institutions":[{"name":"Portland State University","rorId":"00yn2fy02","authorIndexes":[0,1]}]}},
+    {"track":"Main","topicName":"Multimedia Coding and Transmission","subtopicName":"Multimedia Coding & Streaming","anthologyId":"10.1145/3743093.3771082","title":"UniStream: Unifying In-Network Video Processing and Caching for Cost-Optimal Edge-Cloud Video Streaming","authors":"Luting Cao, Guanyu Gao","url":"https://doi.org/10.1145/3743093.3771082","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3771082","institutions":[{"name":"Nanjing University of Science and Technology","nameZh":"南京理工大学","rorId":"00xp9wg62","authorIndexes":[0,1]}]}},
+    {"track":"Main","topicName":"Speech, Audio and Music","subtopicName":"Speech Recognition & Spoken Language Understanding","anthologyId":"10.1145/3743093.3771083","title":"Robust speech emotion recognition using conditional transformer-based architecture","authors":"Hanwook Chung, Hyunjin Yoo","url":"https://doi.org/10.1145/3743093.3771083","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3771083","institutions":[{"name":"Forvia Irystec Inc., Montreal, Canada","authorIndexes":[0,1]}]}},
+    {"track":"Main","topicName":"Human–Computer Interaction and Multimedia Applications","subtopicName":"Creativity, Writing & Visualization Tools","anthologyId":"10.1145/3743093.3771654","title":"Co-Designer: A Human-AI Collaborative Framework for Deriving Physical Product Concept Design Opportunities from User-Generated Content(UGC) in Manufacturing","authors":"Rongcong Cai, Mengyao Guo, Shuo Yang, Runyuan Li, Xinru Wu, Jiahui Li","url":"https://doi.org/10.1145/3743093.3771654","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3771654","institutions":[{"name":"Zhaoqing University","nameZh":"肇庆学院","rorId":"025n5kj18","authorIndexes":[0,2,5]},{"name":"Harbin Institute of Technology, Shenzhen","nameZh":"哈尔滨工业大学（深圳）","authorIndexes":[1]},{"name":"University of Macau","nameZh":"澳门大学","rorId":"01r4q9n85","authorIndexes":[1]},{"name":"Nanjing University of the Arts","nameZh":"南京艺术学院","rorId":"0457pxg28","authorIndexes":[3]},{"name":"Guangdong University of Finance and Economics, Guangzhou, China","authorIndexes":[4]}]}},
+    {"track":"Main","topicName":"Human–Computer Interaction and Multimedia Applications","subtopicName":"Extended Reality & Spatial Interaction","anthologyId":"10.1145/3743093.3771655","title":"Animating the Ephemeral: Transforming Edible Cultural Heritage into Dynamic Digital Heritage through AI and Mixed Reality","authors":"Haowei Xiong, Kexin Nie, Jiachen Zeng, Shujing Shen, Mengyao Guo","url":"https://doi.org/10.1145/3743093.3771655","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3771655","institutions":[{"name":"University of the Arts London","rorId":"04cnfrn26","authorIndexes":[0,3]},{"name":"The University of Sydney","nameZh":"悉尼大学","rorId":"0384j8v12","authorIndexes":[1]},{"name":"Royal College of Art, London, United Kingdom","authorIndexes":[2]},{"name":"Harbin Institute of Technology, Shenzhen","nameZh":"哈尔滨工业大学（深圳）","authorIndexes":[4]},{"name":"University of Macau","nameZh":"澳门大学","rorId":"01r4q9n85","authorIndexes":[4]}]}},
+    {"track":"Main","topicName":"Speech, Audio and Music","subtopicName":"Music & Sound Generation","anthologyId":"10.1145/3743093.3771656","title":"Encoding Music Score Data for Emotional Expression Prediction in Western Classical Music Pieces","authors":"Wei En Sui, Zhi Lin Chong, John See","url":"https://doi.org/10.1145/3743093.3771656","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3771656","institutions":[{"name":"Tunku Abdul Rahman University","rorId":"050pq4m56","authorIndexes":[0,1]},{"name":"Heriot-Watt University Malaysia","rorId":"0059w0420","authorIndexes":[2]}]}},
+    {"track":"Main","topicName":"Video Understanding and Motion Analysis","subtopicName":"Video Understanding & Action Recognition","anthologyId":"10.1145/3743093.3771657","title":"MultiSensor-Home: Benchmark for Multi-modal Multi-view Action Recognition in Home Environments","authors":"Trung Thanh Nguyen","url":"https://doi.org/10.1145/3743093.3771657","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3771657","institutions":[{"name":"Nagoya University","nameZh":"名古屋大学","rorId":"04chrp450","authorIndexes":[0]},{"name":"RIKEN, Kyoto, Japan","authorIndexes":[0]}]}},
+    {"track":"Main","topicName":"Medical Imaging and Health Computing","subtopicName":"Physiological Signals & Brain Computing","anthologyId":"10.1145/3743093.3771658","title":"Toward a Rehabilitation Game Model Using a Brain-Computer Interface for Older Adults with Mild Dementia","authors":"Iffa Nurlatifah","url":"https://doi.org/10.1145/3743093.3771658","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3771658","institutions":[{"name":"Institute of Visual Informatics, Universiti Kebangsaan Malaysia, Bangi, Selangor, Malaysia","authorIndexes":[0]}]}},
+    {"track":"Main","topicName":"Human Perception and Biometrics","subtopicName":"Human Pose & Biometric Perception","anthologyId":"10.1145/3743093.3771660","title":"Biometric-Based Recovery Mechanism for Blockchain-Based Wallet","authors":"Budoor Saeed Bawazeer","url":"https://doi.org/10.1145/3743093.3771660","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3743093.3771660","institutions":[{"name":"University of Technology Sydney","nameZh":"悉尼科技大学","rorId":"03f0f6041","authorIndexes":[0]},{"name":"King Abdullaziz University, Jeddah, Saudi Arabia","authorIndexes":[0]}]}}
+  ]
+}

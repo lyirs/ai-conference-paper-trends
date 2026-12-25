@@ -1,0 +1,752 @@
+{
+  "venue": "WSDM",
+  "year": 2025,
+  "title": "WSDM 2025",
+  "sourceLinks": [
+    {
+      "label": "ACM 主会论文集",
+      "url": "https://dl.acm.org/doi/proceedings/10.1145/3701551",
+      "kind": "paper"
+    },
+    {
+      "label": "录用论文目录",
+      "url": "https://www.wsdm-conference.org/2025/accepted-papers/",
+      "kind": "paper"
+    }
+  ],
+  "acceptanceRates": {},
+  "methodologyNote": "按 ACM 主会论文集收录 105 篇研究长文。研究方向按论文题名和可查摘要归类。",
+  "compareYear": 2024,
+  "subtopicCount": 45,
+  "tracks": [
+    "主会"
+  ],
+  "topics": [
+    {
+      "name": "推荐系统与个性化",
+      "englishName": "Recommender Systems and Personalization",
+      "totalCount": 37,
+      "trackCounts": {
+        "主会": 37
+      },
+      "sharePct": 35.24,
+      "prevCount": 52,
+      "deltaPp": -12.47,
+      "subtopics": [
+        {
+          "name": "序列与会话推荐",
+          "englishName": "Sequential & Session-Based Recommendation",
+          "totalCount": 9,
+          "trackCounts": {
+            "主会": 9
+          },
+          "prevCount": 10,
+          "deltaPp": -0.6
+        },
+        {
+          "name": "协同过滤与图推荐",
+          "englishName": "Collaborative Filtering & Graph Recommendation",
+          "totalCount": 5,
+          "trackCounts": {
+            "主会": 5
+          },
+          "prevCount": 5,
+          "deltaPp": 0.17
+        },
+        {
+          "name": "推荐公平、去偏与评测",
+          "englishName": "Fairness, Debiasing & Evaluation in Recommendation",
+          "totalCount": 5,
+          "trackCounts": {
+            "主会": 5
+          },
+          "prevCount": 7,
+          "deltaPp": -1.66
+        },
+        {
+          "name": "推荐召回与排序",
+          "englishName": "Candidate Retrieval & Ranking for Recommendation",
+          "totalCount": 4,
+          "trackCounts": {
+            "主会": 4
+          },
+          "prevCount": 4,
+          "deltaPp": 0.14
+        },
+        {
+          "name": "跨域与冷启动推荐",
+          "englishName": "Cross-Domain & Cold-Start Recommendation",
+          "totalCount": 4,
+          "trackCounts": {
+            "主会": 4
+          },
+          "prevCount": 8,
+          "deltaPp": -3.53
+        },
+        {
+          "name": "生成式与大模型推荐",
+          "englishName": "Generative & Language Model Recommendation",
+          "totalCount": 4,
+          "trackCounts": {
+            "主会": 4
+          },
+          "prevCount": 3,
+          "deltaPp": 1.06
+        },
+        {
+          "name": "多模态推荐",
+          "englishName": "Multimodal Recommendation",
+          "totalCount": 2,
+          "trackCounts": {
+            "主会": 2
+          },
+          "prevCount": 0,
+          "deltaPp": 1.9
+        },
+        {
+          "name": "组合与套餐推荐",
+          "englishName": "Bundle & Package Recommendation",
+          "totalCount": 1,
+          "trackCounts": {
+            "主会": 1
+          },
+          "prevCount": 1,
+          "deltaPp": 0.03
+        },
+        {
+          "name": "计算广告与在线市场",
+          "englishName": "Computational Advertising & Online Markets",
+          "totalCount": 1,
+          "trackCounts": {
+            "主会": 1
+          },
+          "prevCount": 4,
+          "deltaPp": -2.72
+        },
+        {
+          "name": "对话式与交互式推荐",
+          "englishName": "Conversational & Interactive Recommendation",
+          "totalCount": 1,
+          "trackCounts": {
+            "主会": 1
+          },
+          "prevCount": 0,
+          "deltaPp": 0.95
+        },
+        {
+          "name": "用户偏好与个性化建模",
+          "englishName": "User Preference & Personalization Modeling",
+          "totalCount": 1,
+          "trackCounts": {
+            "主会": 1
+          },
+          "prevCount": 10,
+          "deltaPp": -8.22
+        }
+      ]
+    },
+    {
+      "name": "图数据挖掘与网络分析",
+      "englishName": "Graph Mining and Network Analysis",
+      "totalCount": 24,
+      "trackCounts": {
+        "主会": 24
+      },
+      "sharePct": 22.86,
+      "prevCount": 14,
+      "deltaPp": 10.01,
+      "subtopics": [
+        {
+          "name": "图表示与图神经网络",
+          "englishName": "Graph Representation & Graph Neural Networks",
+          "totalCount": 20,
+          "trackCounts": {
+            "主会": 20
+          },
+          "prevCount": 9,
+          "deltaPp": 10.79
+        },
+        {
+          "name": "图挖掘与复杂网络",
+          "englishName": "Graph Mining & Network Analysis",
+          "totalCount": 2,
+          "trackCounts": {
+            "主会": 2
+          },
+          "prevCount": 2,
+          "deltaPp": 0.07
+        },
+        {
+          "name": "社区发现与凝聚子图",
+          "englishName": "Community Detection & Cohesive Subgraphs",
+          "totalCount": 1,
+          "trackCounts": {
+            "主会": 1
+          },
+          "prevCount": 0,
+          "deltaPp": 0.95
+        },
+        {
+          "name": "子图匹配与计数",
+          "englishName": "Subgraph Matching & Counting",
+          "totalCount": 1,
+          "trackCounts": {
+            "主会": 1
+          },
+          "prevCount": 1,
+          "deltaPp": 0.03
+        }
+      ]
+    },
+    {
+      "name": "数据挖掘与机器学习",
+      "englishName": "Data Mining and Machine Learning",
+      "totalCount": 16,
+      "trackCounts": {
+        "主会": 16
+      },
+      "sharePct": 15.24,
+      "prevCount": 10,
+      "deltaPp": 6.06,
+      "subtopics": [
+        {
+          "name": "联邦与分布式学习",
+          "englishName": "Federated & Distributed Learning",
+          "totalCount": 3,
+          "trackCounts": {
+            "主会": 3
+          },
+          "prevCount": 1,
+          "deltaPp": 1.94
+        },
+        {
+          "name": "异常检测与溯源",
+          "englishName": "Anomaly Detection & Attribution",
+          "totalCount": 2,
+          "trackCounts": {
+            "主会": 2
+          },
+          "prevCount": 1,
+          "deltaPp": 0.99
+        },
+        {
+          "name": "因果发现与推断",
+          "englishName": "Causal Discovery & Inference",
+          "totalCount": 1,
+          "trackCounts": {
+            "主会": 1
+          },
+          "prevCount": 1,
+          "deltaPp": 0.03
+        },
+        {
+          "name": "分类、聚类与特征学习",
+          "englishName": "Classification, Clustering & Feature Learning",
+          "totalCount": 1,
+          "trackCounts": {
+            "主会": 1
+          },
+          "prevCount": 1,
+          "deltaPp": 0.03
+        },
+        {
+          "name": "持续与增量学习",
+          "englishName": "Continual & Incremental Learning",
+          "totalCount": 1,
+          "trackCounts": {
+            "主会": 1
+          },
+          "prevCount": 0,
+          "deltaPp": 0.95
+        },
+        {
+          "name": "通用机器学习方法",
+          "englishName": "General Machine Learning Methods",
+          "totalCount": 1,
+          "trackCounts": {
+            "主会": 1
+          },
+          "prevCount": 0,
+          "deltaPp": 0.95
+        },
+        {
+          "name": "大规模与分布式优化",
+          "englishName": "Large-Scale & Distributed Optimization",
+          "totalCount": 1,
+          "trackCounts": {
+            "主会": 1
+          },
+          "prevCount": 0,
+          "deltaPp": 0.95
+        },
+        {
+          "name": "多视图聚类与图表示学习",
+          "englishName": "Multi-View Clustering & Graph Representation Learning",
+          "totalCount": 1,
+          "trackCounts": {
+            "主会": 1
+          },
+          "prevCount": 0,
+          "deltaPp": 0.95
+        },
+        {
+          "name": "策略学习与价值估计",
+          "englishName": "Policy Learning & Value Estimation",
+          "totalCount": 1,
+          "trackCounts": {
+            "主会": 1
+          },
+          "prevCount": 0,
+          "deltaPp": 0.95
+        },
+        {
+          "name": "概率建模与贝叶斯推断",
+          "englishName": "Probabilistic Modeling & Bayesian Inference",
+          "totalCount": 1,
+          "trackCounts": {
+            "主会": 1
+          },
+          "prevCount": 0,
+          "deltaPp": 0.95
+        },
+        {
+          "name": "表示学习与自监督学习",
+          "englishName": "Representation & Self-Supervised Learning",
+          "totalCount": 1,
+          "trackCounts": {
+            "主会": 1
+          },
+          "prevCount": 4,
+          "deltaPp": -2.72
+        },
+        {
+          "name": "信号估计、检测与滤波",
+          "englishName": "Signal Estimation, Detection & Filtering",
+          "totalCount": 1,
+          "trackCounts": {
+            "主会": 1
+          },
+          "prevCount": 0,
+          "deltaPp": 0.95
+        },
+        {
+          "name": "迁移学习与领域适应",
+          "englishName": "Transfer Learning & Domain Adaptation",
+          "totalCount": 1,
+          "trackCounts": {
+            "主会": 1
+          },
+          "prevCount": 1,
+          "deltaPp": 0.03
+        }
+      ]
+    },
+    {
+      "name": "信息检索与搜索",
+      "englishName": "Information Retrieval and Search",
+      "totalCount": 5,
+      "trackCounts": {
+        "主会": 5
+      },
+      "sharePct": 4.76,
+      "prevCount": 6,
+      "deltaPp": -0.74,
+      "subtopics": [
+        {
+          "name": "文本检索与排序",
+          "englishName": "Text Retrieval & Ranking",
+          "totalCount": 4,
+          "trackCounts": {
+            "主会": 4
+          },
+          "prevCount": 4,
+          "deltaPp": 0.14
+        },
+        {
+          "name": "学术检索与科研信息服务",
+          "englishName": "Scholarly Search & Research Information Services",
+          "totalCount": 1,
+          "trackCounts": {
+            "主会": 1
+          },
+          "prevCount": 0,
+          "deltaPp": 0.95
+        }
+      ]
+    },
+    {
+      "name": "语言模型与智能体",
+      "englishName": "Language Models and Agents",
+      "totalCount": 5,
+      "trackCounts": {
+        "主会": 5
+      },
+      "sharePct": 4.76,
+      "prevCount": 10,
+      "deltaPp": -4.41,
+      "subtopics": [
+        {
+          "name": "语言模型推理与测试时计算",
+          "englishName": "Language Model Reasoning & Test-Time Compute",
+          "totalCount": 2,
+          "trackCounts": {
+            "主会": 2
+          },
+          "prevCount": 1,
+          "deltaPp": 0.99
+        },
+        {
+          "name": "摘要、写作与文本生成",
+          "englishName": "Summarization, Writing & Text Generation",
+          "totalCount": 2,
+          "trackCounts": {
+            "主会": 2
+          },
+          "prevCount": 0,
+          "deltaPp": 1.9
+        },
+        {
+          "name": "知识检索、问答与事实验证",
+          "englishName": "Knowledge Retrieval, Question Answering & Fact Verification",
+          "totalCount": 1,
+          "trackCounts": {
+            "主会": 1
+          },
+          "prevCount": 0,
+          "deltaPp": 0.95
+        }
+      ]
+    },
+    {
+      "name": "社会计算与网络治理",
+      "englishName": "Social Computing and Web Governance",
+      "totalCount": 5,
+      "trackCounts": {
+        "主会": 5
+      },
+      "sharePct": 4.76,
+      "prevCount": 1,
+      "deltaPp": 3.84,
+      "subtopics": [
+        {
+          "name": "平台安全与有害内容治理",
+          "englishName": "Platform Security & Harmful Content Moderation",
+          "totalCount": 3,
+          "trackCounts": {
+            "主会": 3
+          },
+          "prevCount": 1,
+          "deltaPp": 1.94
+        },
+        {
+          "name": "计算社会科学",
+          "englishName": "Computational Social Science",
+          "totalCount": 1,
+          "trackCounts": {
+            "主会": 1
+          },
+          "prevCount": 0,
+          "deltaPp": 0.95
+        },
+        {
+          "name": "网络传播与影响力建模",
+          "englishName": "Information Diffusion & Network Influence",
+          "totalCount": 1,
+          "trackCounts": {
+            "主会": 1
+          },
+          "prevCount": 0,
+          "deltaPp": 0.95
+        }
+      ]
+    },
+    {
+      "name": "数据库与数据管理",
+      "englishName": "Databases and Data Management",
+      "totalCount": 3,
+      "trackCounts": {
+        "主会": 3
+      },
+      "sharePct": 2.86,
+      "prevCount": 0,
+      "deltaPp": 2.86,
+      "subtopics": [
+        {
+          "name": "数据整合与模式发现",
+          "englishName": "Data Integration & Pattern Discovery",
+          "totalCount": 2,
+          "trackCounts": {
+            "主会": 2
+          },
+          "prevCount": 0,
+          "deltaPp": 1.9
+        },
+        {
+          "name": "数据流处理与近似计算",
+          "englishName": "Stream Processing & Approximate Computation",
+          "totalCount": 1,
+          "trackCounts": {
+            "主会": 1
+          },
+          "prevCount": 0,
+          "deltaPp": 0.95
+        }
+      ]
+    },
+    {
+      "name": "生成式检索与检索增强生成",
+      "englishName": "Generative Retrieval and Retrieval-Augmented Generation",
+      "totalCount": 3,
+      "trackCounts": {
+        "主会": 3
+      },
+      "sharePct": 2.86,
+      "prevCount": 0,
+      "deltaPp": 2.86,
+      "subtopics": [
+        {
+          "name": "检索增强生成与证据检索",
+          "englishName": "Retrieval-Augmented Generation & Evidence Retrieval",
+          "totalCount": 3,
+          "trackCounts": {
+            "主会": 3
+          },
+          "prevCount": 0,
+          "deltaPp": 2.86
+        }
+      ]
+    },
+    {
+      "name": "行业应用与交叉研究",
+      "englishName": "Applications and Interdisciplinary Research",
+      "totalCount": 2,
+      "trackCounts": {
+        "主会": 2
+      },
+      "sharePct": 1.9,
+      "prevCount": 0,
+      "deltaPp": 1.9,
+      "subtopics": [
+        {
+          "name": "无障碍与包容性设计",
+          "englishName": "Accessibility & Inclusive Design",
+          "totalCount": 1,
+          "trackCounts": {
+            "主会": 1
+          },
+          "prevCount": 0,
+          "deltaPp": 0.95
+        },
+        {
+          "name": "临床建模与医疗决策",
+          "englishName": "Clinical Modeling & Healthcare Decision Support",
+          "totalCount": 1,
+          "trackCounts": {
+            "主会": 1
+          },
+          "prevCount": 0,
+          "deltaPp": 0.95
+        }
+      ]
+    },
+    {
+      "name": "时间序列与时空建模",
+      "englishName": "Time Series and Spatiotemporal Modeling",
+      "totalCount": 2,
+      "trackCounts": {
+        "主会": 2
+      },
+      "sharePct": 1.9,
+      "prevCount": 5,
+      "deltaPp": -2.68,
+      "subtopics": [
+        {
+          "name": "序列、网络与时间序列建模",
+          "englishName": "Sequence, Network & Time-Series Modeling",
+          "totalCount": 2,
+          "trackCounts": {
+            "主会": 2
+          },
+          "prevCount": 2,
+          "deltaPp": 0.07
+        }
+      ]
+    },
+    {
+      "name": "知识表示与推理",
+      "englishName": "Knowledge Representation and Reasoning",
+      "totalCount": 1,
+      "trackCounts": {
+        "主会": 1
+      },
+      "sharePct": 0.95,
+      "prevCount": 2,
+      "deltaPp": -0.88,
+      "subtopics": [
+        {
+          "name": "知识图谱构建、补全与推理",
+          "englishName": "Knowledge Graph Construction, Completion & Reasoning",
+          "totalCount": 1,
+          "trackCounts": {
+            "主会": 1
+          },
+          "prevCount": 1,
+          "deltaPp": 0.03
+        }
+      ]
+    },
+    {
+      "name": "多模态学习与理解",
+      "englishName": "Multimodal Learning and Understanding",
+      "totalCount": 1,
+      "trackCounts": {
+        "主会": 1
+      },
+      "sharePct": 0.95,
+      "prevCount": 4,
+      "deltaPp": -2.72,
+      "subtopics": [
+        {
+          "name": "人体、姿态与生物特征感知",
+          "englishName": "Human Pose & Biometric Perception",
+          "totalCount": 1,
+          "trackCounts": {
+            "主会": 1
+          },
+          "prevCount": 0,
+          "deltaPp": 0.95
+        }
+      ]
+    },
+    {
+      "name": "可信学习、安全与隐私",
+      "englishName": "Trustworthy Learning, Security and Privacy",
+      "totalCount": 1,
+      "trackCounts": {
+        "主会": 1
+      },
+      "sharePct": 0.95,
+      "prevCount": 5,
+      "deltaPp": -3.63,
+      "subtopics": [
+        {
+          "name": "隐私保护与机器遗忘",
+          "englishName": "Privacy-Preserving Learning & Machine Unlearning",
+          "totalCount": 1,
+          "trackCounts": {
+            "主会": 1
+          },
+          "prevCount": 1,
+          "deltaPp": 0.03
+        }
+      ]
+    }
+  ],
+  "papers": [
+    {"track":"主会","topicName":"数据挖掘与机器学习","subtopicName":"因果发现与推断","anthologyId":"10.1145/3701551.3703525","title":"Graph Disentangle Causal Model: Enhancing Causal Inference in Networked Observational Data","authors":"Binbin Hu, Zhicheng An, Zhengwei Wu, Ke Tu, Ziqi Liu, Zhiqiang Zhang, Jun Zhou, Yufei Feng, Jiawei Chen","url":"https://doi.org/10.1145/3701551.3703525","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3701551.3703525","institutions":[{"name":"Ant Group","nameZh":"蚂蚁集团","rorId":"00g5w7n47","authorIndexes":[0,1,2,3,4,5,6]},{"name":"Alibaba Group","nameZh":"阿里巴巴集团","rorId":"00k642b80","authorIndexes":[7]},{"name":"Zhejiang University","nameZh":"浙江大学","rorId":"00a2xv884","authorIndexes":[8]}]}},
+    {"track":"主会","topicName":"图数据挖掘与网络分析","subtopicName":"图表示与图神经网络","anthologyId":"10.1145/3701551.3703515","title":"CIMAGE: Exploiting the Conditional Independence in Masked Graph Auto-encoders","authors":"Jongwon Park, Heesoo Jung, Hogun Park","url":"https://doi.org/10.1145/3701551.3703515","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3701551.3703515","institutions":[{"name":"Sungkyunkwan University","nameZh":"成均馆大学","rorId":"04q78tk20","authorIndexes":[0,1,2]}]}},
+    {"track":"主会","topicName":"图数据挖掘与网络分析","subtopicName":"图挖掘与复杂网络","anthologyId":"10.1145/3701551.3703512","title":"A Sublinear Algorithm for Approximate Shortest Paths in Large Networks","authors":"Sabyasachi Basu, Nadia Kōshima, Talya Eden, Omri Ben-Eliezer, C. Seshadhri","url":"https://doi.org/10.1145/3701551.3703512","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3701551.3703512","institutions":[{"name":"University of California, Santa Cruz","nameZh":"加州大学圣克鲁兹分校","rorId":"03s65by71","authorIndexes":[0,4]},{"name":"Massachusetts Institute of Technology","nameZh":"麻省理工学院","rorId":"042nb2s44","authorIndexes":[1]},{"name":"Bar-Ilan University","nameZh":"巴伊兰大学","rorId":"03kgsv495","authorIndexes":[2]},{"name":"Technion – Israel Institute of Technology","nameZh":"以色列理工学院","rorId":"03qryx823","authorIndexes":[3]},{"name":"Amazon","nameZh":"亚马逊","authorIndexes":[4]}]}},
+    {"track":"主会","topicName":"图数据挖掘与网络分析","subtopicName":"图表示与图神经网络","anthologyId":"10.1145/3701551.3703560","title":"Polaris:Sampling from the Multigraph Configuration Model with Prescribed Color Assortativity","authors":"Giulia Preti, Matteo Riondato, Aristides Gionis, Gianmarco De Francisci Morales","url":"https://doi.org/10.1145/3701551.3703560","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3701551.3703560","institutions":[{"name":"CENTAI, Turin, Italy","authorIndexes":[0,3]},{"name":"Amherst College, Amherst, MA, USA","authorIndexes":[1]},{"name":"KTH Royal Institute of Technology","nameZh":"瑞典皇家理工学院","rorId":"026vcq606","authorIndexes":[2]}]}},
+    {"track":"主会","topicName":"图数据挖掘与网络分析","subtopicName":"图表示与图神经网络","anthologyId":"10.1145/3701551.3703590","title":"DiffGraph: Heterogeneous Graph Diffusion Model","authors":"Zongwei Li, Lianghao Xia, Hua Hua, Shijie Zhang, Shuangyang Wang, Chao Huang","url":"https://doi.org/10.1145/3701551.3703590","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3701551.3703590","institutions":[{"name":"University of Hong Kong","nameZh":"香港大学","rorId":"02zhqgq86","authorIndexes":[0,1,5]},{"name":"Tencent","nameZh":"腾讯","authorIndexes":[2,4]},{"name":"Guangdong Engineering Center for Social Computing and Mental Health, Shenzhen, Guangdong, China","authorIndexes":[3]}]}},
+    {"track":"主会","topicName":"图数据挖掘与网络分析","subtopicName":"图表示与图神经网络","anthologyId":"10.1145/3701551.3703487","title":"Mitigating Overfitting in Graph Neural Networks via Feature and Hyperplane Perturbation","authors":"Yoonhyuk Choi, Jiho Choi, Taewook Ko, Chong-Kwon Kim","url":"https://doi.org/10.1145/3701551.3703487","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3701551.3703487","institutions":[{"name":"Samsung","nameZh":"三星","authorIndexes":[0,2]},{"name":"Korea Advanced Institute of Science and Technology","nameZh":"韩国科学技术院","rorId":"05apxxy63","authorIndexes":[1]},{"name":"Korea Institute of Energy Technology, Naju, Republic of Korea","authorIndexes":[3]}]}},
+    {"track":"主会","topicName":"图数据挖掘与网络分析","subtopicName":"图表示与图神经网络","anthologyId":"10.1145/3701551.3703489","title":"Dynamic Graph Transformer with Correlated Spatial-Temporal Positional Encoding","authors":"Zhe Wang, Sheng Zhou, Jiawei Chen, Zhen Zhang, Binbin Hu, Yan Feng, Chun Chen, Can Wang","url":"https://doi.org/10.1145/3701551.3703489","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3701551.3703489","institutions":[{"name":"Zhejiang University","nameZh":"浙江大学","rorId":"00a2xv884","authorIndexes":[0,1,2,5,6,7]},{"name":"National University of Singapore","nameZh":"新加坡国立大学","rorId":"01tgyzw49","authorIndexes":[3]},{"name":"Ant Group","nameZh":"蚂蚁集团","rorId":"00g5w7n47","authorIndexes":[4]}]}},
+    {"track":"主会","topicName":"推荐系统与个性化","subtopicName":"协同过滤与图推荐","anthologyId":"10.1145/3701551.3703490","title":"S-Diff: An Anisotropic Diffusion Model for Collaborative Filtering in Spectral Domain","authors":"Rui Xia, Yanhua Cheng, Yongxiang Tang, Xiaocheng Liu, Xialong Liu, Lisong Wang, Peng Jiang","url":"https://doi.org/10.1145/3701551.3703490","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3701551.3703490","institutions":[{"name":"Nanjing University of Aeronautics and Astronautics","nameZh":"南京航空航天大学","rorId":"01scyh794","authorIndexes":[0,5]},{"name":"Kuaishou Technology","nameZh":"快手科技","authorIndexes":[1,2,3,4,6]}]}},
+    {"track":"主会","topicName":"数据库与数据管理","subtopicName":"数据流处理与近似计算","anthologyId":"10.1145/3701551.3703491","title":"Maintainingk-MinHash Signatures over Fully-Dynamic Data Streams with Recovery","authors":"Andrea Clementi, Luciano Gualà, Luca Pepè Sciarria, Alessandro Straziota","url":"https://doi.org/10.1145/3701551.3703491","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3701551.3703491","institutions":[{"name":"University of Rome Tor Vergata","nameZh":"罗马第二大学","rorId":"02p77k626","authorIndexes":[0,1,2,3]}]}},
+    {"track":"主会","topicName":"图数据挖掘与网络分析","subtopicName":"图表示与图神经网络","anthologyId":"10.1145/3701551.3703492","title":"Hyperdimensional Representation Learning for Node Classification and Link Prediction","authors":"Abhishek Dalvi, Vasant Honavar","url":"https://doi.org/10.1145/3701551.3703492","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3701551.3703492","institutions":[{"name":"Pennsylvania State University","nameZh":"宾夕法尼亚州立大学","rorId":"04p491231","authorIndexes":[0,1]}]}},
+    {"track":"主会","topicName":"数据挖掘与机器学习","subtopicName":"异常检测与溯源","anthologyId":"10.1145/3701551.3703494","title":"Prospective Multi-Graph Cohesion for Multivariate Time Series Anomaly Detection","authors":"Jiazhen Chen, Mingbin Feng, Tony S. Wirjanto","url":"https://doi.org/10.1145/3701551.3703494","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3701551.3703494","institutions":[{"name":"University of Waterloo","nameZh":"滑铁卢大学","rorId":"01aff2v68","authorIndexes":[0,1,2]}]}},
+    {"track":"主会","topicName":"推荐系统与个性化","subtopicName":"生成式与大模型推荐","anthologyId":"10.1145/3701551.3703496","title":"Large Language Model driven Policy Exploration for Recommender Systems","authors":"Jie Wang, Alexandros Karatzoglou, Ioannis Arapakis, Joemon M. Jose","url":"https://doi.org/10.1145/3701551.3703496","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3701551.3703496","institutions":[{"name":"University of Glasgow","nameZh":"格拉斯哥大学","rorId":"00vtgdb53","authorIndexes":[0,3]},{"name":"Amazon","nameZh":"亚马逊","authorIndexes":[1]},{"name":"Telefonica Research, Barcelona, Spain","authorIndexes":[2]}]}},
+    {"track":"主会","topicName":"推荐系统与个性化","subtopicName":"协同过滤与图推荐","anthologyId":"10.1145/3701551.3703530","title":"A Contrastive Framework with User, Item and Review Alignment for Recommendation","authors":"Hoang V. Dong, Yuan Fang, Hady W. Lauw","url":"https://doi.org/10.1145/3701551.3703530","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3701551.3703530","institutions":[{"name":"Singapore Management University","nameZh":"新加坡管理大学","rorId":"050qmg959","authorIndexes":[0,1,2]}]}},
+    {"track":"主会","topicName":"推荐系统与个性化","subtopicName":"序列与会话推荐","anthologyId":"10.1145/3701551.3703552","title":"Facet-Aware Multi-Head Mixture-of-Experts Model for Sequential Recommendation","authors":"Mingrui Liu, Sixiao Zhang, Cheng Long","url":"https://doi.org/10.1145/3701551.3703552","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3701551.3703552","institutions":[{"name":"Nanyang Technological University","nameZh":"南洋理工大学","rorId":"02e7b5302","authorIndexes":[0,1,2]}]}},
+    {"track":"主会","topicName":"推荐系统与个性化","subtopicName":"协同过滤与图推荐","anthologyId":"10.1145/3701551.3703591","title":"MixRec: Heterogeneous Graph Collaborative Filtering","authors":"Lianghao Xia, Meiyan Xie, Yong Xu, Chao Huang","url":"https://doi.org/10.1145/3701551.3703591","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3701551.3703591","institutions":[{"name":"University of Hong Kong","nameZh":"香港大学","rorId":"02zhqgq86","authorIndexes":[0,3]},{"name":"South China University of Technology","nameZh":"华南理工大学","rorId":"0530pts50","authorIndexes":[1,2]}]}},
+    {"track":"主会","topicName":"推荐系统与个性化","subtopicName":"跨域与冷启动推荐","anthologyId":"10.1145/3701551.3703486","title":"Review-Based Hyperbolic Cross-Domain Recommendation","authors":"Yoonhyuk Choi, Jiho Choi, Taewook Ko, Chong-Kwon Kim","url":"https://doi.org/10.1145/3701551.3703486","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3701551.3703486","institutions":[{"name":"Samsung","nameZh":"三星","authorIndexes":[0,2]},{"name":"Korea Advanced Institute of Science and Technology","nameZh":"韩国科学技术院","rorId":"05apxxy63","authorIndexes":[1]},{"name":"Korea Institute of Energy Technology, Naju, Republic of Korea","authorIndexes":[3]}]}},
+    {"track":"主会","topicName":"推荐系统与个性化","subtopicName":"序列与会话推荐","anthologyId":"10.1145/3701551.3703558","title":"VARIUM: Variational Autoencoder for Multi-Interest Representation with Inter-User Memory","authors":"Nhu-Thuat Tran, Hady W. Lauw","url":"https://doi.org/10.1145/3701551.3703558","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3701551.3703558","institutions":[{"name":"Singapore Management University","nameZh":"新加坡管理大学","rorId":"050qmg959","authorIndexes":[0,1]}]}},
+    {"track":"主会","topicName":"信息检索与搜索","subtopicName":"文本检索与排序","anthologyId":"10.1145/3701551.3703497","title":"The Initial Screening Order Problem","authors":"Jose M. Alvarez, Antonio Mastropietro, Salvatore Ruggieri","url":"https://doi.org/10.1145/3701551.3703497","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3701551.3703497","institutions":[{"name":"KU Leuven","nameZh":"鲁汶大学（荷语）","rorId":"05f950310","authorIndexes":[0]},{"name":"University of Pisa","nameZh":"比萨大学","rorId":"03ad39j10","authorIndexes":[1,2]}]}},
+    {"track":"主会","topicName":"时间序列与时空建模","subtopicName":"序列、网络与时间序列建模","anthologyId":"10.1145/3701551.3703498","title":"Cross-Domain Pre-training with Language Models for Transferable Time Series Representations","authors":"Mingyue Cheng, Xiaoyu Tao, Qi Liu, Hao Zhang, Yiheng Chen, Defu Lian","url":"https://doi.org/10.1145/3701551.3703498","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3701551.3703498","institutions":[{"name":"University of Science and Technology of China","nameZh":"中国科学技术大学","rorId":"04c4dkn09","authorIndexes":[0,1,2,3,4,5]}]}},
+    {"track":"主会","topicName":"数据库与数据管理","subtopicName":"数据整合与模式发现","anthologyId":"10.1145/3701551.3703500","title":"Unsupervised Robust Cross-Lingual Entity Alignment via Neighbor Triple Matching with Entity and Relation Texts","authors":"Soojin Yoon, Sungho Ko, Tongyoung Kim, SeongKu Kang, Jinyoung Yeo, Dongha Lee","url":"https://doi.org/10.1145/3701551.3703500","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3701551.3703500","institutions":[{"name":"Yonsei University","nameZh":"延世大学","rorId":"01wjejq96","authorIndexes":[0,1,2,4,5]},{"name":"University of Illinois Urbana-Champaign","nameZh":"伊利诺伊大学厄巴纳-香槟分校","rorId":"047426m28","authorIndexes":[3]}]}},
+    {"track":"主会","topicName":"图数据挖掘与网络分析","subtopicName":"图表示与图神经网络","anthologyId":"10.1145/3701551.3703502","title":"Q-DISCO: Query-Centric Densest Subgraphs in Networks with Opinion Information","authors":"Tianyi Chen, Atsushi Miyauchi, Charalampos E. Tsourakakis","url":"https://doi.org/10.1145/3701551.3703502","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3701551.3703502","institutions":[{"name":"Celonis, New York, NY, USA","authorIndexes":[0]},{"name":"CENTAI Institute, Turin, Italy","authorIndexes":[1]},{"name":"RelationalAI, Boston, MA, USA","authorIndexes":[2]}]}},
+    {"track":"主会","topicName":"数据挖掘与机器学习","subtopicName":"联邦与分布式学习","anthologyId":"10.1145/3701551.3703503","title":"Gradient Deconfliction via Orthogonal Projections onto Subspaces For Multi-task Learning","authors":"Shijie Zhu, Hui Zhao, Tianshu Wu, Pengjie Wang, Hongbo Deng, Jian Xu, Bo Zheng","url":"https://doi.org/10.1145/3701551.3703503","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3701551.3703503","institutions":[{"name":"Alibaba Group","nameZh":"阿里巴巴集团","rorId":"00k642b80","authorIndexes":[0,1,2,3,4,5,6]}]}},
+    {"track":"主会","topicName":"图数据挖掘与网络分析","subtopicName":"图表示与图神经网络","anthologyId":"10.1145/3701551.3703504","title":"Self-supervised Time-aware Heterogeneous Hypergraph Learning for Dynamic Graph-level Classification","authors":"Malik Khizar Hayat, Shan Xue, Jia Wu, Bilal Khan, Jian Yang","url":"https://doi.org/10.1145/3701551.3703504","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3701551.3703504","institutions":[{"name":"Macquarie University","nameZh":"麦考瑞大学","rorId":"01sf06y89","authorIndexes":[0,1,2,3,4]}]}},
+    {"track":"主会","topicName":"推荐系统与个性化","subtopicName":"推荐公平、去偏与评测","anthologyId":"10.1145/3701551.3703505","title":"Combating Heterogeneous Model Biases in Recommendations via Boosting","authors":"Jinhao Pan, James Caverlee, Ziwei Zhu","url":"https://doi.org/10.1145/3701551.3703505","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3701551.3703505","institutions":[{"name":"George Mason University","nameZh":"乔治梅森大学","rorId":"02jqj7156","authorIndexes":[0,2]},{"name":"Texas A&M University","nameZh":"得克萨斯农工大学","rorId":"01f5ytq51","authorIndexes":[1]}]}},
+    {"track":"主会","topicName":"图数据挖掘与网络分析","subtopicName":"图表示与图神经网络","anthologyId":"10.1145/3701551.3703488","title":"LOGIN: A Large Language Model Consulted Graph Neural Network Training Framework","authors":"Yiran Qiao, Xiang Ao, Yang Liu, Jiarong Xu, Xiaoqian Sun, Qing He","url":"https://doi.org/10.1145/3701551.3703488","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3701551.3703488","institutions":[{"name":"Institute of Computing Technology, Chinese Academy of Sciences","nameZh":"中国科学院计算技术研究所","authorIndexes":[0,1,2,4,5]},{"name":"University of Chinese Academy of Sciences","nameZh":"中国科学院大学","rorId":"05qbk4x57","authorIndexes":[0,1,2,5]},{"name":"Fudan University","nameZh":"复旦大学","rorId":"013q1eq08","authorIndexes":[3]}]}},
+    {"track":"主会","topicName":"图数据挖掘与网络分析","subtopicName":"图表示与图神经网络","anthologyId":"10.1145/3701551.3703571","title":"MoKGNN: Boosting Graph Neural Networks via Mixture of Generic and Task-Specific Language Models","authors":"Hao Yan, Chaozhuo Li, Jun Yin, Weihao Han, Hao Sun, Senzhang Wang, Jian Zhang, Jianxin Wang","url":"https://doi.org/10.1145/3701551.3703571","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3701551.3703571","institutions":[{"name":"Central South University","nameZh":"中南大学","rorId":"00f1zfq44","authorIndexes":[0,2,5,6,7]},{"name":"Microsoft Research Asia","nameZh":"微软亚洲研究院","authorIndexes":[1]},{"name":"Microsoft AI, Beijing, China","authorIndexes":[3,4]}]}},
+    {"track":"主会","topicName":"语言模型与智能体","subtopicName":"语言模型推理与测试时计算","anthologyId":"10.1145/3701551.3703577","title":"Beyond Answers: Transferring Reasoning Capabilities to Smaller LLMs Using Multi-Teacher Knowledge Distillation","authors":"Yijun Tian, Yikun Han, Xiusi Chen, Wei Wang, Nitesh V. Chawla","url":"https://doi.org/10.1145/3701551.3703577","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3701551.3703577","institutions":[{"name":"University of Notre Dame","nameZh":"圣母大学","rorId":"00mkhxb43","authorIndexes":[0,4]},{"name":"University of Michigan","nameZh":"密歇根大学","rorId":"00jmfr291","authorIndexes":[1]},{"name":"University of California, Los Angeles","nameZh":"加州大学洛杉矶分校","rorId":"046rm7j60","authorIndexes":[2,3]}]}},
+    {"track":"主会","topicName":"推荐系统与个性化","subtopicName":"跨域与冷启动推荐","anthologyId":"10.1145/3701551.3703546","title":"Large Language Model Simulator for Cold-Start Recommendation","authors":"Feiran Huang, Yuanchen Bei, Zhenghang Yang, Junyi Jiang, Hao Chen, Qijie Shen, Senzhang Wang, Fakhri Karray, Philip S Yu","url":"https://doi.org/10.1145/3701551.3703546","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3701551.3703546","institutions":[{"name":"Jinan University","nameZh":"暨南大学","rorId":"02xe5ns62","authorIndexes":[0,2,3]},{"name":"Zhejiang University","nameZh":"浙江大学","rorId":"00a2xv884","authorIndexes":[1]},{"name":"City University of Macau","nameZh":"澳門城市大學","rorId":"04gpd4q15","authorIndexes":[4]},{"name":"Alibaba Group","nameZh":"阿里巴巴集团","rorId":"00k642b80","authorIndexes":[5]},{"name":"Central South University","nameZh":"中南大学","rorId":"00f1zfq44","authorIndexes":[6]},{"name":"Mohamed bin Zayed University of Artificial Intelligence","nameZh":"穆罕默德·本·扎耶德人工智能大学","rorId":"0258gkt32","authorIndexes":[7]},{"name":"University of Illinois Chicago","nameZh":"伊利诺伊大学芝加哥分校","rorId":"02mpq6x41","authorIndexes":[8]}]}},
+    {"track":"主会","topicName":"生成式检索与检索增强生成","subtopicName":"检索增强生成与证据检索","anthologyId":"10.1145/3701551.3703580","title":"Lighter And Better: Towards Flexible Context Adaptation For Retrieval Augmented Generation","authors":"Chenyuan Wu, Ninglu Shao, Zheng Liu, Shitao Xiao, Chaozhuo Li, Chen Zhang, Senzhang Wang, Defu Lian","url":"https://doi.org/10.1145/3701551.3703580","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3701551.3703580","institutions":[{"name":"University of Science and Technology of China","nameZh":"中国科学技术大学","rorId":"04c4dkn09","authorIndexes":[0,7]},{"name":"Renmin University of China","nameZh":"中国人民大学","rorId":"041pakw92","authorIndexes":[1]},{"name":"Beijing Academy of Artificial Intelligence","nameZh":"北京智源人工智能研究院","rorId":"016a74861","authorIndexes":[2,3]},{"name":"Beijing University of Posts and Telecommunications","nameZh":"北京邮电大学","rorId":"04w9fbh59","authorIndexes":[4]},{"name":"Hong Kong Polytechnic University","nameZh":"香港理工大学","rorId":"0030zas98","authorIndexes":[5]},{"name":"Central South University","nameZh":"中南大学","rorId":"00f1zfq44","authorIndexes":[6]}]}},
+    {"track":"主会","topicName":"图数据挖掘与网络分析","subtopicName":"图表示与图神经网络","anthologyId":"10.1145/3701551.3703506","title":"Robustness Verification of Deep Graph Neural Networks Tightened by Linear Approximation","authors":"Xingyu Zeng, Han Li, Qi Qi, Jingyu Wang, Haodong Deng, Haifeng Sun, Zirui Zhuang, Jianxin Liao","url":"https://doi.org/10.1145/3701551.3703506","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3701551.3703506","institutions":[{"name":"Beijing University of Posts and Telecommunications","nameZh":"北京邮电大学","rorId":"04w9fbh59","authorIndexes":[0,2,3,4,5,6,7]},{"name":"WOMUSIC, China Unicom Network Communications Co., Ltd., Beijing, China","authorIndexes":[1]}]}},
+    {"track":"主会","topicName":"推荐系统与个性化","subtopicName":"序列与会话推荐","anthologyId":"10.1145/3701551.3703508","title":"Dynamic Interaction-Driven Intent Evolver with Semantic Probability Distributions","authors":"Zelin Li, Cheng Zhang, Dawei Song","url":"https://doi.org/10.1145/3701551.3703508","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3701551.3703508","institutions":[{"name":"Beijing Institute of Technology","nameZh":"北京理工大学","rorId":"01skt4w74","authorIndexes":[0,2]},{"name":"Tianjin University of Finance and Economics","nameZh":"天津财经大学","rorId":"05ev1jb90","authorIndexes":[1]}]}},
+    {"track":"主会","topicName":"推荐系统与个性化","subtopicName":"序列与会话推荐","anthologyId":"10.1145/3701551.3703509","title":"DDualSE: Decoupled Dual-head Squeeze and Excitation Attention for Sequential Recommendation","authors":"Nijia Mo, Jianxiang Zang, Zhan Wang, Hui Liu","url":"https://doi.org/10.1145/3701551.3703509","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3701551.3703509","institutions":[{"name":"Shanghai University of International Business and Economics","nameZh":"上海对外经贸大学","rorId":"031t68441","authorIndexes":[0,1,2,3]}]}},
+    {"track":"主会","topicName":"社会计算与网络治理","subtopicName":"计算社会科学","anthologyId":"10.1145/3701551.3703510","title":"Do Stubborn Users Always Cause More Polarization and Disagreement? A Mathematical Study","authors":"Mohammad Shirzadi, Ahad N. Zehmakan","url":"https://doi.org/10.1145/3701551.3703510","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3701551.3703510","institutions":[{"name":"Australian National University","nameZh":"澳大利亚国立大学","rorId":"019wvm592","authorIndexes":[0,1]}]}},
+    {"track":"主会","topicName":"图数据挖掘与网络分析","subtopicName":"图表示与图神经网络","anthologyId":"10.1145/3701551.3703511","title":"HHGT: Hierarchical Heterogeneous Graph Transformer for Heterogeneous Graph Representation Learning","authors":"Qiuyu Zhu, Liang Zhang, Qianxiong Xu, Kaijun Liu, Cheng Long, Xiaoyang Wang","url":"https://doi.org/10.1145/3701551.3703511","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3701551.3703511","institutions":[{"name":"Nanyang Technological University","nameZh":"南洋理工大学","rorId":"02e7b5302","authorIndexes":[0,2,3,4]},{"name":"HEC Paris, Paris, France","authorIndexes":[1]},{"name":"University of New South Wales","nameZh":"新南威尔士大学","authorIndexes":[5]}]}},
+    {"track":"主会","topicName":"推荐系统与个性化","subtopicName":"推荐公平、去偏与评测","anthologyId":"10.1145/3701551.3703513","title":"Privacy-Preserving Orthogonal Aggregation for Guaranteeing Gender Fairness in Federated Recommendation","authors":"Siqing Zhang, Yuchen Ding, Wei Tang, Wei Sun, Yong Liao, Peng Yuan Zhou","url":"https://doi.org/10.1145/3701551.3703513","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3701551.3703513","institutions":[{"name":"University of Science and Technology of China","nameZh":"中国科学技术大学","rorId":"04c4dkn09","authorIndexes":[0,1,2,3]},{"name":"CCCD Key Lab of Ministry of Culture and Tourism, University of Sciences and Technology of China, Hefei, China","authorIndexes":[4]},{"name":"Aarhus University","nameZh":"奥胡斯大学","rorId":"01aj84f44","authorIndexes":[5]}]}},
+    {"track":"主会","topicName":"信息检索与搜索","subtopicName":"文本检索与排序","anthologyId":"10.1145/3701551.3703514","title":"Writing Style Matters: An Examination of Bias and Fairness in Information Retrieval Systems","authors":"Hongliu Cao","url":"https://doi.org/10.1145/3701551.3703514","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3701551.3703514","institutions":[{"name":"Amadeus, Nice, France","authorIndexes":[0]}]}},
+    {"track":"主会","topicName":"数据挖掘与机器学习","subtopicName":"大规模与分布式优化","anthologyId":"10.1145/3701551.3703531","title":"Sequential Diversification with Provable Guarantees","authors":"Honglian Wang, Sijing Tu, Aristides Gionis","url":"https://doi.org/10.1145/3701551.3703531","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3701551.3703531","institutions":[{"name":"KTH Royal Institute of Technology","nameZh":"瑞典皇家理工学院","rorId":"026vcq606","authorIndexes":[0,1,2]}]}},
+    {"track":"主会","topicName":"推荐系统与个性化","subtopicName":"序列与会话推荐","anthologyId":"10.1145/3701551.3703554","title":"Temporal Linear Item-Item Model for Sequential Recommendation","authors":"Seongmin Park, Mincheol Yoon, Minjin Choi, Jongwuk Lee","url":"https://doi.org/10.1145/3701551.3703554","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3701551.3703554","institutions":[{"name":"Sungkyunkwan University","nameZh":"成均馆大学","rorId":"04q78tk20","authorIndexes":[0,1,2,3]}]}},
+    {"track":"主会","topicName":"推荐系统与个性化","subtopicName":"序列与会话推荐","anthologyId":"10.1145/3701551.3703542","title":"Oracle-guided Dynamic User Preference Modeling for Sequential Recommendation","authors":"Jiafeng Xia, Dongsheng Li, Hansu Gu, Tun Lu, Peng Zhang, Li Shang, Ning Gu","url":"https://doi.org/10.1145/3701551.3703542","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3701551.3703542","institutions":[{"name":"Fudan University","nameZh":"复旦大学","rorId":"013q1eq08","authorIndexes":[0,3,4,5,6]},{"name":"Microsoft Research Asia","nameZh":"微软亚洲研究院","authorIndexes":[1]},{"name":"Amazon","nameZh":"亚马逊","authorIndexes":[2]}]}},
+    {"track":"主会","topicName":"知识表示与推理","subtopicName":"知识图谱构建、补全与推理","anthologyId":"10.1145/3701551.3703538","title":"Neo-TKGC: Enhancing Temporal Knowledge Graph Completion with Integrated Node Weights and Future Information","authors":"Zihan Qiu, Xiaoling Zhou, Chunyan An, Qiang Yang, Zhixu Li","url":"https://doi.org/10.1145/3701551.3703538","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3701551.3703538","institutions":[{"name":"Inner Mongolia University","nameZh":"内蒙古大学","rorId":"0106qb496","authorIndexes":[0,1,2]},{"name":"University of Florida","nameZh":"佛罗里达大学","rorId":"02y3ad647","authorIndexes":[3]},{"name":"Renmin University of China","nameZh":"中国人民大学","rorId":"041pakw92","authorIndexes":[4]}]}},
+    {"track":"主会","topicName":"数据挖掘与机器学习","subtopicName":"概率建模与贝叶斯推断","anthologyId":"10.1145/3701551.3703517","title":"BAKER: Bayesian Kernel Uncertainty in Domain-Specific Document Modelling","authors":"Ubaid Azam, Imran Razzak, Shelly Vishwakarma, Hakim Hacid, Dell Zhang, Shoaib Jameel","url":"https://doi.org/10.1145/3701551.3703517","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3701551.3703517","institutions":[{"name":"University of Southampton","nameZh":"南安普顿大学","rorId":"01ryk1543","authorIndexes":[0,2,5]},{"name":"Mohamed bin Zayed University of Artificial Intelligence","nameZh":"穆罕默德·本·扎耶德人工智能大学","rorId":"0258gkt32","authorIndexes":[1]},{"name":"Technology Innovation Institute, Abu Dhabi, United Arab Emirates","authorIndexes":[3]},{"name":"China Telecom (China)","nameZh":"中国电信","rorId":"03jgnzt20","authorIndexes":[4]}]}},
+    {"track":"主会","topicName":"图数据挖掘与网络分析","subtopicName":"图表示与图神经网络","anthologyId":"10.1145/3701551.3703518","title":"Edge Classification on Graphs: New Directions in Topological Imbalance","authors":"Xueqi Cheng, Yu Wang, Yunchao Liu, Yuying Zhao, Charu C. Aggarwal, Tyler Derr","url":"https://doi.org/10.1145/3701551.3703518","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3701551.3703518","institutions":[{"name":"Vanderbilt University","nameZh":"范德堡大学","rorId":"02vm5rt34","authorIndexes":[0,2,3,5]},{"name":"University of Oregon","nameZh":"俄勒冈大学","rorId":"0293rh119","authorIndexes":[1]},{"name":"IBM T. J. Watson Research Center, Yorktown Heights, NY, USA","authorIndexes":[4]}]}},
+    {"track":"主会","topicName":"图数据挖掘与网络分析","subtopicName":"图表示与图神经网络","anthologyId":"10.1145/3701551.3703520","title":"Hawkes Point Process-enhanced Dynamic Graph Neural Network","authors":"Zhiqiang Wang, Baijing Hu, Kaixuan Yao, Jiye Liang","url":"https://doi.org/10.1145/3701551.3703520","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3701551.3703520","institutions":[{"name":"Shanxi University","nameZh":"山西大学","rorId":"03y3e3s17","authorIndexes":[0,1,2,3]}]}},
+    {"track":"主会","topicName":"图数据挖掘与网络分析","subtopicName":"图挖掘与复杂网络","anthologyId":"10.1145/3701551.3703521","title":"Optimizing Blockchain Analysis: Tackling Temporality and Scalability with an Incremental Approach with Metropolis-Hastings Random Walks","authors":"Junliang Luo, Xue Liu","url":"https://doi.org/10.1145/3701551.3703521","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3701551.3703521","institutions":[{"name":"McGill University","nameZh":"麦吉尔大学","rorId":"01pxwe438","authorIndexes":[0,1]}]}},
+    {"track":"主会","topicName":"推荐系统与个性化","subtopicName":"生成式与大模型推荐","anthologyId":"10.1145/3701551.3703522","title":"SCONE: A Novel Stochastic Sampling to Generate Contrastive Views and Hard Negative Samples for Recommendation","authors":"Chaejeong Lee, Jeongwhan Choi, Hyowon Wi, Sung-Bae Cho, Noseong Park","url":"https://doi.org/10.1145/3701551.3703522","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3701551.3703522","institutions":[{"name":"Korea Telecom, Seoul, Republic of Korea","authorIndexes":[0]},{"name":"Yonsei University","nameZh":"延世大学","rorId":"01wjejq96","authorIndexes":[1,3]},{"name":"Korea Advanced Institute of Science and Technology","nameZh":"韩国科学技术院","rorId":"05apxxy63","authorIndexes":[2,4]}]}},
+    {"track":"主会","topicName":"推荐系统与个性化","subtopicName":"推荐公平、去偏与评测","anthologyId":"10.1145/3701551.3703523","title":"Towards Personalized Federated Multi-Scenario Multi-Task Recommendation","authors":"Yue Ding, Yanbiao Ji, Xun Cai, Xin Xin, Yuxiang Lu, Suizhi Huang, Chang Liu, Xiaofeng Gao, Tsuyoshi Murata, Hongtao Lu","url":"https://doi.org/10.1145/3701551.3703523","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3701551.3703523","institutions":[{"name":"Shanghai Jiao Tong University","nameZh":"上海交通大学","rorId":"0220qvk04","authorIndexes":[0,1,2,4,5,6,7,9]},{"name":"Shandong University","nameZh":"山东大学","rorId":"0207yh398","authorIndexes":[3]},{"name":"Institute of Science Tokyo","nameZh":"东京科学大学","rorId":"05dqf9946","authorIndexes":[8]}]}},
+    {"track":"主会","topicName":"数据挖掘与机器学习","subtopicName":"分类、聚类与特征学习","anthologyId":"10.1145/3701551.3703526","title":"ESA: Example Sieve Approach for Multi-Positive and Unlabeled Learning","authors":"Zhongnian Li, Meng Wei, Peng Ying, Xinzheng Xu","url":"https://doi.org/10.1145/3701551.3703526","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3701551.3703526","institutions":[{"name":"China University of Mining and Technology","nameZh":"中国矿业大学","rorId":"01xt2dr21","authorIndexes":[0,1,2,3]},{"name":"Nanjing University","nameZh":"南京大学","rorId":"01rxvg760","authorIndexes":[3]}]}},
+    {"track":"主会","topicName":"数据挖掘与机器学习","subtopicName":"联邦与分布式学习","anthologyId":"10.1145/3701551.3703493","title":"FedGF: Enhancing Structural Knowledge via Graph Factorization for Federated Graph Learning","authors":"Pengyang Zhou, Chaochao Chen, Weiming Liu, Xinting Liao, Fengyuan Yu, Zhihui Fu, Xingyu Lou, Wu Wen, Xiaolin Zheng, Jun Wang","url":"https://doi.org/10.1145/3701551.3703493","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3701551.3703493","institutions":[{"name":"Zhejiang University","nameZh":"浙江大学","rorId":"00a2xv884","authorIndexes":[0,1,2,3,4,7,8]},{"name":"OPPO Research Institute, Shenzhen, China","authorIndexes":[5,9]},{"name":"OPPO, Shenzhen, China","authorIndexes":[6]}]}},
+    {"track":"主会","topicName":"图数据挖掘与网络分析","subtopicName":"图表示与图神经网络","anthologyId":"10.1145/3701551.3703559","title":"Graph Size-imbalanced Learning with Energy-guided Structural Smoothing","authors":"Jiawen Qin, Pengfeng Huang, Qingyun Sun, Cheng Ji, Xingcheng Fu, Jianxin Li","url":"https://doi.org/10.1145/3701551.3703559","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3701551.3703559","institutions":[{"name":"Beihang University","nameZh":"北京航空航天大学","rorId":"00wk2mp56","authorIndexes":[0,1,2,3,5]},{"name":"Guangxi Normal University","nameZh":"广西师范大学","rorId":"02frt9q65","authorIndexes":[4]}]}},
+    {"track":"主会","topicName":"数据挖掘与机器学习","subtopicName":"持续与增量学习","anthologyId":"10.1145/3701551.3703578","title":"Inductive Graph Few-shot Class Incremental Learning","authors":"Yayong Li, Peyman Moghadam, Can Peng, Nan Ye, Piotr Koniusz","url":"https://doi.org/10.1145/3701551.3703578","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3701551.3703578","institutions":[{"name":"The University of Queensland","nameZh":"昆士兰大学","rorId":"00rqy9422","authorIndexes":[0,3]},{"name":"Commonwealth Scientific and Industrial Research Organisation, Brisbane, Australia","authorIndexes":[1]},{"name":"University of Oxford","nameZh":"牛津大学","rorId":"052gg0110","authorIndexes":[2]},{"name":"Commonwealth Scientific and Industrial Research Organisation, Canberra, Australia","authorIndexes":[4]}]}},
+    {"track":"主会","topicName":"图数据挖掘与网络分析","subtopicName":"子图匹配与计数","anthologyId":"10.1145/3701551.3703516","title":"RSM: Reinforced Subgraph Matching Framework with Fine-grained Operation based Search Plan","authors":"Ziming Li, Yuequn Dou, Youhuan Li, Xinhuan Chen, Chuxu Zhang","url":"https://doi.org/10.1145/3701551.3703516","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3701551.3703516","institutions":[{"name":"Hunan University","nameZh":"湖南大学","rorId":"05htk5m33","authorIndexes":[0,1,2]},{"name":"Tencent","nameZh":"腾讯","authorIndexes":[3]},{"name":"University of Connecticut","rorId":"02der9h97","authorIndexes":[4]}]}},
+    {"track":"主会","topicName":"数据挖掘与机器学习","subtopicName":"多视图聚类与图表示学习","anthologyId":"10.1145/3701551.3703495","title":"Incomplete Multi-view Clustering via Local Reasoning and Correlation Analysis","authors":"Xiaocui Li, Guoliang Li, Xinyu Zhang, Yangtao Wang, Qingyu Shi, Wei Liang","url":"https://doi.org/10.1145/3701551.3703495","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3701551.3703495","institutions":[{"name":"Hunan University of Technology and Business","nameZh":"湖南工商大学","rorId":"057cydn08","authorIndexes":[0,1,2,4,5]},{"name":"Guangzhou University","nameZh":"广州大学","rorId":"05ar8rn06","authorIndexes":[3]}]}},
+    {"track":"主会","topicName":"生成式检索与检索增强生成","subtopicName":"检索增强生成与证据检索","anthologyId":"10.1145/3701551.3703527","title":"Context Embeddings for Efficient Answer Generation in Retrieval-Augmented Generation","authors":"David Rau, Shuai Wang, Hervé Déjean, Stéphane Clinchant, Jaap Kamps","url":"https://doi.org/10.1145/3701551.3703527","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3701551.3703527","institutions":[{"name":"University of Amsterdam","nameZh":"阿姆斯特丹大学","rorId":"04dkp9463","authorIndexes":[0,4]},{"name":"The University of Queensland","nameZh":"昆士兰大学","rorId":"00rqy9422","authorIndexes":[1]},{"name":"Naver Labs Europe, Grenoble, France","authorIndexes":[2,3]}]}},
+    {"track":"主会","topicName":"推荐系统与个性化","subtopicName":"协同过滤与图推荐","anthologyId":"10.1145/3701551.3703528","title":"An Aspect Performance-aware Hypergraph Neural Network for Review-based Recommendation","authors":"Junrui Liu, Tong Li, Di Wu, Zifang Tang, Yuan Fang, Zhen Yang","url":"https://doi.org/10.1145/3701551.3703528","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3701551.3703528","institutions":[{"name":"Beijing University of Technology","nameZh":"北京工业大学","rorId":"037b1pp87","authorIndexes":[0,1,3,5]},{"name":"Beijing Police College","nameZh":"北京警察学院","rorId":"05gjc4036","authorIndexes":[2]},{"name":"Singapore Management University","nameZh":"新加坡管理大学","rorId":"050qmg959","authorIndexes":[4]}]}},
+    {"track":"主会","topicName":"可信学习、安全与隐私","subtopicName":"隐私保护与机器遗忘","anthologyId":"10.1145/3701551.3703529","title":"Balancing Revenue and Privacy with Signaling Schemes in Online Ad Auctions","authors":"Hongtao Liu, Luxi Chen, Yiming Ding, Changcheng Li, Han Li, Peng Jiang, Weiran Shen","url":"https://doi.org/10.1145/3701551.3703529","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3701551.3703529","institutions":[{"name":"Renmin University of China","nameZh":"中国人民大学","rorId":"041pakw92","authorIndexes":[0,1,6]},{"name":"Kuaishou Technology","nameZh":"快手科技","authorIndexes":[2,3,4,5]}]}},
+    {"track":"主会","topicName":"推荐系统与个性化","subtopicName":"用户偏好与个性化建模","anthologyId":"10.1145/3701551.3703532","title":"DeMBR: Denoising Model with Memory Pruning and Semantic Guidance for Multi-Behavior Recommendation","authors":"Shuai Zhang, Hua Chu, Jianan Li, Yangtao Zhou, Shirong Wang, Qiaofei Sun","url":"https://doi.org/10.1145/3701551.3703532","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3701551.3703532","institutions":[{"name":"Xidian University","nameZh":"西安电子科技大学","rorId":"05s92vm98","authorIndexes":[0,1,2,3,4,5]}]}},
+    {"track":"主会","topicName":"推荐系统与个性化","subtopicName":"计算广告与在线市场","anthologyId":"10.1145/3701551.3703533","title":"Progressive Tasks Guided Multi-Source Network for Customer Lifetime Value Prediction in Online Advertising","authors":"Zheng Pan, Xingyu Lou, Xiao Jin, Chiye Ou, Feng Liu, Tieyong Zeng, Chengwei He, Xiang Liu, Lilong Wei, Jun Wang","url":"https://doi.org/10.1145/3701551.3703533","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3701551.3703533","institutions":[{"name":"OPPO Research Institute, Shenzhen, China, & The Chinese University of Hong Kong, Hong Kong, China","authorIndexes":[0]},{"name":"OPPO Research Institute, Shenzhen, China","authorIndexes":[1,4,9]},{"name":"OPPO, Shenzhen, China","authorIndexes":[2,3,6,7,8]},{"name":"Chinese University of Hong Kong","nameZh":"香港中文大学","rorId":"00t33hh48","authorIndexes":[5]}]}},
+    {"track":"主会","topicName":"生成式检索与检索增强生成","subtopicName":"检索增强生成与证据检索","anthologyId":"10.1145/3701551.3703534","title":"Mining Topics towards ChatGPT Using a Disentangled Contextualized-neural Topic Model","authors":"Rui Wang, Xing Liu, Yanan Wang, Shuyu Chang, Yuanzhi Yao, Haiping Huang","url":"https://doi.org/10.1145/3701551.3703534","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3701551.3703534","institutions":[{"name":"Nanjing University of Posts and Telecommunications","nameZh":"南京邮电大学","rorId":"043bpky34","authorIndexes":[0,1,2,3,5]},{"name":"Hefei University of Technology","nameZh":"合肥工业大学","rorId":"02czkny70","authorIndexes":[4]}]}},
+    {"track":"主会","topicName":"推荐系统与个性化","subtopicName":"协同过滤与图推荐","anthologyId":"10.1145/3701551.3703536","title":"LightGNN: Simple Graph Neural Network for Recommendation","authors":"Guoxuan Chen, Lianghao Xia, Chao Huang","url":"https://doi.org/10.1145/3701551.3703536","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3701551.3703536","institutions":[{"name":"University of Hong Kong","nameZh":"香港大学","rorId":"02zhqgq86","authorIndexes":[0,1,2]}]}},
+    {"track":"主会","topicName":"社会计算与网络治理","subtopicName":"平台安全与有害内容治理","anthologyId":"10.1145/3701551.3703524","title":"Revisiting Fake News Detection: Towards Temporality-aware Evaluation by Leveraging Engagement Earliness","authors":"Junghoon Kim, Junmo Lee, Yeonjun In, Kanghoon Yoon, Chanyoung Park","url":"https://doi.org/10.1145/3701551.3703524","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3701551.3703524","institutions":[{"name":"Korea Advanced Institute of Science and Technology","nameZh":"韩国科学技术院","rorId":"05apxxy63","authorIndexes":[0,1,2,3,4]}]}},
+    {"track":"主会","topicName":"社会计算与网络治理","subtopicName":"平台安全与有害内容治理","anthologyId":"10.1145/3701551.3703589","title":"D2: Customizing Two-Stage Graph Neural Networks for Early Rumor Detection through Cascade Diffusion Prediction","authors":"Haowei Xu, Chao Gao, Xianghua Li, Zhen Wang","url":"https://doi.org/10.1145/3701551.3703589","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3701551.3703589","institutions":[{"name":"Northwestern Polytechnical University","nameZh":"西北工业大学","rorId":"01y0j0j86","authorIndexes":[0,1,2,3]},{"name":"an, China","authorIndexes":[3]}]}},
+    {"track":"主会","topicName":"数据挖掘与机器学习","subtopicName":"异常检测与溯源","anthologyId":"10.1145/3701551.3703565","title":"Adjacent Neighborhood Transformer-based Diffusion Model for Anomaly Detection under Incomplete Industrial Data Sources","authors":"Lulu Wang, Chengqing Li","url":"https://doi.org/10.1145/3701551.3703565","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3701551.3703565","institutions":[{"name":"Xiangtan University","nameZh":"湘潭大学","rorId":"00xsfaz62","authorIndexes":[0,1]}]}},
+    {"track":"主会","topicName":"社会计算与网络治理","subtopicName":"平台安全与有害内容治理","anthologyId":"10.1145/3701551.3703541","title":"GAMED: Knowledge Adaptive Multi-Experts Decoupling for Multimodal Fake News Detection","authors":"Lingzhi Shen, Yunfei Long, Xiaohao Cai, Imran Razzak, Guanming Chen, Kang Liu, Shoaib Jameel","url":"https://doi.org/10.1145/3701551.3703541","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3701551.3703541","institutions":[{"name":"University of Southampton","nameZh":"南安普顿大学","rorId":"01ryk1543","authorIndexes":[0,2,4,5,6]},{"name":"University of Essex","rorId":"02nkf1q06","authorIndexes":[1]},{"name":"Mohamed bin Zayed University of Artificial Intelligence, Abu Dhabi, United Arab Emirates, & The University of New South Wales, Sydney, Australia","authorIndexes":[3]}]}},
+    {"track":"主会","topicName":"数据挖掘与机器学习","subtopicName":"表示学习与自监督学习","anthologyId":"10.1145/3701551.3703537","title":"Enhancing Code Search Intent with Programming Context Exploration","authors":"Yanmin Dong, Zhenya Huang, Zheng Zhang, Guanhao Zhao, Likang Wu, Hongke Zhao, Binbin Jin, Qi Liu","url":"https://doi.org/10.1145/3701551.3703537","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3701551.3703537","institutions":[{"name":"University of Science and Technology of China","nameZh":"中国科学技术大学","rorId":"04c4dkn09","authorIndexes":[0,1,2,3,6,7]},{"name":"Institute of Artificial Intelligence, Hefei Comprehensive National Science Center","nameZh":"合肥综合性国家科学中心人工智能研究院","authorIndexes":[1]},{"name":"Tianjin University","nameZh":"天津大学","rorId":"012tb2g32","authorIndexes":[4,5]}]}},
+    {"track":"主会","topicName":"推荐系统与个性化","subtopicName":"跨域与冷启动推荐","anthologyId":"10.1145/3701551.3703539","title":"AMLCDR: An Adaptive Meta-Learning Model for Cross-Domain Recommendation by Aligning Preference Distributions","authors":"Fanqi Meng, Zhiyuan Zhang","url":"https://doi.org/10.1145/3701551.3703539","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3701551.3703539","institutions":[{"name":"Beijing Jiaotong University","nameZh":"北京交通大学","rorId":"01yj56c84","authorIndexes":[0,1]}]}},
+    {"track":"主会","topicName":"图数据挖掘与网络分析","subtopicName":"社区发现与凝聚子图","anthologyId":"10.1145/3701551.3703540","title":"HACD: Harnessing Attribute Semantics and Mesoscopic Structure for Community Detection","authors":"Anran Zhang, Xingfen Wang, Yuhan Zhao","url":"https://doi.org/10.1145/3701551.3703540","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3701551.3703540","institutions":[{"name":"Beijing Information Science & Technology University","nameZh":"北京信息科技大学","rorId":"04xnqep60","authorIndexes":[0,1]},{"name":"Hong Kong Baptist University","nameZh":"香港浸会大学","rorId":"0145fw131","authorIndexes":[2]}]}},
+    {"track":"主会","topicName":"图数据挖掘与网络分析","subtopicName":"图表示与图神经网络","anthologyId":"10.1145/3701551.3703543","title":"IMPO: Interpretable Memory-based Prototypical Pooling","authors":"Alessio Ragno, Roberto Capobianco","url":"https://doi.org/10.1145/3701551.3703543","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3701551.3703543","institutions":[{"name":"Sapienza University of Rome","nameZh":"罗马第一大学","rorId":"02be6w209","authorIndexes":[0]},{"name":"Sony AI","nameZh":"索尼 AI","authorIndexes":[1]}]}},
+    {"track":"主会","topicName":"推荐系统与个性化","subtopicName":"组合与套餐推荐","anthologyId":"10.1145/3701551.3703545","title":"Personalised Outfit Recommendation via History-aware Transformers","authors":"Myong Chol Jung, Julien Monteil, Philip Schulz, Volodymyr Vaskovych","url":"https://doi.org/10.1145/3701551.3703545","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3701551.3703545","institutions":[{"name":"Amazon Machine Learning, Melbourne, Australia","authorIndexes":[0,3]},{"name":"Amazon Machine Learning, Brisbane, Australia","authorIndexes":[1]},{"name":"Amazon Machine Learning, Sydney, Australia","authorIndexes":[2]}]}},
+    {"track":"主会","topicName":"多模态学习与理解","subtopicName":"人体、姿态与生物特征感知","anthologyId":"10.1145/3701551.3703547","title":"DTPN: A Diffusion-based Traffic Purification Network for Tor Website Fingerprinting","authors":"Chenchen Yang, Xi Xiao, Guangwu Hu, Zhen Ling, Hao Li, Bin Zhang","url":"https://doi.org/10.1145/3701551.3703547","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3701551.3703547","institutions":[{"name":"Tsinghua University","nameZh":"清华大学","rorId":"03cve4549","authorIndexes":[0,1]},{"name":"Shenzhen Institute of Information Technology","nameZh":"深圳信息职业技术学院","rorId":"03wrf9427","authorIndexes":[2]},{"name":"Southeast University","nameZh":"东南大学","rorId":"04ct4d772","authorIndexes":[3]},{"name":"National Key Laboratory of Advanced Communication Network, Shijiazhuang, China","authorIndexes":[4]},{"name":"Peng Cheng Laboratory","nameZh":"鹏城实验室","rorId":"03qdqbt06","authorIndexes":[5]}]}},
+    {"track":"主会","topicName":"数据挖掘与机器学习","subtopicName":"联邦与分布式学习","anthologyId":"10.1145/3701551.3703548","title":"Density-aware and Cluster-based Federated Anomaly Detection on Data Streams","authors":"Bin Li, Li Cheng, Zheng Qin, Yunlong Wu","url":"https://doi.org/10.1145/3701551.3703548","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3701551.3703548","institutions":[{"name":"Intelligent Game and Decision Lab (IGDL), Beijing, China, Beijing, China","authorIndexes":[0]},{"name":"National University of Defense Technology","nameZh":"国防科技大学","rorId":"05d2yfz11","authorIndexes":[1]},{"name":"Defense Innovation Institute, Academy of Military Sciences, Beijing, China","authorIndexes":[2]},{"name":"Intelligent Game and Decision Lab (IGDL), Beijing, China","authorIndexes":[3]}]}},
+    {"track":"主会","topicName":"推荐系统与个性化","subtopicName":"推荐公平、去偏与评测","anthologyId":"10.1145/3701551.3703579","title":"How Do Recommendation Models Amplify Popularity Bias? An Analysis from the Spectral Perspective","authors":"Siyi Lin, Chongming Gao, Jiawei Chen, Sheng Zhou, Binbin Hu, Yan Feng, Chun Chen, Can Wang","url":"https://doi.org/10.1145/3701551.3703579","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3701551.3703579","institutions":[{"name":"Zhejiang University","nameZh":"浙江大学","rorId":"00a2xv884","authorIndexes":[0,2,3,5,6,7]},{"name":"University of Science and Technology of China","nameZh":"中国科学技术大学","rorId":"04c4dkn09","authorIndexes":[1]},{"name":"Ant Group","nameZh":"蚂蚁集团","rorId":"00g5w7n47","authorIndexes":[4]}]}},
+    {"track":"主会","topicName":"推荐系统与个性化","subtopicName":"跨域与冷启动推荐","anthologyId":"10.1145/3701551.3703535","title":"Exploration and Exploitation of Hard Negative Samples for Cross-Domain Sequential Recommendation","authors":"Yidan Wang, Xuri Ge, Xin Chen, Ruobing Xie, Su Yan, Xu Zhang, Zhumin Chen, Jun Ma, Xin Xin","url":"https://doi.org/10.1145/3701551.3703535","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3701551.3703535","institutions":[{"name":"Shandong University","nameZh":"山东大学","rorId":"0207yh398","authorIndexes":[0,1,6,7,8]},{"name":"Tencent WeChat","nameZh":"腾讯微信","authorIndexes":[2,4,5]},{"name":"Tencent","nameZh":"腾讯","authorIndexes":[3]}]}},
+    {"track":"主会","topicName":"数据挖掘与机器学习","subtopicName":"迁移学习与领域适应","anthologyId":"10.1145/3701551.3703519","title":"Bridging Source and Target Domains via Link Prediction for Unsupervised Domain Adaptation on Graphs","authors":"Yilong Wang, Tianxiang Zhao, Zongyu Wu, Suhang Wang","url":"https://doi.org/10.1145/3701551.3703519","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3701551.3703519","institutions":[{"name":"Pennsylvania State University","nameZh":"宾夕法尼亚州立大学","rorId":"04p491231","authorIndexes":[0,1,2,3]}]}},
+    {"track":"主会","topicName":"推荐系统与个性化","subtopicName":"序列与会话推荐","anthologyId":"10.1145/3701551.3703587","title":"Your Causal Self-Attentive Recommender Hosts a Lonely Neighborhood","authors":"Yueqi Wang, Zhankui He, Zhenrui Yue, Julian McAuley, Dong Wang","url":"https://doi.org/10.1145/3701551.3703587","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3701551.3703587","institutions":[{"name":"University of California, Berkeley","nameZh":"加州大学伯克利分校","rorId":"01an7q238","authorIndexes":[0]},{"name":"University of California San Diego","nameZh":"加州大学圣迭戈分校","rorId":"0168r3w48","authorIndexes":[1,3]},{"name":"University of Illinois Urbana-Champaign","nameZh":"伊利诺伊大学厄巴纳-香槟分校","rorId":"047426m28","authorIndexes":[2,4]}]}},
+    {"track":"主会","topicName":"图数据挖掘与网络分析","subtopicName":"图表示与图神经网络","anthologyId":"10.1145/3701551.3703550","title":"Training MLPs on Graphs without Supervision","authors":"Zehong Wang, Zheyuan Zhang, Chuxu Zhang, Yanfang Ye","url":"https://doi.org/10.1145/3701551.3703550","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3701551.3703550","institutions":[{"name":"University of Notre Dame","nameZh":"圣母大学","rorId":"00mkhxb43","authorIndexes":[0,1,3]},{"name":"University of Connecticut","rorId":"02der9h97","authorIndexes":[2]}]}},
+    {"track":"主会","topicName":"推荐系统与个性化","subtopicName":"推荐召回与排序","anthologyId":"10.1145/3701551.3703551","title":"Explainable CTR Prediction via LLM Reasoning","authors":"Xiaohan Yu, Li Zhang, Chong Chen","url":"https://doi.org/10.1145/3701551.3703551","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3701551.3703551","institutions":[{"name":"Huawei Cloud BU, Beijing, China","authorIndexes":[0,2]},{"name":"University College London","nameZh":"伦敦大学学院","rorId":"02jx3x895","authorIndexes":[1]}]}},
+    {"track":"主会","topicName":"图数据挖掘与网络分析","subtopicName":"图表示与图神经网络","anthologyId":"10.1145/3701551.3703553","title":"Adaptive Graph Enhancement for Imbalanced Multi-relation Graph Learning","authors":"Yiyue Qian, Tianyi Ma, Chuxu Zhang, Yanfang Ye","url":"https://doi.org/10.1145/3701551.3703553","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3701551.3703553","institutions":[{"name":"University of Notre Dame","nameZh":"圣母大学","rorId":"00mkhxb43","authorIndexes":[0,1,3]},{"name":"University of Connecticut","rorId":"02der9h97","authorIndexes":[2]}]}},
+    {"track":"主会","topicName":"推荐系统与个性化","subtopicName":"序列与会话推荐","anthologyId":"10.1145/3701551.3703555","title":"DimeRec: A Unified Framework for Enhanced Sequential Recommendation via Generative Diffusion Models","authors":"Wuchao Li, Rui Huang, Haijun Zhao, Chi Liu, Kai Zheng, Qi Liu, Na Mou, Guorui Zhou, Defu Lian, Yang Song, Wentian Bao, Enyun Yu, Wenwu Ou","url":"https://doi.org/10.1145/3701551.3703555","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3701551.3703555","institutions":[{"name":"University of Science and Technology of China","nameZh":"中国科学技术大学","rorId":"04c4dkn09","authorIndexes":[0,5,8]},{"name":"Kuaishou Technology","nameZh":"快手科技","authorIndexes":[1,3,4,6,7]},{"name":"Sun Yat-sen University","nameZh":"中山大学","rorId":"0064kty71","authorIndexes":[2]}]}},
+    {"track":"主会","topicName":"数据挖掘与机器学习","subtopicName":"信号估计、检测与滤波","anthologyId":"10.1145/3701551.3703556","title":"An Edge-Based Decomposition Framework for Temporal Networks","authors":"Lutz Oettershagen, Athanasios L. Konstantinidis, Giuseppe F. Italiano","url":"https://doi.org/10.1145/3701551.3703556","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3701551.3703556","institutions":[{"name":"University of Liverpool","nameZh":"利物浦大学","rorId":"04xs57h96","authorIndexes":[0]},{"name":"University of Ioannina","rorId":"01qg3j183","authorIndexes":[1]},{"name":"LUISS University, Rome, Italy","authorIndexes":[2]}]}},
+    {"track":"主会","topicName":"推荐系统与个性化","subtopicName":"推荐召回与排序","anthologyId":"10.1145/3701551.3703557","title":"Fusion Matters: Learning Fusion in Deep Click-through Rate Prediction Models","authors":"Kexin Zhang, Fuyuan Lyu, Xing Tang, Dugang Liu, Chen Ma, Kaize Ding, Xiuqiang He, Xue Liu","url":"https://doi.org/10.1145/3701551.3703557","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3701551.3703557","institutions":[{"name":"Northwestern University","rorId":"000e0be47","nameZh":"西北大学（美国）","authorIndexes":[0,5]},{"name":"McGill University","nameZh":"麦吉尔大学","rorId":"01pxwe438","authorIndexes":[1,7]},{"name":"Tencent","nameZh":"腾讯","authorIndexes":[2,6]},{"name":"Shenzhen University","nameZh":"深圳大学","rorId":"01vy4gh70","authorIndexes":[3]},{"name":"City University of Hong Kong","nameZh":"香港城市大学","rorId":"03q8dnn23","authorIndexes":[4]}]}},
+    {"track":"主会","topicName":"语言模型与智能体","subtopicName":"知识检索、问答与事实验证","anthologyId":"10.1145/3701551.3703562","title":"Towards Reliable Latent Knowledge Estimation in LLMs: Zero-Prompt Many-Shot Based Factual Knowledge Extraction","authors":"Qinyuan Wu, Mohammad Aflah Khan, Soumi Das, Vedant Nanda, Bishwamittra Ghosh, Camila Kolling, Till Speicher, Laurent Bindschaedler, Krishna Gummadi, Evimaria Terzi","url":"https://doi.org/10.1145/3701551.3703562","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3701551.3703562","institutions":[{"name":"MPI-SWS, Saarbruecken, Germany","authorIndexes":[0,3,4,5,6,7,8]},{"name":"MPI-SWS, Saarbruecken, India","authorIndexes":[1,2]},{"name":"Boston University","nameZh":"波士顿大学","rorId":"05qwgg493","authorIndexes":[9]}]}},
+    {"track":"主会","topicName":"行业应用与交叉研究","subtopicName":"临床建模与医疗决策","anthologyId":"10.1145/3701551.3703501","title":"MedTransTab: Advancing Medical Cross-Table Tabular Data Generation","authors":"Yuyan Chen, Qingpei Guo, Shuangjie You, Zhixu Li","url":"https://doi.org/10.1145/3701551.3703501","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3701551.3703501","institutions":[{"name":"Fudan University","nameZh":"复旦大学","rorId":"013q1eq08","authorIndexes":[0]},{"name":"Ant Group","nameZh":"蚂蚁集团","rorId":"00g5w7n47","authorIndexes":[1]},{"name":"Georgia Institute of Technology","nameZh":"佐治亚理工学院","rorId":"01zkghx44","authorIndexes":[2]},{"name":"Renmin University of China","nameZh":"中国人民大学","rorId":"041pakw92","authorIndexes":[3]}]}},
+    {"track":"主会","topicName":"推荐系统与个性化","subtopicName":"多模态推荐","anthologyId":"10.1145/3701551.3703561","title":"Spectrum-based Modality Representation Fusion Graph Convolutional Network for Multimodal Recommendation","authors":"Rongqing Kenneth Ong, Andy W. H. Khong","url":"https://doi.org/10.1145/3701551.3703561","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3701551.3703561","institutions":[{"name":"Nanyang Technological University","nameZh":"南洋理工大学","rorId":"02e7b5302","authorIndexes":[0,1]}]}},
+    {"track":"主会","topicName":"推荐系统与个性化","subtopicName":"多模态推荐","anthologyId":"10.1145/3701551.3703507","title":"Teach Me How to Denoise: A Universal Framework for Denoising Multi-modal Recommender Systems via Guided Calibration","authors":"Hongji Li, Hanwen Du, Youhua Li, Junchen Fu, Chunxiao Li, Ziyi Zhuang, Jiakang Li, Yongxin Ni","url":"https://doi.org/10.1145/3701551.3703507","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3701551.3703507","institutions":[{"name":"Lanzhou University","nameZh":"兰州大学","rorId":"01mkqqe32","authorIndexes":[0]},{"name":"The Ohio State University","nameZh":"俄亥俄州立大学","rorId":"00rs6vg23","authorIndexes":[1]},{"name":"City University of Hong Kong","nameZh":"香港城市大学","rorId":"03q8dnn23","authorIndexes":[2]},{"name":"University of Glasgow","nameZh":"格拉斯哥大学","rorId":"00vtgdb53","authorIndexes":[3]},{"name":"University of Science and Technoloogy of China, Hefei, China","authorIndexes":[4]},{"name":"Shanghai Jiao Tong University","nameZh":"上海交通大学","rorId":"0220qvk04","authorIndexes":[5]},{"name":"Rutgers University","nameZh":"罗格斯大学","authorIndexes":[6]},{"name":"National University of Singapore","nameZh":"新加坡国立大学","rorId":"01tgyzw49","authorIndexes":[7]}]}},
+    {"track":"主会","topicName":"时间序列与时空建模","subtopicName":"序列、网络与时间序列建模","anthologyId":"10.1145/3701551.3703499","title":"InstrucTime: Advancing Time Series Classification with Multimodal Language Modeling","authors":"Mingyue Cheng, Yiheng Chen, Qi Liu, Zhiding Liu, Yucong Luo, Enhong Chen","url":"https://doi.org/10.1145/3701551.3703499","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3701551.3703499","institutions":[{"name":"University of Science and Technology of China","nameZh":"中国科学技术大学","rorId":"04c4dkn09","authorIndexes":[0,1,2,3,4,5]}]}},
+    {"track":"主会","topicName":"数据挖掘与机器学习","subtopicName":"通用机器学习方法","anthologyId":"10.1145/3701551.3703563","title":"Improving FIM Code Completions via Context & Curriculum Based Learning","authors":"Hitesh Sagtani, Rishabh Mehrotra, Beyang Liu","url":"https://doi.org/10.1145/3701551.3703563","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3701551.3703563","institutions":[{"name":"Sourcegraph Inc, Bangalore, India","authorIndexes":[0]},{"name":"Pavo AI, London, United Kingdom","authorIndexes":[1]},{"name":"Sourcegraph Inc, San Francisco, CA, USA","authorIndexes":[2]}]}},
+    {"track":"主会","topicName":"推荐系统与个性化","subtopicName":"序列与会话推荐","anthologyId":"10.1145/3701551.3703564","title":"Sequentially Diversified and Accurate Recommendations in Chronological Order for a Series of Users","authors":"Jongjin Kim, U Kang","url":"https://doi.org/10.1145/3701551.3703564","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3701551.3703564","institutions":[{"name":"Seoul National University","nameZh":"首尔大学","rorId":"04h9pn542","authorIndexes":[0,1]}]}},
+    {"track":"主会","topicName":"语言模型与智能体","subtopicName":"摘要、写作与文本生成","anthologyId":"10.1145/3701551.3703566","title":"Untapping the Power of Indirect Relationships in Entity Summarization","authors":"Atefeh Moradan, Mohammad Sorkhpar, Atsushi Miyauchi, Davide Mottin, Ira Assent","url":"https://doi.org/10.1145/3701551.3703566","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3701551.3703566","institutions":[{"name":"Aarhus University","nameZh":"奥胡斯大学","rorId":"01aj84f44","authorIndexes":[0,3,4]},{"name":"Indiana State University","rorId":"00f8man71","authorIndexes":[1]},{"name":"CENTAI Institute, Turin, Italy","authorIndexes":[2]}]}},
+    {"track":"主会","topicName":"图数据挖掘与网络分析","subtopicName":"图表示与图神经网络","anthologyId":"10.1145/3701551.3703568","title":"Heterophilic Graph Neural Networks Optimization with Causal Message-passing","authors":"Botao Wang, Jia Li, Heng Chang, Keli Zhang, Fugee Tsung","url":"https://doi.org/10.1145/3701551.3703568","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3701551.3703568","institutions":[{"name":"Hong Kong University of Science and Technology","nameZh":"香港科技大学","rorId":"00q4vv597","authorIndexes":[0,4]},{"name":"The Hong Kong University of Science and Technology (Guangzhou)","nameZh":"香港科技大学（广州）","rorId":"050h0vm43","authorIndexes":[1]},{"name":"Huawei Technologies","nameZh":"华为","authorIndexes":[2]},{"name":"Huawei Noah's Ark Lab","nameZh":"华为诺亚方舟实验室","authorIndexes":[3]}]}},
+    {"track":"主会","topicName":"推荐系统与个性化","subtopicName":"生成式与大模型推荐","anthologyId":"10.1145/3701551.3703569","title":"HaGAR: Hardness-aware Generative Adversarial Recommender","authors":"Yuan-Heng Lee, Josh Jia-Ching Ying, Vincent S. Tseng","url":"https://doi.org/10.1145/3701551.3703569","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3701551.3703569","institutions":[{"name":"National Yang Ming Chiao Tung University","nameZh":"阳明交通大学","rorId":"00se2k293","authorIndexes":[0,2]},{"name":"National Chung Hsing University","rorId":"05vn3ca78","authorIndexes":[1]}]}},
+    {"track":"主会","topicName":"推荐系统与个性化","subtopicName":"推荐召回与排序","anthologyId":"10.1145/3701551.3703570","title":"UIPN: User Intent Profiling Network for Multi Behavior Modeling in CTR Prediction","authors":"Xu Yang, Guangyuan Yu, Jun He","url":"https://doi.org/10.1145/3701551.3703570","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3701551.3703570","institutions":[{"name":"Tencent","nameZh":"腾讯","authorIndexes":[0,1,2]}]}},
+    {"track":"主会","topicName":"推荐系统与个性化","subtopicName":"生成式与大模型推荐","anthologyId":"10.1145/3701551.3703572","title":"DLCRec: A Novel Approach for Managing Diversity in LLM-Based Recommender Systems","authors":"Jiaju Chen, Chongming Gao, Shuai Yuan, Shuchang Liu, Qingpeng Cai, Peng Jiang","url":"https://doi.org/10.1145/3701551.3703572","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3701551.3703572","institutions":[{"name":"University of Science and Technology of China","nameZh":"中国科学技术大学","rorId":"04c4dkn09","authorIndexes":[0,1]},{"name":"Hong Kong University of Science and Technology","nameZh":"香港科技大学","rorId":"00q4vv597","authorIndexes":[2]}]}},
+    {"track":"主会","topicName":"推荐系统与个性化","subtopicName":"对话式与交互式推荐","anthologyId":"10.1145/3701551.3703573","title":"Reindex-Then-Adapt: Improving Large Language Models for Conversational Recommendation","authors":"Zhankui He, Zhouhang Xie, Harald Steck, Dawen Liang, Rahul Jha, Nathan Kallus, Julian McAuley","url":"https://doi.org/10.1145/3701551.3703573","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3701551.3703573","institutions":[{"name":"University of California San Diego","nameZh":"加州大学圣迭戈分校","rorId":"0168r3w48","authorIndexes":[0,1,6]},{"name":"Netflix Inc., Los Gatos, California, USA","authorIndexes":[2,3,4]},{"name":"Netflix Inc., Los Gatos, California, USA, & Cornell University, New York, New York, USA","authorIndexes":[5]}]}},
+    {"track":"主会","topicName":"推荐系统与个性化","subtopicName":"推荐召回与排序","anthologyId":"10.1145/3701551.3703567","title":"Improving CTR Prediction with Graph-Enhanced Interest Networks for Sparse Behavior Sequences","authors":"Xuanzhou Liu, Zhibo Xiao, Luwei Yang, Hansheng Xue, Jianxing Ma, Yujiu Yang","url":"https://doi.org/10.1145/3701551.3703567","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3701551.3703567","institutions":[{"name":"Alibaba Group","nameZh":"阿里巴巴集团","rorId":"00k642b80","authorIndexes":[0,1,2,4]},{"name":"Australian National University","nameZh":"澳大利亚国立大学","rorId":"019wvm592","authorIndexes":[3]},{"name":"Tsinghua University","nameZh":"清华大学","rorId":"03cve4549","authorIndexes":[5]}]}},
+    {"track":"主会","topicName":"行业应用与交叉研究","subtopicName":"无障碍与包容性设计","anthologyId":"10.1145/3701551.3703549","title":"Predicting Eviction Status Using Airbnb Data in the Absence of Ground-Truth Eviction Records","authors":"Maryam Tabar, Anusha Abdulla, J. Andrew Petersen, Dongwon Lee","url":"https://doi.org/10.1145/3701551.3703549","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3701551.3703549","institutions":[{"name":"The University of Texas at San Antonio","rorId":"01kd65564","authorIndexes":[0,1]},{"name":"Pennsylvania State University","nameZh":"宾夕法尼亚州立大学","rorId":"04p491231","authorIndexes":[2,3]}]}},
+    {"track":"主会","topicName":"信息检索与搜索","subtopicName":"学术检索与科研信息服务","anthologyId":"10.1145/3701551.3703544","title":"Improving Scientific Document Retrieval with Concept Coverage-based Query Set Generation","authors":"SeongKu Kang, Bowen Jin, Wonbin Kweon, Yu Zhang, Dongha Lee, Jiawei Han, Hwanjo Yu","url":"https://doi.org/10.1145/3701551.3703544","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3701551.3703544","institutions":[{"name":"Korea University","rorId":"047dqcg40","nameZh":"高丽大学","authorIndexes":[0]},{"name":"University of Illinois Urbana-Champaign","nameZh":"伊利诺伊大学厄巴纳-香槟分校","rorId":"047426m28","authorIndexes":[1,3,5]},{"name":"Pohang University of Science and Technology","nameZh":"浦项科技大学","rorId":"04xysgw12","authorIndexes":[2,6]},{"name":"Yonsei University","nameZh":"延世大学","rorId":"01wjejq96","authorIndexes":[4]}]}},
+    {"track":"主会","topicName":"社会计算与网络治理","subtopicName":"网络传播与影响力建模","anthologyId":"10.1145/3701551.3703575","title":"Demystify Epidemic Containment in Directed Networks: Theory and Algorithms","authors":"Yinhan He, Chen Chen, Song Wang, Guanghui Min, Jundong Li","url":"https://doi.org/10.1145/3701551.3703575","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3701551.3703575","institutions":[{"name":"University of Virginia","nameZh":"弗吉尼亚大学","rorId":"0153tk833","authorIndexes":[0,1,2,3,4]}]}},
+    {"track":"主会","topicName":"推荐系统与个性化","subtopicName":"推荐公平、去偏与评测","anthologyId":"10.1145/3701551.3703574","title":"Adaptive Loss-based Curricula for Neural Team Recommendation","authors":"Reza Barzegar, Marco Nikola Kurepa, Hossein Fani","url":"https://doi.org/10.1145/3701551.3703574","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3701551.3703574","institutions":[{"name":"University of Windsor","rorId":"01gw3d370","authorIndexes":[0,2]},{"name":"Vincent Massey Secondary School, Windsor, ON, Canada","authorIndexes":[1]}]}},
+    {"track":"主会","topicName":"语言模型与智能体","subtopicName":"语言模型推理与测试时计算","anthologyId":"10.1145/3701551.3703576","title":"How Does Memorization Impact LLMs' Social Reasoning? An Assessment using Seen and Unseen Queries","authors":"Maryam Amirizaniani, Maryna Sivachenko, Adrian Lavergne, Chirag Shah, Afra Mashhadi","url":"https://doi.org/10.1145/3701551.3703576","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3701551.3703576","institutions":[{"name":"University of Washington","nameZh":"华盛顿大学","rorId":"00cvxb145","authorIndexes":[0,2,3]},{"name":"University of Washington Bothell","rorId":"02ygzhr13","authorIndexes":[1,4]}]}},
+    {"track":"主会","topicName":"语言模型与智能体","subtopicName":"摘要、写作与文本生成","anthologyId":"10.1145/3701551.3703581","title":"RetriEVAL: Evaluating Text Generation with Contextualized Lexical Match","authors":"Zhen Li, Xinchi Li, Chongyang Tao, Jiazhan Feng, Tao Shen, Can Xu, Hao Wang, Dongyan Zhao, Shuai Ma","url":"https://doi.org/10.1145/3701551.3703581","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3701551.3703581","institutions":[{"name":"Peking University","nameZh":"北京大学","rorId":"02v51f717","authorIndexes":[0,3,5,7]},{"name":"China Telecom Beijing Research Institute, Beijing, China","authorIndexes":[1,6]},{"name":"Beihang University","nameZh":"北京航空航天大学","rorId":"00wk2mp56","authorIndexes":[2,8]},{"name":"University of Technology Sydney","nameZh":"悉尼科技大学","rorId":"03f0f6041","authorIndexes":[4]}]}},
+    {"track":"主会","topicName":"信息检索与搜索","subtopicName":"文本检索与排序","anthologyId":"10.1145/3701551.3703583","title":"MCRanker: Generating Diverse Criteria On-the-Fly to Improve Pointwise LLM Rankers","authors":"Fang Guo, Wenyu Li, Honglei Zhuang, Yun Luo, Yafu Li, Le Yan, Qi Zhu, Yue Zhang","url":"https://doi.org/10.1145/3701551.3703583","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3701551.3703583","institutions":[{"name":"Zhejiang University","nameZh":"浙江大学","rorId":"00a2xv884","authorIndexes":[0,6]},{"name":"South China University of Technology","nameZh":"华南理工大学","rorId":"0530pts50","authorIndexes":[1]},{"name":"Google","nameZh":"谷歌","authorIndexes":[2,5]},{"name":"Westlake University","nameZh":"西湖大学","rorId":"05hfa4n20","authorIndexes":[3,4,7]}]}},
+    {"track":"主会","topicName":"信息检索与搜索","subtopicName":"文本检索与排序","anthologyId":"10.1145/3701551.3703584","title":"Quam: Adaptive Retrieval through Qu ery A ffinity M odelling","authors":"Mandeep Rathee, Sean MacAvaney, Avishek Anand","url":"https://doi.org/10.1145/3701551.3703584","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3701551.3703584","institutions":[{"name":"L3S Research Center, Hannover, Germany","authorIndexes":[0]},{"name":"University of Glasgow","nameZh":"格拉斯哥大学","rorId":"00vtgdb53","authorIndexes":[1]},{"name":"Delft University of Technology (TU Delft), Delft, The Netherlands","authorIndexes":[2]}]}},
+    {"track":"主会","topicName":"数据挖掘与机器学习","subtopicName":"策略学习与价值估计","anthologyId":"10.1145/3701551.3703585","title":"ProCC: Programmatic Reinforcement Learning for Efficient and Transparent TCP Congestion Control","authors":"Yin Gu, Kai Zhang, Qi Liu, Runlong Yu, Xin Lin, Xinjie Sun","url":"https://doi.org/10.1145/3701551.3703585","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3701551.3703585","institutions":[{"name":"University of Science and Technology of China","nameZh":"中国科学技术大学","rorId":"04c4dkn09","authorIndexes":[0,1,2,4,5]},{"name":"University of Pittsburgh","nameZh":"匹兹堡大学","rorId":"01an3r305","authorIndexes":[3]}]}},
+    {"track":"主会","topicName":"图数据挖掘与网络分析","subtopicName":"图表示与图神经网络","anthologyId":"10.1145/3701551.3703586","title":"UniGLM: Training One Unified Language Model for Text-Attributed Graphs Embedding","authors":"Yi Fang, Dongzhe Fan, Sirui Ding, Ninghao Liu, Qiaoyu Tan","url":"https://doi.org/10.1145/3701551.3703586","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3701551.3703586","institutions":[{"name":"New York University Shanghai","nameZh":"上海纽约大学","rorId":"02vpsdb40","authorIndexes":[0,1,4]},{"name":"University of California, San Francisco","nameZh":"加州大学旧金山分校","rorId":"043mz5j54","authorIndexes":[2]},{"name":"School of Computing, University of Georgia, Athens, GA, USA","authorIndexes":[3]}]}},
+    {"track":"主会","topicName":"数据库与数据管理","subtopicName":"数据整合与模式发现","anthologyId":"10.1145/3701551.3703588","title":"HTEA: Heterogeneity-aware Embedding Learning for Temporal Entity Alignment","authors":"Jiayun Li, Wen Hua, Fengmei Jin, Xue Li","url":"https://doi.org/10.1145/3701551.3703588","affiliations":{"sourceUrl":"https://api.crossref.org/works/10.1145/3701551.3703588","institutions":[{"name":"The Unversity of Queensland, Brisbane, QLD, Australia","authorIndexes":[0]},{"name":"Hong Kong Polytechnic University","nameZh":"香港理工大学","rorId":"0030zas98","authorIndexes":[1,2]},{"name":"The University of Queensland","nameZh":"昆士兰大学","rorId":"00rqy9422","authorIndexes":[3]}]}}
+  ]
+}

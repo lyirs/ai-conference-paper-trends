@@ -1,6 +1,7 @@
 {
   "venue": "ICCV",
   "year": 2025,
+  "compareYear": 2023,
   "title": "ICCV 2025",
   "totalSubmissions": 11239,
   "subtopicCount": 338,
@@ -28,8 +29,8 @@
         "主会": 377
       },
       "sharePct": 13.96,
-      "prevCount": null,
-      "deltaPp": null,
+      "prevCount": 142,
+      "deltaPp": 7.37,
       "subtopics": [
         {
           "name": "图像合成与编辑",
@@ -38,8 +39,8 @@
           "trackCounts": {
             "主会": 188
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 52,
+          "deltaPp": 4.55
         },
         {
           "name": "视频生成与编辑",
@@ -48,8 +49,8 @@
           "trackCounts": {
             "主会": 95
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 8,
+          "deltaPp": 3.15
         },
         {
           "name": "跨媒体视觉编辑",
@@ -58,8 +59,8 @@
           "trackCounts": {
             "主会": 43
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 15,
+          "deltaPp": 0.9
         },
         {
           "name": "高效推理与模型服务",
@@ -68,8 +69,8 @@
           "trackCounts": {
             "主会": 15
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 2,
+          "deltaPp": 0.46
         },
         {
           "name": "扩散与流匹配训练",
@@ -78,8 +79,8 @@
           "trackCounts": {
             "主会": 13
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 2,
+          "deltaPp": 0.39
         },
         {
           "name": "多模态内容理解与生成",
@@ -108,8 +109,8 @@
           "trackCounts": {
             "主会": 2
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 3,
+          "deltaPp": -0.07
         },
         {
           "name": "图像复原、增强与计算成像",
@@ -118,8 +119,8 @@
           "trackCounts": {
             "主会": 2
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 8,
+          "deltaPp": -0.3
         },
         {
           "name": "矢量图形、字体与排印",
@@ -138,8 +139,8 @@
           "trackCounts": {
             "主会": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 6,
+          "deltaPp": -0.24
         },
         {
           "name": "人体动作建模与人–物交互",
@@ -148,8 +149,8 @@
           "trackCounts": {
             "主会": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": -0.01
         },
         {
           "name": "多媒体编码与流式传输",
@@ -158,8 +159,8 @@
           "trackCounts": {
             "主会": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 2,
+          "deltaPp": -0.06
         },
         {
           "name": "多模态描述与视觉叙事",
@@ -231,8 +232,8 @@
         "主会": 299
       },
       "sharePct": 11.07,
-      "prevCount": null,
-      "deltaPp": null,
+      "prevCount": 179,
+      "deltaPp": 2.77,
       "subtopics": [
         {
           "name": "神经渲染与新视角合成",
@@ -241,8 +242,8 @@
           "trackCounts": {
             "主会": 113
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 47,
+          "deltaPp": 2
         },
         {
           "name": "三维与动态场景重建",
@@ -251,8 +252,8 @@
           "trackCounts": {
             "主会": 108
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 36,
+          "deltaPp": 2.33
         },
         {
           "name": "相机定位、几何匹配与 SLAM",
@@ -261,8 +262,8 @@
           "trackCounts": {
             "主会": 32
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 11,
+          "deltaPp": 0.67
         },
         {
           "name": "目标检测与视觉定位",
@@ -271,8 +272,8 @@
           "trackCounts": {
             "主会": 13
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 25,
+          "deltaPp": -0.68
         },
         {
           "name": "目标跟踪与运动估计",
@@ -281,8 +282,8 @@
           "trackCounts": {
             "主会": 5
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 7,
+          "deltaPp": -0.14
         },
         {
           "name": "深度估计与三维感知",
@@ -291,8 +292,8 @@
           "trackCounts": {
             "主会": 3
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 11,
+          "deltaPp": -0.4
         },
         {
           "name": "图像与视频分割",
@@ -301,8 +302,8 @@
           "trackCounts": {
             "主会": 3
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 14,
+          "deltaPp": -0.54
         },
         {
           "name": "多媒体编码与流式传输",
@@ -341,8 +342,8 @@
           "trackCounts": {
             "主会": 2
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 2,
+          "deltaPp": -0.02
         },
         {
           "name": "表示学习与自监督学习",
@@ -361,8 +362,8 @@
           "trackCounts": {
             "主会": 2
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": 0.03
         },
         {
           "name": "世界模型与物理动态仿真",
@@ -381,8 +382,8 @@
           "trackCounts": {
             "主会": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 2,
+          "deltaPp": -0.06
         },
         {
           "name": "扩散与流匹配训练",
@@ -411,8 +412,8 @@
           "trackCounts": {
             "主会": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 2,
+          "deltaPp": -0.06
         },
         {
           "name": "多模态知识图谱与检索推理",
@@ -431,8 +432,8 @@
           "trackCounts": {
             "主会": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 3,
+          "deltaPp": -0.1
         }
       ]
     },
@@ -993,8 +994,8 @@
         "主会": 106
       },
       "sharePct": 3.92,
-      "prevCount": null,
-      "deltaPp": null,
+      "prevCount": 123,
+      "deltaPp": -1.78,
       "subtopics": [
         {
           "name": "迁移学习与领域适应",
@@ -1003,8 +1004,8 @@
           "trackCounts": {
             "主会": 44
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 49,
+          "deltaPp": -0.64
         },
         {
           "name": "持续与增量学习",
@@ -1013,8 +1014,8 @@
           "trackCounts": {
             "主会": 28
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 34,
+          "deltaPp": -0.54
         },
         {
           "name": "参数高效微调",
@@ -1023,8 +1024,8 @@
           "trackCounts": {
             "主会": 21
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 7,
+          "deltaPp": 0.45
         },
         {
           "name": "联邦与分布式学习",
@@ -1033,8 +1034,8 @@
           "trackCounts": {
             "主会": 7
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 2,
+          "deltaPp": 0.17
         },
         {
           "name": "视觉鲁棒性、开放集与异常检测",
@@ -1043,8 +1044,8 @@
           "trackCounts": {
             "主会": 3
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 3,
+          "deltaPp": -0.03
         },
         {
           "name": "跨模态对齐与融合",
@@ -1053,8 +1054,8 @@
           "trackCounts": {
             "主会": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": -0.01
         },
         {
           "name": "模型压缩、量化与剪枝",
@@ -1063,8 +1064,8 @@
           "trackCounts": {
             "主会": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 2,
+          "deltaPp": -0.06
         },
         {
           "name": "多模态基础模型",
@@ -1073,8 +1074,8 @@
           "trackCounts": {
             "主会": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": -0.01
         }
       ]
     },
@@ -1086,8 +1087,8 @@
         "主会": 102
       },
       "sharePct": 3.78,
-      "prevCount": null,
-      "deltaPp": null,
+      "prevCount": 81,
+      "deltaPp": 0.02,
       "subtopics": [
         {
           "name": "图像与视频分割",
@@ -1096,8 +1097,8 @@
           "trackCounts": {
             "主会": 73
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 47,
+          "deltaPp": 0.52
         },
         {
           "name": "指代表达理解与视觉定位",
@@ -1106,8 +1107,8 @@
           "trackCounts": {
             "主会": 10
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 3,
+          "deltaPp": 0.23
         },
         {
           "name": "迁移学习与领域适应",
@@ -1116,8 +1117,8 @@
           "trackCounts": {
             "主会": 5
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 5,
+          "deltaPp": -0.05
         },
         {
           "name": "三维与动态场景重建",
@@ -1126,8 +1127,8 @@
           "trackCounts": {
             "主会": 3
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 2,
+          "deltaPp": 0.02
         },
         {
           "name": "跨模态对齐与融合",
@@ -1136,8 +1137,8 @@
           "trackCounts": {
             "主会": 2
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 2,
+          "deltaPp": -0.02
         },
         {
           "name": "视听场景分析与声源分离",
@@ -1146,8 +1147,8 @@
           "trackCounts": {
             "主会": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": -0.01
         },
         {
           "name": "持续与增量学习",
@@ -1156,8 +1157,8 @@
           "trackCounts": {
             "主会": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": -0.01
         },
         {
           "name": "扩散与流匹配训练",
@@ -1196,8 +1197,8 @@
           "trackCounts": {
             "主会": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": -0.01
         },
         {
           "name": "多模态时空理解与推理",
@@ -1342,8 +1343,8 @@
         "主会": 93
       },
       "sharePct": 3.44,
-      "prevCount": null,
-      "deltaPp": null,
+      "prevCount": 31,
+      "deltaPp": 2.01,
       "subtopics": [
         {
           "name": "视频语言建模与长视频理解",
@@ -1352,8 +1353,8 @@
           "trackCounts": {
             "主会": 36
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": 1.29
         },
         {
           "name": "视频理解与动作识别",
@@ -1362,8 +1363,8 @@
           "trackCounts": {
             "主会": 23
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 21,
+          "deltaPp": -0.12
         },
         {
           "name": "视频检索与时刻定位",
@@ -1382,8 +1383,8 @@
           "trackCounts": {
             "主会": 4
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 2,
+          "deltaPp": 0.06
         },
         {
           "name": "图像与视频分割",
@@ -1422,8 +1423,8 @@
           "trackCounts": {
             "主会": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 2,
+          "deltaPp": -0.06
         },
         {
           "name": "图像合成与编辑",
@@ -1495,8 +1496,8 @@
         "主会": 89
       },
       "sharePct": 3.3,
-      "prevCount": null,
-      "deltaPp": null,
+      "prevCount": 63,
+      "deltaPp": 0.37,
       "subtopics": [
         {
           "name": "模型压缩、量化与剪枝",
@@ -1505,8 +1506,8 @@
           "trackCounts": {
             "主会": 60
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 29,
+          "deltaPp": 0.88
         },
         {
           "name": "高效模型与网络架构",
@@ -1515,8 +1516,8 @@
           "trackCounts": {
             "主会": 8
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 10,
+          "deltaPp": -0.17
         },
         {
           "name": "高效推理与模型服务",
@@ -1535,8 +1536,8 @@
           "trackCounts": {
             "主会": 5
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 4,
+          "deltaPp": 0
         },
         {
           "name": "数据集、语料与数据治理",
@@ -1545,8 +1546,8 @@
           "trackCounts": {
             "主会": 3
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 2,
+          "deltaPp": 0.02
         },
         {
           "name": "参数高效微调",
@@ -1555,8 +1556,8 @@
           "trackCounts": {
             "主会": 3
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 2,
+          "deltaPp": 0.02
         },
         {
           "name": "联邦与分布式学习",
@@ -1565,8 +1566,8 @@
           "trackCounts": {
             "主会": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 2,
+          "deltaPp": -0.06
         },
         {
           "name": "图像与视频分割",
@@ -1575,8 +1576,8 @@
           "trackCounts": {
             "主会": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": -0.01
         },
         {
           "name": "图像合成与编辑",
@@ -1585,8 +1586,8 @@
           "trackCounts": {
             "主会": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": -0.01
         },
         {
           "name": "多视图聚类与图表示学习",
@@ -1791,8 +1792,8 @@
         "主会": 77
       },
       "sharePct": 2.85,
-      "prevCount": null,
-      "deltaPp": null,
+      "prevCount": 53,
+      "deltaPp": 0.39,
       "subtopics": [
         {
           "name": "模型与智能体安全",
@@ -1801,8 +1802,8 @@
           "trackCounts": {
             "主会": 59
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 50,
+          "deltaPp": -0.13
         },
         {
           "name": "内容鉴别、水印与溯源",
@@ -1811,8 +1812,8 @@
           "trackCounts": {
             "主会": 13
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": 0.43
         },
         {
           "name": "视觉鲁棒性、开放集与异常检测",
@@ -1864,8 +1865,8 @@
         "主会": 75
       },
       "sharePct": 2.78,
-      "prevCount": null,
-      "deltaPp": null,
+      "prevCount": 41,
+      "deltaPp": 0.88,
       "subtopics": [
         {
           "name": "医学影像与计算病理",
@@ -1874,8 +1875,8 @@
           "trackCounts": {
             "主会": 65
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 31,
+          "deltaPp": 0.97
         },
         {
           "name": "生理信号与脑机计算",
@@ -1914,8 +1915,8 @@
           "trackCounts": {
             "主会": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": -0.01
         },
         {
           "name": "图像合成与编辑",
@@ -1947,8 +1948,8 @@
         "主会": 74
       },
       "sharePct": 2.74,
-      "prevCount": null,
-      "deltaPp": null,
+      "prevCount": 40,
+      "deltaPp": 0.88,
       "subtopics": [
         {
           "name": "图像与视频分割",
@@ -1957,8 +1958,8 @@
           "trackCounts": {
             "主会": 31
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 8,
+          "deltaPp": 0.78
         },
         {
           "name": "多模态时空理解与推理",
@@ -1977,8 +1978,8 @@
           "trackCounts": {
             "主会": 17
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 5,
+          "deltaPp": 0.4
         },
         {
           "name": "指代表达理解与视觉定位",
@@ -1987,8 +1988,8 @@
           "trackCounts": {
             "主会": 3
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": 0.06
         },
         {
           "name": "三维场景与资产生成",
@@ -2007,8 +2008,8 @@
           "trackCounts": {
             "主会": 2
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 6,
+          "deltaPp": -0.2
         },
         {
           "name": "具身导航与定位",
@@ -2027,8 +2028,8 @@
           "trackCounts": {
             "主会": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": -0.01
         }
       ]
     },
@@ -2040,8 +2041,8 @@
         "主会": 72
       },
       "sharePct": 2.67,
-      "prevCount": null,
-      "deltaPp": null,
+      "prevCount": 27,
+      "deltaPp": 1.41,
       "subtopics": [
         {
           "name": "三维场景与资产生成",
@@ -2050,8 +2051,8 @@
           "trackCounts": {
             "主会": 42
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 2,
+          "deltaPp": 1.46
         },
         {
           "name": "几何处理与计算设计",
@@ -2070,8 +2071,8 @@
           "trackCounts": {
             "主会": 6
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 3,
+          "deltaPp": 0.08
         },
         {
           "name": "服饰建模、风格生成与虚拟试穿",
@@ -2090,8 +2091,8 @@
           "trackCounts": {
             "主会": 2
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": 0.03
         },
         {
           "name": "视频生成与编辑",
@@ -2110,8 +2111,8 @@
           "trackCounts": {
             "主会": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": -0.01
         },
         {
           "name": "人体、姿态与生物特征感知",
@@ -2130,8 +2131,8 @@
           "trackCounts": {
             "主会": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": -0.01
         },
         {
           "name": "多模态时空理解与推理",
@@ -2160,8 +2161,8 @@
           "trackCounts": {
             "主会": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": -0.01
         }
       ]
     },
@@ -2173,8 +2174,8 @@
         "主会": 69
       },
       "sharePct": 2.55,
-      "prevCount": null,
-      "deltaPp": null,
+      "prevCount": 69,
+      "deltaPp": -0.65,
       "subtopics": [
         {
           "name": "深度估计与三维感知",
@@ -2183,8 +2184,8 @@
           "trackCounts": {
             "主会": 33
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 16,
+          "deltaPp": 0.48
         },
         {
           "name": "目标检测与视觉定位",
@@ -2193,8 +2194,8 @@
           "trackCounts": {
             "主会": 12
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 3,
+          "deltaPp": 0.31
         },
         {
           "name": "三维与动态场景重建",
@@ -2203,8 +2204,8 @@
           "trackCounts": {
             "主会": 5
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 8,
+          "deltaPp": -0.19
         },
         {
           "name": "人体、姿态与生物特征感知",
@@ -2213,8 +2214,8 @@
           "trackCounts": {
             "主会": 4
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 12,
+          "deltaPp": -0.41
         },
         {
           "name": "图像与视频分割",
@@ -2223,8 +2224,8 @@
           "trackCounts": {
             "主会": 3
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 4,
+          "deltaPp": -0.07
         },
         {
           "name": "三维场景与资产生成",
@@ -2233,8 +2234,8 @@
           "trackCounts": {
             "主会": 2
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 8,
+          "deltaPp": -0.3
         },
         {
           "name": "服饰建模、风格生成与虚拟试穿",
@@ -2273,8 +2274,8 @@
           "trackCounts": {
             "主会": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 4,
+          "deltaPp": -0.15
         },
         {
           "name": "图像复原、增强与计算成像",
@@ -2293,8 +2294,8 @@
           "trackCounts": {
             "主会": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 3,
+          "deltaPp": -0.1
         },
         {
           "name": "目标跟踪与运动估计",
@@ -2326,8 +2327,8 @@
         "主会": 61
       },
       "sharePct": 2.26,
-      "prevCount": null,
-      "deltaPp": null,
+      "prevCount": 32,
+      "deltaPp": 0.77,
       "subtopics": [
         {
           "name": "跨模态对齐与融合",
@@ -2336,8 +2337,8 @@
           "trackCounts": {
             "主会": 39
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 8,
+          "deltaPp": 1.07
         },
         {
           "name": "视听场景分析与声源分离",
@@ -2346,8 +2347,8 @@
           "trackCounts": {
             "主会": 15
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 2,
+          "deltaPp": 0.46
         },
         {
           "name": "多模态基础模型",
@@ -2356,8 +2357,8 @@
           "trackCounts": {
             "主会": 4
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 6,
+          "deltaPp": -0.13
         },
         {
           "name": "联邦与分布式学习",
@@ -2442,8 +2443,8 @@
         "主会": 47
       },
       "sharePct": 1.74,
-      "prevCount": null,
-      "deltaPp": null,
+      "prevCount": 13,
+      "deltaPp": 1.14,
       "subtopics": [
         {
           "name": "机器人操控与全身控制",
@@ -2452,8 +2453,8 @@
           "trackCounts": {
             "主会": 40
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 2,
+          "deltaPp": 1.39
         },
         {
           "name": "世界模型与物理动态仿真",
@@ -2492,8 +2493,8 @@
           "trackCounts": {
             "主会": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 2,
+          "deltaPp": -0.06
         },
         {
           "name": "视频语言建模与长视频理解",
@@ -2525,8 +2526,8 @@
         "主会": 47
       },
       "sharePct": 1.74,
-      "prevCount": null,
-      "deltaPp": null,
+      "prevCount": 15,
+      "deltaPp": 1.04,
       "subtopics": [
         {
           "name": "具身导航与定位",
@@ -2535,8 +2536,8 @@
           "trackCounts": {
             "主会": 18
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 11,
+          "deltaPp": 0.16
         },
         {
           "name": "工具调用与函数使用",
@@ -2605,8 +2606,8 @@
           "trackCounts": {
             "主会": 2
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 3,
+          "deltaPp": -0.07
         },
         {
           "name": "三维与动态场景重建",
@@ -2645,8 +2646,8 @@
           "trackCounts": {
             "主会": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": -0.01
         },
         {
           "name": "神经渲染与新视角合成",
@@ -2668,8 +2669,8 @@
         "主会": 44
       },
       "sharePct": 1.63,
-      "prevCount": null,
-      "deltaPp": null,
+      "prevCount": 80,
+      "deltaPp": -2.08,
       "subtopics": [
         {
           "name": "表示学习与自监督学习",
@@ -2678,8 +2679,8 @@
           "trackCounts": {
             "主会": 12
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 18,
+          "deltaPp": -0.39
         },
         {
           "name": "联邦与分布式学习",
@@ -2688,8 +2689,8 @@
           "trackCounts": {
             "主会": 11
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": 0.36
         },
         {
           "name": "隐私保护与机器遗忘",
@@ -2708,8 +2709,8 @@
           "trackCounts": {
             "主会": 3
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 3,
+          "deltaPp": -0.03
         },
         {
           "name": "迁移学习与领域适应",
@@ -2718,8 +2719,8 @@
           "trackCounts": {
             "主会": 3
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 15,
+          "deltaPp": -0.58
         },
         {
           "name": "高效模型与网络架构",
@@ -2728,8 +2729,8 @@
           "trackCounts": {
             "主会": 2
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": 0.03
         },
         {
           "name": "视觉识别与图像分类",
@@ -2748,8 +2749,8 @@
           "trackCounts": {
             "主会": 2
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 10,
+          "deltaPp": -0.39
         },
         {
           "name": "内容鉴别、水印与溯源",
@@ -2778,8 +2779,8 @@
           "trackCounts": {
             "主会": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": -0.01
         },
         {
           "name": "可解释性与机制分析",
@@ -2801,8 +2802,8 @@
         "主会": 41
       },
       "sharePct": 1.52,
-      "prevCount": null,
-      "deltaPp": null,
+      "prevCount": 40,
+      "deltaPp": -0.34,
       "subtopics": [
         {
           "name": "跨模态对齐与融合",
@@ -2811,8 +2812,8 @@
           "trackCounts": {
             "主会": 15
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": 0.51
         },
         {
           "name": "图像复原、增强与计算成像",
@@ -2821,8 +2822,8 @@
           "trackCounts": {
             "主会": 15
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 21,
+          "deltaPp": -0.42
         },
         {
           "name": "三维与动态场景重建",
@@ -2831,8 +2832,8 @@
           "trackCounts": {
             "主会": 3
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 3,
+          "deltaPp": -0.03
         },
         {
           "name": "目标跟踪与运动估计",
@@ -2841,8 +2842,8 @@
           "trackCounts": {
             "主会": 2
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 2,
+          "deltaPp": -0.02
         },
         {
           "name": "深度估计与三维感知",
@@ -2861,8 +2862,8 @@
           "trackCounts": {
             "主会": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 2,
+          "deltaPp": -0.06
         },
         {
           "name": "多媒体编码与流式传输",
@@ -2871,8 +2872,8 @@
           "trackCounts": {
             "主会": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 3,
+          "deltaPp": -0.1
         },
         {
           "name": "偏好学习与价值对齐",
@@ -2914,8 +2915,8 @@
         "主会": 39
       },
       "sharePct": 1.44,
-      "prevCount": null,
-      "deltaPp": null,
+      "prevCount": 43,
+      "deltaPp": -0.55,
       "subtopics": [
         {
           "name": "内容鉴别、水印与溯源",
@@ -2934,8 +2935,8 @@
           "trackCounts": {
             "主会": 12
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 8,
+          "deltaPp": 0.07
         },
         {
           "name": "算法公平与社会影响",
@@ -2944,8 +2945,8 @@
           "trackCounts": {
             "主会": 3
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 2,
+          "deltaPp": 0.02
         },
         {
           "name": "图像合成与编辑",
@@ -2954,8 +2955,8 @@
           "trackCounts": {
             "主会": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 3,
+          "deltaPp": -0.1
         },
         {
           "name": "参数高效微调",
@@ -2964,8 +2965,8 @@
           "trackCounts": {
             "主会": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": -0.01
         }
       ]
     },
@@ -2977,8 +2978,8 @@
         "主会": 38
       },
       "sharePct": 1.41,
-      "prevCount": null,
-      "deltaPp": null,
+      "prevCount": 57,
+      "deltaPp": -1.24,
       "subtopics": [
         {
           "name": "评测基准与指标",
@@ -2987,8 +2988,8 @@
           "trackCounts": {
             "主会": 16
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 14,
+          "deltaPp": -0.06
         },
         {
           "name": "数据集、语料与数据治理",
@@ -3007,8 +3008,8 @@
           "trackCounts": {
             "主会": 3
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 2,
+          "deltaPp": 0.02
         },
         {
           "name": "多模态基础模型",
@@ -3017,8 +3018,8 @@
           "trackCounts": {
             "主会": 2
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 3,
+          "deltaPp": -0.07
         },
         {
           "name": "高效推理与模型服务",
@@ -3050,8 +3051,8 @@
         "主会": 34
       },
       "sharePct": 1.26,
-      "prevCount": null,
-      "deltaPp": null,
+      "prevCount": 12,
+      "deltaPp": 0.7,
       "subtopics": [
         {
           "name": "气候科学与地球观测",
@@ -3060,8 +3061,8 @@
           "trackCounts": {
             "主会": 15
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 2,
+          "deltaPp": 0.46
         },
         {
           "name": "目标检测与视觉定位",
@@ -3070,8 +3071,8 @@
           "trackCounts": {
             "主会": 8
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 2,
+          "deltaPp": 0.2
         },
         {
           "name": "跨模态对齐与融合",
@@ -3080,8 +3081,8 @@
           "trackCounts": {
             "主会": 2
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 2,
+          "deltaPp": -0.02
         },
         {
           "name": "三维与动态场景重建",
@@ -3130,8 +3131,8 @@
           "trackCounts": {
             "主会": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 3,
+          "deltaPp": -0.1
         },
         {
           "name": "多模态内容理解与生成",
@@ -3170,8 +3171,8 @@
           "trackCounts": {
             "主会": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": -0.01
         }
       ]
     },
@@ -3326,8 +3327,8 @@
         "主会": 21
       },
       "sharePct": 0.78,
-      "prevCount": null,
-      "deltaPp": null,
+      "prevCount": 40,
+      "deltaPp": -1.08,
       "subtopics": [
         {
           "name": "表示学习与自监督学习",
@@ -3336,8 +3337,8 @@
           "trackCounts": {
             "主会": 12
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 6,
+          "deltaPp": 0.17
         },
         {
           "name": "跨模态对齐与融合",
@@ -3346,8 +3347,8 @@
           "trackCounts": {
             "主会": 4
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 2,
+          "deltaPp": 0.06
         },
         {
           "name": "多视图聚类与图表示学习",
@@ -3356,8 +3357,8 @@
           "trackCounts": {
             "主会": 3
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": 0.06
         },
         {
           "name": "内容鉴别、水印与溯源",
@@ -3389,8 +3390,8 @@
         "主会": 20
       },
       "sharePct": 0.74,
-      "prevCount": null,
-      "deltaPp": null,
+      "prevCount": 48,
+      "deltaPp": -1.49,
       "subtopics": [
         {
           "name": "高效模型与网络架构",
@@ -3399,8 +3400,8 @@
           "trackCounts": {
             "主会": 9
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 21,
+          "deltaPp": -0.64
         },
         {
           "name": "偏好学习与价值对齐",
@@ -3439,8 +3440,8 @@
           "trackCounts": {
             "主会": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": -0.01
         },
         {
           "name": "神经渲染与新视角合成",
@@ -3459,8 +3460,8 @@
           "trackCounts": {
             "主会": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 2,
+          "deltaPp": -0.06
         },
         {
           "name": "表示学习与自监督学习",
@@ -3482,8 +3483,8 @@
         "主会": 20
       },
       "sharePct": 0.74,
-      "prevCount": null,
-      "deltaPp": null,
+      "prevCount": 13,
+      "deltaPp": 0.14,
       "subtopics": [
         {
           "name": "文档、图表与场景文字理解",
@@ -3492,8 +3493,8 @@
           "trackCounts": {
             "主会": 13
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 8,
+          "deltaPp": 0.11
         },
         {
           "name": "图像合成与编辑",
@@ -3502,8 +3503,8 @@
           "trackCounts": {
             "主会": 3
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": 0.06
         },
         {
           "name": "图像与视频分割",
@@ -3522,8 +3523,8 @@
           "trackCounts": {
             "主会": 2
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": 0.03
         }
       ]
     },
@@ -3535,8 +3536,8 @@
         "主会": 17
       },
       "sharePct": 0.63,
-      "prevCount": null,
-      "deltaPp": null,
+      "prevCount": 23,
+      "deltaPp": -0.44,
       "subtopics": [
         {
           "name": "可解释性与机制分析",
@@ -3545,8 +3546,8 @@
           "trackCounts": {
             "主会": 12
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 11,
+          "deltaPp": -0.07
         },
         {
           "name": "视觉识别与图像分类",
@@ -3555,8 +3556,8 @@
           "trackCounts": {
             "主会": 2
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 2,
+          "deltaPp": -0.02
         },
         {
           "name": "内容鉴别、水印与溯源",
@@ -3565,8 +3566,8 @@
           "trackCounts": {
             "主会": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": -0.01
         },
         {
           "name": "人体、姿态与生物特征感知",
@@ -3585,8 +3586,8 @@
           "trackCounts": {
             "主会": 1
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": -0.01
         }
       ]
     },
@@ -3598,8 +3599,8 @@
         "主会": 16
       },
       "sharePct": 0.59,
-      "prevCount": null,
-      "deltaPp": null,
+      "prevCount": 10,
+      "deltaPp": 0.13,
       "subtopics": [
         {
           "name": "人体、姿态与生物特征感知",
@@ -3608,8 +3609,8 @@
           "trackCounts": {
             "主会": 10
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 9,
+          "deltaPp": -0.05
         },
         {
           "name": "隐私保护与机器遗忘",
@@ -3618,8 +3619,8 @@
           "trackCounts": {
             "主会": 2
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": 0.03
         },
         {
           "name": "内容鉴别、水印与溯源",
@@ -3671,8 +3672,8 @@
         "主会": 14
       },
       "sharePct": 0.52,
-      "prevCount": null,
-      "deltaPp": null,
+      "prevCount": 36,
+      "deltaPp": -1.15,
       "subtopics": [
         {
           "name": "多媒体编码与流式传输",
@@ -3681,8 +3682,8 @@
           "trackCounts": {
             "主会": 10
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 1,
+          "deltaPp": 0.32
         },
         {
           "name": "视觉鲁棒性、开放集与异常检测",
@@ -3691,8 +3692,8 @@
           "trackCounts": {
             "主会": 4
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 3,
+          "deltaPp": 0.01
         }
       ]
     },
@@ -3757,8 +3758,8 @@
         "主会": 3
       },
       "sharePct": 0.11,
-      "prevCount": null,
-      "deltaPp": null,
+      "prevCount": 12,
+      "deltaPp": -0.45,
       "subtopics": [
         {
           "name": "多视图聚类与图表示学习",
@@ -3767,8 +3768,8 @@
           "trackCounts": {
             "主会": 2
           },
-          "prevCount": null,
-          "deltaPp": null
+          "prevCount": 2,
+          "deltaPp": -0.02
         },
         {
           "name": "概率模型结构学习",
@@ -3790,8 +3791,8 @@
         "主会": 3
       },
       "sharePct": 0.11,
-      "prevCount": null,
-      "deltaPp": null,
+      "prevCount": 1,
+      "deltaPp": 0.06,
       "subtopics": [
         {
           "name": "跨模态对齐与融合",
@@ -3833,8 +3834,8 @@
         "主会": 2
       },
       "sharePct": 0.07,
-      "prevCount": null,
-      "deltaPp": null,
+      "prevCount": 12,
+      "deltaPp": -0.48,
       "subtopics": [
         {
           "name": "表示学习与自监督学习",
